@@ -229,6 +229,9 @@ Route101_EventScript_BirchsBag::
 	applymovement LOCALID_ROUTE101_BIRCH, Route101_Movement_BirchApproachPlayer
 	waitmovement 0
 	msgbox Route101_Text_YouSavedMe, MSGBOX_DEFAULT
+	giveitem ITEM_INFINITE_CANDY
+	giveitem ITEM_INFINITE_REPEL
+	msgbox Route101_Text_ExplainInfiniteItems, MSGBOX_DEFAULT
 	special HealPlayerParty
 	setflag FLAG_HIDE_ROUTE_101_BIRCH_ZIGZAGOON_BATTLE
 	clearflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH
@@ -270,13 +273,23 @@ Route101_Text_DontLeaveMe:
 	.string "Don't leave me like this!$"
 
 Route101_Text_YouSavedMe:
-	.string "PROF. BIRCH: Whew…\p"
+	.string "Prof. Birch: Whew…\p"
 	.string "I was in the tall grass studying wild\n"
 	.string "POKéMON when I was jumped.\p"
 	.string "You saved me.\n"
 	.string "Thanks a lot!\p"
 	.string "Oh?\p"
 	.string "Hi, you're {PLAYER}{KUN}!\p"
+	.string "Here, take these as thanks!$"
+
+Route101_Text_ExplainInfiniteItems:
+	.string "Prof. Birch: That candy raises a\n"
+	.string "POKéMON's level, and it never runs out.\p"
+	.string "The Repel keeps weak wild POKéMON away.\p"
+	.string "There's a Poké Vial in there, too.\n"
+	.string "It heals your whole team!\p"
+	.string "Press the L Button any time you want\n"
+	.string "to use them.\p"
 	.string "This is not the place to chat, so come\n"
 	.string "by my POKéMON LAB later, okay?$"
 

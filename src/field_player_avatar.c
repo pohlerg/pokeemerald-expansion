@@ -14,6 +14,7 @@
 #include "menu.h"
 #include "metatile_behavior.h"
 #include "oras_dowse.h"
+#include "field_move.h"
 #include "overworld.h"
 #include "party_menu.h"
 #include "random.h"
@@ -1625,6 +1626,8 @@ bool8 PartyHasMonWithSurf(void)
             if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES) == SPECIES_NONE)
                 break;
             if (MonKnowsMove(&gParties[B_TRAINER_PLAYER][i], MOVE_SURF))
+                return TRUE;
+            if (!GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_IS_EGG) && CanUseFieldMoveFromBag(FIELD_MOVE_SURF))
                 return TRUE;
         }
     }

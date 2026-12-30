@@ -656,9 +656,9 @@ static const struct MenuAction MultichoiceList_FrontierPassInfo[] =
 };
 
 const u8 gText_BattleRules[] = _("BATTLE RULES");
-const u8 gText_JudgeMind[] = _("JUDGE: MIND");
-const u8 gText_JudgeSkill[] = _("JUDGE: SKILL");
-const u8 gText_JudgeBody[] = _("JUDGE: BODY");
+const u8 gText_JudgeMind[] = _("Judge: MIND");
+const u8 gText_JudgeSkill[] = _("Judge: SKILL");
+const u8 gText_JudgeBody[] = _("Judge: BODY");
 
 static const struct MenuAction MultichoiceList_BattleArenaRules[] =
 {

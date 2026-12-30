@@ -315,7 +315,12 @@ static inline u32 GetMovePower(enum Move moveId)
 
 static inline u32 GetMoveAccuracy(enum Move moveId)
 {
-    return gMovesInfo[SanitizeMoveId(moveId)].accuracy;
+    moveId = SanitizeMoveId(moveId);
+    u32 accuracy = gMovesInfo[moveId].accuracy;
+    if (B_NO_INACCURATE_MOVES && accuracy != 0 && accuracy < 100
+     && (B_NO_INACCURATE_OHKO_MOVES || gMovesInfo[moveId].effect != EFFECT_OHKO))
+        return 100;
+    return accuracy;
 }
 
 static inline enum MoveTarget GetMoveTarget(enum Move moveId)
@@ -522,7 +527,7 @@ static inline bool32 MoveAlwaysHitsInRain(enum Move moveId)
 
 static inline bool32 MoveHas50AccuracyInSun(enum Move moveId)
 {
-    return gMovesInfo[SanitizeMoveId(moveId)].accuracy50InSun;
+    return !B_NO_INACCURATE_MOVES && gMovesInfo[SanitizeMoveId(moveId)].accuracy50InSun;
 }
 
 static inline bool32 MoveAlwaysHitsInHailSnow(enum Move moveId)

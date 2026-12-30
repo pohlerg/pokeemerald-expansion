@@ -3,6 +3,7 @@
 #include "field_move.h"
 #include "fldeff.h"
 #include "fldeff_misc.h"
+#include "item.h"
 #include "party_menu.h"
 #include "strings.h"
 #include "constants/field_move.h"
@@ -19,8 +20,20 @@ static bool32 IsAlwaysTrue(enum FieldMove fieldMove)
     return TRUE;
 }
 
+// With OW_HM_FIELD_MOVES_FROM_BAG, owning the HM is all that's needed to use its field move.
+bool32 CanUseFieldMoveFromBag(enum FieldMove fieldMove)
+{
+    if (!OW_HM_FIELD_MOVES_FROM_BAG || gFieldMoveInfo[fieldMove].unlockType != BADGE_UNLOCK)
+        return FALSE;
+
+    enum Item item = GetTMHMItemIdFromMoveId(FieldMove_GetMoveId(fieldMove));
+    return item != ITEM_NONE && CheckBagHasItem(item, 1);
+}
+
 static bool32 HasBadgeForFieldMove(enum FieldMove fieldMove)
 {
+    if (CanUseFieldMoveFromBag(fieldMove))
+        return TRUE;
     return FlagGet(gFieldMoveInfo[fieldMove].arg + FLAG_BADGE01_GET);
 }
 

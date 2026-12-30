@@ -901,9 +901,16 @@ bool32 ComputePlayerShinyOdds(u32 personality, u32 value)
     return GET_SHINY_VALUE(value, personality) < SHINY_ODDS;
 }
 
+STATIC_ASSERT(P_MIN_RANDOM_IV <= MAX_PER_STAT_IVS, MinRandomIvMustNotExceedMaxIv);
+
+static u32 GetRandomIV(void)
+{
+    return P_MIN_RANDOM_IV + Random() % (MAX_PER_STAT_IVS + 1 - P_MIN_RANDOM_IV);
+}
+
 void SetBoxMonIVs(struct BoxPokemon *mon, u8 fixedIV)
 {
-    u32 i, value;
+    u32 i;
 
     if (fixedIV < USE_RANDOM_IVS)
     {
@@ -913,25 +920,12 @@ void SetBoxMonIVs(struct BoxPokemon *mon, u8 fixedIV)
     }
 
     u32 iv;
-    u32 ivRandom = Random32();
     enum Species species = GetBoxMonData(mon, MON_DATA_SPECIES);
-    value = (u16)ivRandom;
-
-    iv = value & MAX_IV_MASK;
-    SetBoxMonData(mon, MON_DATA_HP_IV, &iv);
-    iv = (value & (MAX_IV_MASK << 5)) >> 5;
-    SetBoxMonData(mon, MON_DATA_ATK_IV, &iv);
-    iv = (value & (MAX_IV_MASK << 10)) >> 10;
-    SetBoxMonData(mon, MON_DATA_DEF_IV, &iv);
-
-    value = (u16)(ivRandom >> 16);
-
-    iv = value & MAX_IV_MASK;
-    SetBoxMonData(mon, MON_DATA_SPEED_IV, &iv);
-    iv = (value & (MAX_IV_MASK << 5)) >> 5;
-    SetBoxMonData(mon, MON_DATA_SPATK_IV, &iv);
-    iv = (value & (MAX_IV_MASK << 10)) >> 10;
-    SetBoxMonData(mon, MON_DATA_SPDEF_IV, &iv);
+    for (i = 0; i < NUM_STATS; i++)
+    {
+        iv = GetRandomIV();
+        SetBoxMonData(mon, MON_DATA_HP_IV + i, &iv);
+    }
 
     SetBoxMonPerfectIVs(mon, gSpeciesInfo[species].perfectIVCount);
 }
@@ -2152,22 +2146,22 @@ u32 GetBoxMonData3(struct BoxPokemon *boxMon, s32 field, u8 *data)
             retVal = GetSubstruct1(boxMon)->pp4;
             break;
         case MON_DATA_HP_EV:
-            retVal = GetSubstruct2(boxMon)->hpEV;
+            retVal = P_ZERO_EVS ? 0 : GetSubstruct2(boxMon)->hpEV;
             break;
         case MON_DATA_ATK_EV:
-            retVal = GetSubstruct2(boxMon)->attackEV;
+            retVal = P_ZERO_EVS ? 0 : GetSubstruct2(boxMon)->attackEV;
             break;
         case MON_DATA_DEF_EV:
-            retVal = GetSubstruct2(boxMon)->defenseEV;
+            retVal = P_ZERO_EVS ? 0 : GetSubstruct2(boxMon)->defenseEV;
             break;
         case MON_DATA_SPEED_EV:
-            retVal = GetSubstruct2(boxMon)->speedEV;
+            retVal = P_ZERO_EVS ? 0 : GetSubstruct2(boxMon)->speedEV;
             break;
         case MON_DATA_SPATK_EV:
-            retVal = GetSubstruct2(boxMon)->spAttackEV;
+            retVal = P_ZERO_EVS ? 0 : GetSubstruct2(boxMon)->spAttackEV;
             break;
         case MON_DATA_SPDEF_EV:
-            retVal = GetSubstruct2(boxMon)->spDefenseEV;
+            retVal = P_ZERO_EVS ? 0 : GetSubstruct2(boxMon)->spDefenseEV;
             break;
         case MON_DATA_COOL:
             retVal = GetSubstruct2(boxMon)->cool;
@@ -3122,7 +3116,7 @@ void CreateSecretBaseEnemyParty(struct SecretBase *secretBaseRecord)
                 gBattleResources->secretBase->party.levels[i],
                 gBattleResources->secretBase->party.personality[i],
                 OTID_STRUCT_RANDOM_NO_SHINY,
-                15);
+                P_TRAINER_PERFECT_IVS ? MAX_PER_STAT_IVS : 15);
             SetMonData(&gParties[B_TRAINER_OPPONENT_A][i], MON_DATA_HELD_ITEM, &gBattleResources->secretBase->party.heldItems[i]);
 
             for (j = 0; j < NUM_STATS; j++)
@@ -6812,7 +6806,7 @@ static void ResolveIVs(enum Species species, const u16 *ivsTemplate, u8 *ivs)
         else if (ivsTemplate[i] == USE_RANDOM_IVS)
         {
             availableIVs[nonFixedIvCount] = i;
-            ivs[i] = Random() % (MAX_PER_STAT_IVS + 1);
+            ivs[i] = GetRandomIV();
             nonFixedIvCount++;
         }
         else

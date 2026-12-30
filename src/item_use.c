@@ -114,6 +114,9 @@ static const MainCallback sItemUseCallbacks[] =
     [ITEM_USE_PARTY_MENU_MOVES - 1] = CB2_ShowPartyMenuForItemUse,
 };
 
+static const u8 sText_InfiniteRepelOn[] = _("The Infinite Repel was switched on.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_InfiniteRepelOff[] = _("The Infinite Repel was switched off.{PAUSE_UNTIL_PRESS}");
+
 static const u8 sClockwiseDirections[] = {DIR_NORTH, DIR_EAST, DIR_SOUTH, DIR_WEST};
 
 static const struct YesNoFuncTable sUseTMHMYesNoFuncTable =
@@ -271,6 +274,28 @@ void ItemUseOutOfBattle_ExpShare(u8 taskId)
 #else
     DisplayDadsAdviceCannotUseItemMessage(taskId, gTasks[taskId].tUsingRegisteredKeyItem);
 #endif
+}
+
+void ItemUseOutOfBattle_InfiniteRepel(u8 taskId)
+{
+    const u8 *message;
+
+    FlagToggle(FLAG_INFINITE_REPEL);
+    if (FlagGet(FLAG_INFINITE_REPEL))
+    {
+        PlaySE(SE_REPEL);
+        message = sText_InfiniteRepelOn;
+    }
+    else
+    {
+        PlaySE(SE_PC_OFF);
+        message = sText_InfiniteRepelOff;
+    }
+
+    if (gTasks[taskId].tUsingRegisteredKeyItem)
+        DisplayItemMessageOnField(taskId, message, Task_CloseCantUseKeyItemMessage);
+    else
+        DisplayItemMessage(taskId, FONT_NORMAL, message, CloseItemMessage);
 }
 
 void ItemUseOutOfBattle_Bike(u8 taskId)

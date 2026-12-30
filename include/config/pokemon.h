@@ -50,6 +50,9 @@
 
 // Other settings
 #define P_CRIES_ENABLED                  TRUE        // If TRUE, Pokémon will have cries. Disabling this saves around a LOT of ROM space (over 25%!), but instead we recommend disabling individual unused Pokémon families in include/config/species_enabled.h.
+#define P_ZERO_EVS                       TRUE        // If TRUE, every Pokémon is treated as having 0 EVs in all stats, including Trainers' Pokémon.
+#define P_TRAINER_PERFECT_IVS            TRUE        // If TRUE, all Pokémon belonging to NPC Trainers have 31 IVs in every stat, regardless of what their party data says.
+#define P_MIN_RANDOM_IV                  10          // Lowest value (0-31) that a randomly generated IV can have. Applies to wild, gift, hatched and in-game trade Pokémon.
 #define P_LEGENDARY_PERFECT_IVS          GEN_LATEST  // Since Gen 6, Legendaries, Mythicals and Ultra Beasts found in the wild or given through gifts have at least 3 perfect IVs.
 #define P_EV_CAP                         GEN_LATEST  // Since Gen 6, the max EVs per stat is 252 instead of 255.
 #define P_SHOW_TERA_TYPE                 GEN_8       // Since Gen 9, the Tera Type is shown on the summary screen.

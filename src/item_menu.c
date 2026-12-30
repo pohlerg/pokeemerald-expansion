@@ -2157,10 +2157,61 @@ static void Task_ItemContext_GiveToPC(u8 taskId)
 
 #define tUsingRegisteredKeyItem data[3] // See usage in item_use.c
 
+static void StartUsingKeyItemOnField(enum Item item)
+{
+    LockPlayerFieldControls();
+    FreezeObjectEvents();
+    PlayerFreeze();
+    StopPlayerAvatar();
+    gSpecialVar_ItemId = item;
+    u32 taskId = CreateTask(GetItemFieldFunc(item), 8);
+    gTasks[taskId].tUsingRegisteredKeyItem = TRUE;
+}
+
+// Uses the given Key Item straight from the overworld, as if it were registered. Does nothing if the player doesn't have it.
+bool32 UseKeyItemOnField(enum Item item)
+{
+    if (InUnionRoom() == TRUE || CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE || InBattlePike() || InMultiPartnerRoom() == TRUE)
+        return FALSE;
+    if (!CheckBagHasItem(item, 1))
+        return FALSE;
+
+    HideMapNamePopUpWindow();
+    ChangeBgY_ScreenOff(0, 0, BG_COORD_SET);
+    StartUsingKeyItemOnField(item);
+    return TRUE;
+}
+
+static void Task_UseInfiniteCandyAfterScript(u8 taskId)
+{
+    if (ScriptContext_IsEnabled())
+        return;
+
+    DestroyTask(taskId);
+    UseKeyItemOnField(ITEM_INFINITE_CANDY);
+}
+
+// Called from EventScript_QuickMenu. The party menu can only be opened once the script has ended.
+void QuickMenu_UseInfiniteCandy(void)
+{
+    CreateTask(Task_UseInfiniteCandyAfterScript, 8);
+}
+
+bool32 TryOpenQuickMenu(void)
+{
+    if (InUnionRoom() == TRUE || CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE || InBattlePike() || InMultiPartnerRoom() == TRUE)
+        return FALSE;
+    if (!CheckBagHasItem(ITEM_INFINITE_CANDY, 1))
+        return FALSE;
+
+    HideMapNamePopUpWindow();
+    ChangeBgY_ScreenOff(0, 0, BG_COORD_SET);
+    ScriptContext_SetupScript(EventScript_QuickMenu);
+    return TRUE;
+}
+
 bool8 UseRegisteredKeyItemOnField(void)
 {
-    u8 taskId;
-
     if (InUnionRoom() == TRUE || CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE || InBattlePike() || InMultiPartnerRoom() == TRUE)
         return FALSE;
     HideMapNamePopUpWindow();
@@ -2169,13 +2220,7 @@ bool8 UseRegisteredKeyItemOnField(void)
     {
         if (CheckBagHasItem(gSaveBlock1Ptr->registeredItem, 1) == TRUE)
         {
-            LockPlayerFieldControls();
-            FreezeObjectEvents();
-            PlayerFreeze();
-            StopPlayerAvatar();
-            gSpecialVar_ItemId = gSaveBlock1Ptr->registeredItem;
-            taskId = CreateTask(GetItemFieldFunc(gSaveBlock1Ptr->registeredItem), 8);
-            gTasks[taskId].tUsingRegisteredKeyItem = TRUE;
+            StartUsingKeyItemOnField(gSaveBlock1Ptr->registeredItem);
             return TRUE;
         }
         else
