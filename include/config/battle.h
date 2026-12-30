@@ -249,6 +249,10 @@
 #define B_SYRUP_BOMB_TIMER   3
 #define B_TORMENT_TIMER      3
 
+// Accuracy settings
+#define B_NO_INACCURATE_MOVES       TRUE       // If TRUE, every move with less than 100% accuracy has 100% accuracy instead, including Thunder and Hurricane in the sun.
+#define B_NO_INACCURATE_OHKO_MOVES  FALSE      // If TRUE, B_NO_INACCURATE_MOVES also applies to one-hit KO moves (Fissure, Guillotine, Horn Drill and Sheer Cold).
+
 // Item settings
 #define B_CONFUSE_BERRIES_HEAL      GEN_LATEST // In Gen8+, Figy and similar Berries heal 1/3 of max HP and activate at 25% HP. In Gen7, they restore half HP and activate at 25% HP. In Gen6 and earlier, they restore 1/8 of max HP and activate at half HP.
 #define B_X_ITEMS_BUFF              GEN_LATEST // In Gen7+, X items raise a stat by 2 stages instead of 1.
@@ -258,6 +262,7 @@
 #define B_RETURN_STOLEN_NPC_ITEMS   GEN_LATEST // In Gen5+, Thief and Covet no longer permanently steal items from NPCs.
 #define B_STEAL_WILD_ITEMS          GEN_LATEST // In Gen9+, Thief and Covet steal a wild Pokémon's item and send it to the Bag. In Gen8 and earlier, the stolen item would be held by the Thief/Covet user.
 #define B_RESTORE_HELD_BATTLE_ITEMS GEN_LATEST // In Gen9+, all non-Berry items are restored after battle.
+#define B_RESTORE_HELD_BERRIES      TRUE       // If TRUE, Berries used up in battle are also restored to their holder afterwards. Requires B_RESTORE_HELD_BATTLE_ITEMS >= GEN_9.
 #define B_SOUL_DEW_BOOST            GEN_LATEST // In Gen7+, Soul Dew increases the power of the Latis' Psychic- and Dragon-type moves by ~20%. In Gen6 and earlier, it increased their Sp. Atk and Sp. Def by 50% each.
 #define B_NET_BALL_MODIFIER         GEN_LATEST // In Gen7+, Net Ball's catch multiplier is 5x instead of 3x.
 #define B_DIVE_BALL_MODIFIER        GEN_LATEST // In Gen4+, Dive Ball's effectiveness increases when Surfing or Fishing in addition to Diving.

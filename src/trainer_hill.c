@@ -909,6 +909,8 @@ static void CreateNPCTrainerHillParty(u16 trainerId, enum BattleTrainer trainer)
         struct Pokemon *mon = &gParties[trainer][i];
 
         CreateBattleTowerMon(mon, &sHillData->floors[floorId].trainers[trId].mons[id]);
+        if (P_TRAINER_PERFECT_IVS)
+            SetBoxMonPerfectIVs(&mon->box, NUM_STATS);
         SetTrainerHillMonLevel(mon, level);
     }
 

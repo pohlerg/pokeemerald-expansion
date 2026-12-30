@@ -3,6 +3,7 @@
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_controllers.h"
+#include "braille_puzzles.h"
 #include "battle_gfx_sfx_util.h"
 #include "battle_interface.h"
 #include "battle_pike.h"
@@ -2961,6 +2962,26 @@ static void SetPartyMonSelectionActions(struct Pokemon *mons, u8 slotId, u8 acti
     }
 }
 
+// HM field moves that can't be triggered by interacting with the overworld are offered on every
+// Pokémon if the HM is in the Bag, but only where they would actually do something.
+static bool32 ShouldOfferFieldMoveFromBag(enum FieldMove fieldMove)
+{
+    if (!CanUseFieldMoveFromBag(fieldMove))
+        return FALSE;
+
+    switch (fieldMove)
+    {
+    case FIELD_MOVE_FLY:
+        return Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType);
+    case FIELD_MOVE_FLASH:
+        return ShouldDoBrailleRegisteelEffect() || (gMapHeader.cave == TRUE && !FlagGet(FLAG_SYS_USE_FLASH));
+    case FIELD_MOVE_ROCK_SMASH:
+        return ShouldDoBrailleRegirockEffect();
+    default:
+        return FALSE;
+    }
+}
+
 static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
 {
     u8 i, j;
@@ -2982,6 +3003,15 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
                 break;
             }
         }
+    }
+
+    for (j = 0; j != FIELD_MOVES_COUNT; j++)
+    {
+        // Leave room for Switch, Item and Cancel
+        if (sPartyMenuInternal->numActions + 3 >= ARRAY_COUNT(sPartyMenuInternal->actions))
+            break;
+        if (!MonKnowsMove(&mons[slotId], FieldMove_GetMoveId(j)) && ShouldOfferFieldMoveFromBag(j))
+            AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, j + MENU_FIELD_MOVES);
     }
 
     if (!InBattlePike())
@@ -5878,7 +5908,8 @@ void ItemUseCB_RareCandy(u8 taskId, TaskFunc task)
         if (targetSpecies != SPECIES_NONE)
         {
             GetEvolutionTargetSpecies(mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, &canStopEvo, DO_EVO);
-            RemoveBagItem(gSpecialVar_ItemId, 1);
+            if (!GetItemImportance(gSpecialVar_ItemId))
+                RemoveBagItem(gSpecialVar_ItemId, 1);
             FreePartyPointers();
             gCB2_AfterEvolution = gPartyMenu.exitCallback;
             BeginEvolutionScene(mon, targetSpecies, canStopEvo, (enum PartySlot)gPartyMenu.slotId);
@@ -5900,7 +5931,8 @@ void ItemUseCB_RareCandy(u8 taskId, TaskFunc task)
         sFinalLevel = GetMonData(mon, MON_DATA_LEVEL);
         gPartyMenuUseExitCallback = TRUE;
         UpdateMonDisplayInfoAfterRareCandy(gPartyMenu.slotId, mon);
-        RemoveBagItem(gSpecialVar_ItemId, 1);
+        if (!GetItemImportance(gSpecialVar_ItemId))
+            RemoveBagItem(gSpecialVar_ItemId, 1);
         GetMonNickname(mon, gStringVar1);
         if (sFinalLevel > sInitialLevel)
         {

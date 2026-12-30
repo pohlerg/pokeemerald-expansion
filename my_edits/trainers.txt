@@ -1,0 +1,2407 @@
+TRAINER LIST - in rough story order
+====================================
+HOW TO EDIT
+- Each Pokemon is one line:  Species | Level | Item | Ability | Nature | Moves
+- "-" means none/automatic. Moves "default" means the last 4 moves it learns by level-up.
+- Change anything on a line, delete a line to remove a Pokemon, or add a line (max 6 per trainer).
+- Write (boss) at the end of a trainer's line starting with ">>" if beating them should raise the level cap.
+- Leave the code in [brackets] alone. It tells me which trainer you mean.
+- Trainers you don't touch stay as they are. IVs are always 31 and EVs always 0, so they aren't listed.
+- Rivals appear 3 times each for May and Brendan: MUDKIP / TREECKO / TORCHIC in the code is YOUR starter.
+- Phone rematches are not included.
+
+
+########## Route 103 ##########
+
+>> Rival May  [TRAINER_MAY_ROUTE_103_TREECKO]
+   Eevee | Lv 5 | - | - | - | default
+
+>> Rival May  [TRAINER_MAY_ROUTE_103_TORCHIC]
+   Eevee | Lv 5 | - | - | - | default
+
+>> Rival May  [TRAINER_MAY_ROUTE_103_MUDKIP]
+   Eevee | Lv 5 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_TREECKO]
+   Eevee | Lv 5 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_TORCHIC]
+   Eevee | Lv 5 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_MUDKIP]
+   Eevee | Lv 5 | - | - | - | default
+
+
+########## Route 102 ##########
+
+>> Youngster Calvin  [TRAINER_CALVIN_1]
+   Poochyena | Lv 5 | - | - | - | default
+
+>> Bug Catcher Rick  [TRAINER_RICK]
+   Wurmple | Lv 4 | - | - | - | default
+   Wurmple | Lv 4 | - | - | - | default
+
+>> Lass Tiana  [TRAINER_TIANA]
+   Zigzagoon | Lv 4 | - | - | - | default
+   Shroomish | Lv 4 | - | - | - | default
+
+>> Youngster Allen  [TRAINER_ALLEN]
+   Zigzagoon | Lv 4 | - | - | - | default
+   Taillow | Lv 3 | - | - | - | default
+
+
+########## Petalburg Woods ##########
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_PETALBURG_WOODS]
+   Poochyena | Lv 9 | - | - | - | default
+
+>> Bug Catcher Lyle  [TRAINER_LYLE]
+   Wurmple | Lv 3 | - | - | - | default
+   Wurmple | Lv 3 | - | - | - | default
+   Wurmple | Lv 3 | - | - | - | default
+   Wurmple | Lv 3 | - | - | - | default
+
+>> Bug Catcher James  [TRAINER_JAMES_1]
+   Nincada | Lv 6 | - | - | - | default
+   Nincada | Lv 6 | - | - | - | default
+
+
+########## Route 104 ##########
+
+>> Rival May  [TRAINER_MAY_RUSTBORO_TREECKO]
+   Lotad | Lv 13 | - | - | - | default
+   Torchic | Lv 15 | - | - | - | default
+
+>> Rival May  [TRAINER_MAY_RUSTBORO_TORCHIC]
+   Torkoal | Lv 13 | - | - | - | default
+   Mudkip | Lv 15 | - | - | - | default
+
+>> Rival May  [TRAINER_MAY_RUSTBORO_MUDKIP]
+   Wingull | Lv 13 | - | - | - | default
+   Treecko | Lv 15 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_RUSTBORO_TREECKO]
+   Lotad | Lv 13 | - | - | - | default
+   Torchic | Lv 15 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_RUSTBORO_TORCHIC]
+   Slugma | Lv 13 | - | - | - | default
+   Mudkip | Lv 15 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_RUSTBORO_MUDKIP]
+   Wingull | Lv 13 | - | - | - | default
+   Treecko | Lv 15 | - | - | - | default
+
+>> Fisherman Ivan  [TRAINER_IVAN]
+   Magikarp | Lv 5 | - | - | - | default
+   Magikarp | Lv 6 | - | - | - | default
+   Magikarp | Lv 7 | - | - | - | default
+
+>> Youngster Billy  [TRAINER_BILLY]
+   Zigzagoon | Lv 5 | - | - | - | default
+   Seedot | Lv 7 | - | - | - | default
+
+>> Lass Haley  [TRAINER_HALEY_1]
+   Lotad | Lv 6 | - | - | - | default
+   Shroomish | Lv 6 | - | - | - | default
+
+>> Rich Boy Winston  [TRAINER_WINSTON_1]
+   Zigzagoon | Lv 7 | Nugget | - | - | default
+
+>> Lady Cindy  [TRAINER_CINDY_1]
+   Zigzagoon | Lv 7 | Nugget | - | - | default
+
+>> Twins Gina & Mia (double battle)  [TRAINER_GINA_AND_MIA_1]
+   Seedot | Lv 6 | - | - | - | default
+   Lotad | Lv 6 | - | - | - | default
+
+>> Fisherman Darian  [TRAINER_DARIAN]
+   Magikarp | Lv 9 | - | - | - | default
+
+
+########## Rustboro City Gym ##########
+
+>> Leader Roxanne  [TRAINER_ROXANNE_1]
+   Geodude | Lv 12 | - | - | - | Tackle, Defense Curl, Rock Throw, Rock Tomb
+   Geodude | Lv 12 | - | - | - | Tackle, Defense Curl, Rock Throw, Rock Tomb
+   Nosepass | Lv 15 | Oran Berry | - | - | Block, Harden, Tackle, Rock Tomb
+
+>> Youngster Josh  [TRAINER_JOSH]
+   Geodude | Lv 10 | - | - | - | Tackle
+
+>> Youngster Tommy  [TRAINER_TOMMY]
+   Geodude | Lv 8 | - | - | - | default
+   Geodude | Lv 8 | - | - | - | default
+
+>> Hiker Marc  [TRAINER_MARC]
+   Geodude | Lv 8 | - | - | - | default
+   Geodude | Lv 8 | - | - | - | default
+
+
+########## Rusturf Tunnel ##########
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_RUSTURF_TUNNEL]
+   Poochyena | Lv 11 | - | - | - | default
+
+>> Hiker Mike  [TRAINER_MIKE_2]
+   Geodude | Lv 16 | - | - | - | default
+   Geodude | Lv 16 | - | - | - | default
+   Machop | Lv 16 | - | - | - | default
+
+
+########## Route 116 ##########
+
+>> Youngster Joey  [TRAINER_JOEY]
+   Machop | Lv 9 | - | - | - | default
+
+>> Bug Catcher Jose  [TRAINER_JOSE]
+   Wurmple | Lv 8 | - | - | - | default
+   Nincada | Lv 8 | - | - | - | default
+
+>> School Kid Jerry  [TRAINER_JERRY_1]
+   Ralts | Lv 9 | - | - | - | default
+
+>> Hiker Clark  [TRAINER_CLARK]
+   Geodude | Lv 8 | - | - | - | default
+
+>> Lass Janice  [TRAINER_JANICE]
+   Marill | Lv 9 | - | - | - | default
+
+>> School Kid Karen  [TRAINER_KAREN_1]
+   Shroomish | Lv 9 | - | - | - | default
+
+>> Lady Sarah  [TRAINER_SARAH]
+   Lotad | Lv 8 | - | - | - | default
+   Zigzagoon | Lv 8 | Nugget | - | - | default
+
+>> Rich Boy Dawson  [TRAINER_DAWSON]
+   Zigzagoon | Lv 8 | Nugget | - | - | default
+   Poochyena | Lv 8 | - | - | - | default
+
+>> Hiker Devan  [TRAINER_DEVAN]
+   Geodude | Lv 8 | - | - | - | default
+   Geodude | Lv 8 | - | - | - | default
+
+>> Youngster Johnson  [TRAINER_JOHNSON]
+   Shroomish | Lv 8 | - | - | - | default
+   Lotad | Lv 8 | - | - | - | default
+
+
+########## Route 106 ##########
+
+>> Swimmer M Douglas  [TRAINER_DOUGLAS]
+   Tentacool | Lv 24 | - | - | - | default
+   Tentacool | Lv 24 | - | - | - | default
+
+>> Swimmer F Kyla  [TRAINER_KYLA]
+   Wailmer | Lv 26 | - | - | - | default
+
+>> Fisherman Elliot  [TRAINER_ELLIOT_1]
+   Magikarp | Lv 10 | - | - | - | default
+   Tentacool | Lv 7 | - | - | - | default
+   Magikarp | Lv 10 | - | - | - | default
+
+>> Fisherman Ned  [TRAINER_NED]
+   Tentacool | Lv 11 | - | - | - | default
+
+
+########## Dewford Town Gym ##########
+
+>> Leader Brawly  [TRAINER_BRAWLY_1]
+   Machop | Lv 16 | - | - | - | Karate Chop, Low Kick, Seismic Toss, Bulk Up
+   Meditite | Lv 16 | - | - | - | Focus Punch, Light Screen, Reflect, Bulk Up
+   Makuhita | Lv 19 | Sitrus Berry | - | - | Arm Thrust, Vital Throw, Reversal, Bulk Up
+
+>> Black Belt Takao  [TRAINER_TAKAO]
+   Machop | Lv 13 | - | - | - | default
+
+>> Battle Girl Jocelyn  [TRAINER_JOCELYN]
+   Meditite | Lv 13 | - | - | - | default
+
+>> Battle Girl Laura  [TRAINER_LAURA]
+   Meditite | Lv 13 | - | - | - | default
+
+>> Sailor Brenden  [TRAINER_BRENDEN]
+   Machop | Lv 13 | - | - | - | default
+
+>> Black Belt Cristian  [TRAINER_CRISTIAN]
+   Makuhita | Lv 13 | - | - | - | default
+
+>> Battle Girl Lilith  [TRAINER_LILITH]
+   Meditite | Lv 13 | - | - | - | default
+
+
+########## Route 107 ##########
+
+>> Swimmer M Darrin  [TRAINER_DARRIN]
+   Tentacool | Lv 24 | - | - | - | default
+   Wingull | Lv 24 | - | - | - | default
+   Tentacool | Lv 24 | - | - | - | default
+
+>> Swimmer M Tony  [TRAINER_TONY_1]
+   Carvanha | Lv 26 | - | - | - | default
+
+>> Swimmer F Denise  [TRAINER_DENISE]
+   Wingull | Lv 25 | - | - | - | default
+   Goldeen | Lv 25 | - | - | - | default
+
+>> Swimmer F Beth  [TRAINER_BETH]
+   Goldeen | Lv 26 | - | - | - | default
+
+>> Sis And Bro Lisa & Ray (double battle)  [TRAINER_LISA_AND_RAY]
+   Goldeen | Lv 27 | - | - | - | default
+   Tentacool | Lv 25 | - | - | - | default
+
+>> Triathlete Camron  [TRAINER_CAMRON]
+   Staryu | Lv 26 | - | - | - | default
+
+
+########## Route 108 ##########
+
+>> Swimmer M Jerome  [TRAINER_JEROME]
+   Tentacruel | Lv 26 | - | - | - | default
+
+>> Swimmer M Matthew  [TRAINER_MATTHEW]
+   Carvanha | Lv 26 | - | - | - | default
+
+>> Swimmer F Tara  [TRAINER_TARA]
+   Horsea | Lv 25 | - | - | - | default
+   Marill | Lv 25 | - | - | - | default
+
+>> Swimmer F Missy  [TRAINER_MISSY]
+   Goldeen | Lv 26 | - | - | - | default
+
+>> Cooltrainer Carolina  [TRAINER_CAROLINA]
+   Manectric | Lv 24 | - | - | - | default
+   Swellow | Lv 24 | - | - | - | default
+   Manectric | Lv 24 | - | - | - | default
+
+>> Sailor Cory  [TRAINER_CORY_1]
+   Wingull | Lv 24 | - | - | - | default
+   Machop | Lv 24 | - | - | - | default
+   Tentacool | Lv 24 | - | - | - | default
+
+
+########## Route 109 ##########
+
+>> Swimmer M David  [TRAINER_DAVID]
+   Tentacool | Lv 25 | - | - | - | default
+   Carvanha | Lv 25 | - | - | - | default
+
+>> Swimmer F Alice  [TRAINER_ALICE]
+   Goldeen | Lv 24 | - | - | - | default
+   Wingull | Lv 24 | - | - | - | default
+   Goldeen | Lv 24 | - | - | - | default
+
+>> Sailor Huey  [TRAINER_HUEY]
+   Wingull | Lv 12 | - | - | - | default
+   Machop | Lv 12 | - | - | - | default
+
+>> Sailor Edmond  [TRAINER_EDMOND]
+   Wingull | Lv 13 | - | - | - | default
+
+>> Tuber M Ricky  [TRAINER_RICKY_1]
+   Zigzagoon | Lv 13 | - | - | - | Sand Attack, Headbutt, Tail Whip, Surf
+
+>> Tuber F Lola  [TRAINER_LOLA_1]
+   Azurill | Lv 12 | - | - | - | default
+   Azurill | Lv 12 | - | - | - | default
+
+>> Tuber F Austina  [TRAINER_AUSTINA]
+   Marill | Lv 26 | - | - | - | default
+
+>> Tuber F Gwen  [TRAINER_GWEN]
+   Marill | Lv 26 | - | - | - | default
+
+>> Fisherman Carter  [TRAINER_CARTER]
+   Wailmer | Lv 25 | - | - | - | default
+   Tentacruel | Lv 25 | - | - | - | default
+
+>> Young Couple Mel & Paul (double battle)  [TRAINER_MEL_AND_PAUL]
+   Dustox | Lv 27 | - | - | - | Gust, Psybeam, Toxic, Protect
+   Beautifly | Lv 27 | - | - | - | Gust, Mega Drain, Attract, Stun Spore
+
+>> Tuber M Chandler  [TRAINER_CHANDLER]
+   Tentacool | Lv 12 | - | - | - | default
+   Tentacool | Lv 12 | - | - | - | default
+
+>> Tuber F Hailey  [TRAINER_HAILEY]
+   Marill | Lv 13 | - | - | - | default
+
+>> Bird Keeper Elijah  [TRAINER_ELIJAH]
+   Skarmory | Lv 25 | - | - | - | default
+   Skarmory | Lv 25 | - | - | - | default
+
+
+########## Route 109 Seashore House ##########
+
+>> Sailor Dwayne  [TRAINER_DWAYNE]
+   Wingull | Lv 11 | - | - | - | default
+   Machop | Lv 11 | - | - | - | default
+   Tentacool | Lv 11 | - | - | - | default
+
+>> Beauty Johanna  [TRAINER_JOHANNA]
+   Goldeen | Lv 13 | - | - | - | default
+
+>> Tuber M Simon  [TRAINER_SIMON]
+   Azurill | Lv 12 | - | - | - | default
+   Marill | Lv 12 | - | - | - | default
+
+
+########## Slateport City Oceanic Museum 2F ##########
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_MUSEUM_1]
+   Carvanha | Lv 15 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_MUSEUM_2]
+   Zubat | Lv 14 | - | - | - | default
+   Carvanha | Lv 14 | - | - | - | default
+
+
+########## Route 110 ##########
+
+>> Psychic Edward  [TRAINER_EDWARD]
+   Abra | Lv 15 | - | - | - | Hidden Power
+
+>> Psychic Jaclyn  [TRAINER_JACLYN]
+   Abra | Lv 16 | - | - | - | Hidden Power
+
+>> Collector Edwin  [TRAINER_EDWIN_1]
+   Lombre | Lv 14 | - | - | - | default
+   Nuzleaf | Lv 14 | - | - | - | default
+
+>> Fisherman Dale  [TRAINER_DALE]
+   Tentacool | Lv 11 | - | - | - | default
+   Wailmer | Lv 14 | - | - | - | default
+   Tentacool | Lv 11 | - | - | - | default
+   Wailmer | Lv 14 | - | - | - | default
+
+>> Triathlete Jacob  [TRAINER_JACOB]
+   Voltorb | Lv 6 | - | - | - | default
+   Voltorb | Lv 6 | - | - | - | default
+   Magnemite | Lv 14 | - | - | - | default
+
+>> Triathlete Anthony  [TRAINER_ANTHONY]
+   Magnemite | Lv 14 | - | - | - | default
+   Magnemite | Lv 14 | - | - | - | default
+
+>> Triathlete Benjamin  [TRAINER_BENJAMIN_1]
+   Magnemite | Lv 16 | - | - | - | default
+
+>> Triathlete Jasmine  [TRAINER_JASMINE]
+   Magnemite | Lv 14 | - | - | - | default
+   Magnemite | Lv 14 | - | - | - | default
+   Voltorb | Lv 6 | - | - | - | default
+
+>> Triathlete Abigail  [TRAINER_ABIGAIL_1]
+   Magnemite | Lv 16 | - | - | - | default
+
+>> Pokefan Isabel  [TRAINER_ISABEL_1]
+   Plusle | Lv 14 | Oran Berry | - | - | default
+   Minun | Lv 14 | Oran Berry | - | - | default
+
+>> Youngster Timmy  [TRAINER_TIMMY]
+   Aron | Lv 15 | - | - | - | default
+   Electrike | Lv 13 | - | - | - | default
+
+>> Pokefan Kaleb  [TRAINER_KALEB]
+   Minun | Lv 14 | Oran Berry | - | - | default
+   Plusle | Lv 14 | Oran Berry | - | - | default
+
+>> Guitarist Joseph  [TRAINER_JOSEPH]
+   Electrike | Lv 14 | - | - | - | default
+   Voltorb | Lv 14 | - | - | - | default
+
+>> Triathlete Alyssa  [TRAINER_ALYSSA]
+   Magnemite | Lv 15 | - | - | - | default
+
+>> Rival May  [TRAINER_MAY_ROUTE_110_TREECKO]
+   Wingull | Lv 18 | - | - | - | default
+   Lombre | Lv 18 | - | - | - | default
+   Combusken | Lv 20 | - | - | - | default
+
+>> Rival May  [TRAINER_MAY_ROUTE_110_TORCHIC]
+   Lombre | Lv 18 | - | - | - | default
+   Slugma | Lv 18 | - | - | - | default
+   Marshtomp | Lv 20 | - | - | - | default
+
+>> Rival May  [TRAINER_MAY_ROUTE_110_MUDKIP]
+   Wingull | Lv 18 | - | - | - | default
+   Slugma | Lv 18 | - | - | - | default
+   Grovyle | Lv 20 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_110_TREECKO]
+   Wingull | Lv 18 | - | - | - | default
+   Lombre | Lv 18 | - | - | - | default
+   Combusken | Lv 20 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_110_TORCHIC]
+   Lombre | Lv 18 | - | - | - | default
+   Slugma | Lv 18 | - | - | - | default
+   Marshtomp | Lv 20 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_110_MUDKIP]
+   Slugma | Lv 18 | - | - | - | default
+   Wingull | Lv 18 | - | - | - | default
+   Grovyle | Lv 20 | - | - | - | default
+
+
+########## Route 103 (east side, later) ##########
+
+>> Aroma Lady Daisy  [TRAINER_DAISY]
+   Shroomish | Lv 14 | - | - | - | default
+   Roselia | Lv 14 | - | - | - | default
+
+>> Twins Amy & Liv (double battle)  [TRAINER_AMY_AND_LIV_1]
+   Plusle | Lv 15 | - | - | - | default
+   Minun | Lv 15 | - | - | - | default
+
+>> Fisherman Andrew  [TRAINER_ANDREW]
+   Magikarp | Lv 5 | - | - | - | default
+   Tentacool | Lv 10 | - | - | - | default
+   Magikarp | Lv 15 | - | - | - | default
+
+>> Pokefan Miguel  [TRAINER_MIGUEL_1]
+   Skitty | Lv 15 | Oran Berry | - | - | default
+
+>> Guitarist Marcos  [TRAINER_MARCOS]
+   Voltorb | Lv 15 | - | - | - | default
+
+>> Black Belt Rhett  [TRAINER_RHETT]
+   Makuhita | Lv 15 | - | - | - | default
+
+>> Swimmer M Pete  [TRAINER_PETE]
+   Tentacool | Lv 15 | - | - | - | default
+
+>> Swimmer F Isabelle  [TRAINER_ISABELLE]
+   Marill | Lv 15 | - | - | - | default
+
+
+########## Route 110 Trick House Puzzle 1 ##########
+
+>> Lass Sally  [TRAINER_SALLY]
+   Oddish | Lv 16 | - | - | - | default
+
+>> Youngster Eddie  [TRAINER_EDDIE]
+   Zigzagoon | Lv 14 | - | - | - | default
+   Zigzagoon | Lv 16 | - | - | - | default
+
+>> Lass Robin  [TRAINER_ROBIN]
+   Skitty | Lv 14 | - | - | - | default
+   Shroomish | Lv 14 | - | - | - | default
+   Marill | Lv 14 | - | - | - | default
+
+
+########## Route 110 Trick House Puzzle 2 ##########
+
+>> School Kid Ted  [TRAINER_TED]
+   Ralts | Lv 17 | - | - | - | default
+
+>> School Kid Paul  [TRAINER_PAUL]
+   Numel | Lv 15 | - | - | - | default
+   Oddish | Lv 15 | - | - | - | default
+   Wingull | Lv 15 | - | - | - | default
+
+>> School Kid Georgia  [TRAINER_GEORGIA]
+   Shroomish | Lv 16 | - | - | - | default
+   Beautifly | Lv 16 | - | - | - | default
+
+
+########## Route 110 Trick House Puzzle 3 ##########
+
+>> Camper Justin  [TRAINER_JUSTIN]
+   Kecleon | Lv 24 | - | - | - | default
+
+>> Picnicker Martha  [TRAINER_MARTHA]
+   Skitty | Lv 23 | - | - | - | default
+   Swablu | Lv 23 | - | - | - | default
+
+>> Hiker Alan  [TRAINER_ALAN]
+   Geodude | Lv 22 | - | - | - | default
+   Nosepass | Lv 22 | - | - | - | default
+   Graveler | Lv 22 | - | - | - | default
+
+
+########## Route 110 Trick House Puzzle 4 ##########
+
+>> Battle Girl Cora  [TRAINER_CORA]
+   Meditite | Lv 27 | - | - | - | default
+
+>> Black Belt Yuji  [TRAINER_YUJI]
+   Makuhita | Lv 26 | - | - | - | default
+   Machoke | Lv 26 | - | - | - | default
+
+>> Battle Girl Paula  [TRAINER_PAULA]
+   Breloom | Lv 27 | - | - | - | default
+
+
+########## Route 110 Trick House Puzzle 6 ##########
+
+>> Pkmn Ranger Sophia  [TRAINER_SOPHIA]
+   Swablu | Lv 38 | - | - | - | default
+   Roselia | Lv 38 | - | - | - | default
+
+>> Bird Keeper Benny  [TRAINER_BENNY]
+   Swellow | Lv 36 | - | - | - | default
+   Pelipper | Lv 36 | - | - | - | default
+   Xatu | Lv 36 | - | - | - | default
+
+>> Pkmn Ranger Sebastian  [TRAINER_SEBASTIAN]
+   Cacturne | Lv 39 | - | - | - | default
+
+
+########## Route 110 Trick House Puzzle 7 ##########
+
+>> Psychic Joshua  [TRAINER_JOSHUA]
+   Kadabra | Lv 41 | - | - | - | default
+   Solrock | Lv 41 | - | - | - | default
+
+>> Hex Maniac Patricia  [TRAINER_PATRICIA]
+   Banette | Lv 41 | - | - | - | default
+   Lunatone | Lv 41 | - | - | - | default
+
+>> Psychic Alexis  [TRAINER_ALEXIS]
+   Kirlia | Lv 41 | - | - | - | default
+   Xatu | Lv 41 | - | - | - | default
+
+>> Psychic Mariela  [TRAINER_MARIELA]
+   Chimecho | Lv 41 | - | - | - | default
+
+>> Psychic Alvaro  [TRAINER_ALVARO]
+   Banette | Lv 41 | - | - | - | default
+   Kadabra | Lv 41 | - | - | - | default
+
+>> Gentleman Everett  [TRAINER_EVERETT]
+   Wobbuffet | Lv 41 | - | - | - | default
+
+
+########## Route 110 Trick House Puzzle 8 ##########
+
+>> Cooltrainer Vincent  [TRAINER_VINCENT]
+   Sableye | Lv 44 | - | - | - | default
+   Medicham | Lv 44 | - | - | - | default
+   Sharpedo | Lv 44 | - | - | - | default
+
+>> Cooltrainer Keira  [TRAINER_KEIRA]
+   Lairon | Lv 45 | - | - | - | default
+   Manectric | Lv 45 | - | - | - | default
+
+>> Cooltrainer Leroy  [TRAINER_LEROY]
+   Mawile | Lv 46 | - | - | - | default
+   Starmie | Lv 46 | - | - | - | default
+
+
+########## Mauville City ##########
+
+>> Rival Wally  [TRAINER_WALLY_MAUVILLE]
+   Ralts | Lv 16 | - | - | - | default
+
+
+########## Mauville City Gym ##########
+
+>> Leader Wattson  [TRAINER_WATTSON_1]
+   Voltorb | Lv 20 | - | - | - | Rollout, Spark, Self Destruct, Shock Wave
+   Electrike | Lv 20 | - | - | - | Shock Wave, Leer, Quick Attack, Howl
+   Magneton | Lv 22 | - | - | - | Supersonic, Shock Wave, Thunder Wave, Sonic Boom
+   Manectric | Lv 24 | Sitrus Berry | - | - | Quick Attack, Thunder Wave, Shock Wave, Howl
+
+>> Guitarist Kirk  [TRAINER_KIRK]
+   Electrike | Lv 17 | - | - | - | Quick Attack, Thunder Wave, Spark, Leer
+   Voltorb | Lv 17 | - | - | - | Charge, Shock Wave, Screech
+
+>> Guitarist Shawn  [TRAINER_SHAWN]
+   Voltorb | Lv 17 | - | - | - | default
+   Magnemite | Lv 17 | - | - | - | default
+
+>> Youngster Ben  [TRAINER_BEN]
+   Zigzagoon | Lv 17 | - | - | - | Headbutt, Sand Attack, Growl, Thunderbolt
+   Gulpin | Lv 17 | - | - | - | Amnesia, Sludge, Yawn, Pound
+
+>> Battle Girl Vivian  [TRAINER_VIVIAN]
+   Meditite | Lv 17 | - | - | - | Bide, Detect, Confusion, Thunder Punch
+   Meditite | Lv 17 | - | - | - | Thunder Punch, Detect, Confusion, Meditate
+
+>> Bug Maniac Angelo  [TRAINER_ANGELO]
+   Illumise | Lv 17 | - | - | - | Shock Wave, Quick Attack, Charm
+   Volbeat | Lv 17 | - | - | - | Shock Wave, Quick Attack, Confuse Ray
+
+
+########## Route 117 ##########
+
+>> Pkmn Breeder Isaac  [TRAINER_ISAAC_1]
+   Whismur | Lv 11 | - | - | - | default
+   Zigzagoon | Lv 11 | - | - | - | default
+   Aron | Lv 11 | - | - | - | default
+   Poochyena | Lv 11 | - | - | - | default
+   Taillow | Lv 11 | - | - | - | default
+   Makuhita | Lv 11 | - | - | - | default
+
+>> Pkmn Breeder Lydia  [TRAINER_LYDIA_1]
+   Wingull | Lv 11 | - | - | - | default
+   Shroomish | Lv 11 | - | - | - | default
+   Marill | Lv 11 | - | - | - | default
+   Roselia | Lv 11 | - | - | - | default
+   Skitty | Lv 11 | - | - | - | default
+   Goldeen | Lv 11 | - | - | - | default
+
+>> Triathlete Dylan  [TRAINER_DYLAN_1]
+   Doduo | Lv 17 | - | - | - | default
+
+>> Triathlete Maria  [TRAINER_MARIA_1]
+   Doduo | Lv 17 | - | - | - | default
+
+>> Bug Maniac Derek  [TRAINER_DEREK]
+   Dustox | Lv 16 | - | - | - | default
+   Beautifly | Lv 16 | - | - | - | default
+
+>> Sr And Jr Anna & Meg (double battle)  [TRAINER_ANNA_AND_MEG_1]
+   Zigzagoon | Lv 15 | - | - | - | Growl, Tail Whip, Headbutt, Odor Sleuth
+   Makuhita | Lv 17 | - | - | - | Tackle, Focus Energy, Arm Thrust
+
+>> Triathlete Melina  [TRAINER_MELINA]
+   Doduo | Lv 17 | - | - | - | default
+
+>> Psychic Brandi  [TRAINER_BRANDI]
+   Ralts | Lv 17 | - | - | - | default
+
+>> Battle Girl Aisha  [TRAINER_AISHA]
+   Meditite | Lv 17 | - | - | - | default
+
+
+########## Route 111 ##########
+
+>> Winstrate Vicky  [TRAINER_VICKY]
+   Meditite | Lv 18 | - | - | - | High Jump Kick, Meditate, Confusion, Detect
+
+>> Winstrate Victor  [TRAINER_VICTOR]
+   Taillow | Lv 16 | Oran Berry | - | - | default
+   Zigzagoon | Lv 16 | Oran Berry | - | - | default
+
+>> Winstrate Victoria  [TRAINER_VICTORIA]
+   Roselia | Lv 17 | Oran Berry | - | - | default
+
+>> Winstrate Vivi  [TRAINER_VIVI]
+   Marill | Lv 15 | - | - | - | default
+   Shroomish | Lv 15 | - | - | - | default
+   Numel | Lv 15 | - | - | - | default
+
+>> Camper Drew  [TRAINER_DREW]
+   Sandshrew | Lv 23 | - | - | - | Dig, Sand Attack, Poison Sting, Slash
+
+>> Picnicker Heidi  [TRAINER_HEIDI]
+   Sandshrew | Lv 22 | - | - | - | Dig, Sand Attack, Poison Sting, Slash
+   Baltoy | Lv 22 | - | - | - | Rapid Spin, Mud Slap, Psybeam, Rock Tomb
+
+>> Camper Beau  [TRAINER_BEAU]
+   Baltoy | Lv 21 | - | - | - | Rapid Spin, Mud Slap, Psybeam, Rock Tomb
+   Sandshrew | Lv 21 | - | - | - | Poison Sting, Sand Attack, Scratch, Dig
+   Baltoy | Lv 21 | - | - | - | Rapid Spin, Mud Slap, Psybeam, Rock Tomb
+
+>> Picnicker Becky  [TRAINER_BECKY]
+   Sandshrew | Lv 22 | - | - | - | Sand Attack, Poison Sting, Slash, Dig
+   Marill | Lv 22 | - | - | - | Rollout, Bubble Beam, Tail Whip, Defense Curl
+
+>> Ruin Maniac Dusty  [TRAINER_DUSTY_1]
+   Sandslash | Lv 23 | - | - | - | Dig, Slash, Sand Attack, Poison Sting
+
+>> Camper Travis  [TRAINER_TRAVIS]
+   Sandshrew | Lv 18 | - | - | - | default
+
+>> Picnicker Irene  [TRAINER_IRENE]
+   Shroomish | Lv 17 | - | - | - | default
+   Marill | Lv 17 | - | - | - | default
+
+>> Black Belt Daisuke  [TRAINER_DAISUKE]
+   Machop | Lv 19 | - | - | - | default
+
+>> Cooltrainer Wilton  [TRAINER_WILTON_1]
+   Electrike | Lv 17 | - | - | - | default
+   Wailmer | Lv 17 | - | - | - | default
+   Makuhita | Lv 17 | - | - | - | default
+
+>> Cooltrainer Brooke  [TRAINER_BROOKE_1]
+   Wingull | Lv 17 | - | - | - | default
+   Numel | Lv 17 | - | - | - | default
+   Roselia | Lv 17 | - | - | - | default
+
+>> Kindler Hayden  [TRAINER_HAYDEN]
+   Numel | Lv 18 | - | - | - | default
+
+>> Picnicker Bianca  [TRAINER_BIANCA]
+   Shroomish | Lv 18 | - | - | - | default
+
+>> Camper Tyron  [TRAINER_TYRON]
+   Sandshrew | Lv 19 | - | - | - | default
+
+>> Aroma Lady Celina  [TRAINER_CELINA]
+   Roselia | Lv 18 | - | - | - | default
+
+>> Picnicker Celia  [TRAINER_CELIA]
+   Marill | Lv 22 | - | - | - | default
+   Lombre | Lv 22 | - | - | - | default
+
+>> Ruin Maniac Bryan  [TRAINER_BRYAN]
+   Sandshrew | Lv 22 | - | - | - | default
+   Sandslash | Lv 22 | - | - | - | default
+
+>> Camper Branden  [TRAINER_BRANDEN]
+   Taillow | Lv 22 | - | - | - | default
+   Nuzleaf | Lv 22 | - | - | - | default
+
+
+########## Route 112 ##########
+
+>> Hiker Brice  [TRAINER_BRICE]
+   Numel | Lv 17 | - | - | - | default
+   Machop | Lv 17 | - | - | - | default
+
+>> Hiker Trent  [TRAINER_TRENT_1]
+   Geodude | Lv 16 | - | - | - | default
+   Geodude | Lv 17 | - | - | - | default
+   Geodude | Lv 16 | - | - | - | default
+
+>> Camper Larry  [TRAINER_LARRY]
+   Nuzleaf | Lv 18 | - | - | - | default
+
+>> Picnicker Carol  [TRAINER_CAROL]
+   Taillow | Lv 17 | - | - | - | default
+   Lombre | Lv 17 | - | - | - | default
+
+>> Kindler Bryant  [TRAINER_BRYANT]
+   Numel | Lv 18 | - | - | - | default
+   Slugma | Lv 18 | - | - | - | default
+
+>> Aroma Lady Shayla  [TRAINER_SHAYLA]
+   Shroomish | Lv 18 | - | - | - | default
+   Roselia | Lv 18 | - | - | - | default
+
+
+########## Route 113 ##########
+
+>> Youngster Jaylen  [TRAINER_JAYLEN]
+   Trapinch | Lv 19 | - | - | - | default
+
+>> Youngster Dillon  [TRAINER_DILLON]
+   Aron | Lv 19 | - | - | - | default
+
+>> Parasol Lady Madeline  [TRAINER_MADELINE_1]
+   Numel | Lv 19 | - | - | - | Ember, Tackle, Magnitude, Sunny Day
+
+>> Ninja Boy Lao  [TRAINER_LAO_1]
+   Koffing | Lv 17 | - | - | - | Poison Gas, Tackle, Smog, Self Destruct
+   Koffing | Lv 17 | - | - | - | Poison Gas, Tackle, Smog, Self Destruct
+   Koffing | Lv 17 | - | - | - | Poison Gas, Tackle, Sludge, Self Destruct
+
+>> Ninja Boy Lung  [TRAINER_LUNG]
+   Koffing | Lv 18 | - | - | - | default
+   Ninjask | Lv 18 | - | - | - | default
+
+>> Twins Tori & Tia (double battle)  [TRAINER_TORI_AND_TIA]
+   Spinda | Lv 19 | - | - | - | default
+   Spinda | Lv 19 | - | - | - | default
+
+>> Picnicker Sophie  [TRAINER_SOPHIE]
+   Marill | Lv 17 | - | - | - | default
+   Lombre | Lv 19 | - | - | - | default
+
+>> Bird Keeper Coby  [TRAINER_COBY]
+   Skarmory | Lv 17 | - | - | - | default
+   Swellow | Lv 19 | - | - | - | default
+
+>> Camper Lawrence  [TRAINER_LAWRENCE]
+   Baltoy | Lv 18 | - | - | - | default
+   Sandshrew | Lv 18 | - | - | - | default
+
+>> Pokemaniac Wyatt  [TRAINER_WYATT]
+   Aron | Lv 18 | - | - | - | default
+   Aron | Lv 18 | - | - | - | default
+
+
+########## Route 114 ##########
+
+>> Hiker Lenny  [TRAINER_LENNY]
+   Geodude | Lv 18 | - | - | - | default
+   Machop | Lv 18 | - | - | - | default
+
+>> Hiker Lucas  [TRAINER_LUCAS_1]
+   Geodude | Lv 18 | - | - | - | default
+   Numel | Lv 18 | - | - | - | default
+
+>> Camper Shane  [TRAINER_SHANE]
+   Sandshrew | Lv 18 | - | - | - | default
+   Nuzleaf | Lv 18 | - | - | - | default
+
+>> Picnicker Nancy  [TRAINER_NANCY]
+   Marill | Lv 18 | - | - | - | default
+   Lombre | Lv 18 | - | - | - | default
+
+>> Pokemaniac Steve  [TRAINER_STEVE_1]
+   Aron | Lv 19 | - | - | - | default
+
+>> Kindler Bernie  [TRAINER_BERNIE_1]
+   Slugma | Lv 18 | - | - | - | default
+   Wingull | Lv 18 | - | - | - | default
+
+>> Fisherman Claude  [TRAINER_CLAUDE]
+   Magikarp | Lv 16 | - | - | - | default
+   Goldeen | Lv 17 | - | - | - | default
+   Barboach | Lv 18 | - | - | - | default
+
+>> Fisherman Nolan  [TRAINER_NOLAN]
+   Barboach | Lv 19 | - | - | - | default
+
+>> Sr And Jr Tyra & Ivy (double battle)  [TRAINER_TYRA_AND_IVY]
+   Roselia | Lv 18 | - | - | - | Growth, Stun Spore, Mega Drain, Leech Seed
+   Graveler | Lv 20 | - | - | - | Defense Curl, Rollout, Mud Sport, Rock Throw
+
+>> Picnicker Angelina  [TRAINER_ANGELINA]
+   Lombre | Lv 18 | - | - | - | default
+   Marill | Lv 18 | - | - | - | default
+
+>> Picnicker Charlotte  [TRAINER_CHARLOTTE]
+   Nuzleaf | Lv 19 | - | - | - | default
+
+>> Fisherman Kai  [TRAINER_KAI]
+   Barboach | Lv 19 | - | - | - | default
+
+
+########## Route 115 ##########
+
+>> Expert Timothy  [TRAINER_TIMOTHY_1]
+   Hariyama | Lv 27 | - | - | - | default
+
+>> Black Belt Koichi  [TRAINER_KOICHI]
+   Machop | Lv 24 | - | - | - | default
+   Machoke | Lv 28 | - | - | - | default
+
+>> Black Belt Nob  [TRAINER_NOB_1]
+   Machop | Lv 19 | - | - | - | default
+
+>> Battle Girl Cyndy  [TRAINER_CYNDY_1]
+   Meditite | Lv 18 | - | - | - | default
+   Makuhita | Lv 18 | - | - | - | default
+
+>> Collector Hector  [TRAINER_HECTOR]
+   Zangoose | Lv 18 | - | - | - | default
+   Seviper | Lv 18 | - | - | - | default
+
+>> Triathlete Kyra  [TRAINER_KYRA]
+   Doduo | Lv 26 | - | - | - | default
+   Dodrio | Lv 26 | - | - | - | default
+
+>> Ninja Boy Jaiden  [TRAINER_JAIDEN]
+   Ninjask | Lv 26 | - | - | - | default
+   Gulpin | Lv 26 | - | - | - | default
+
+>> Psychic Alix  [TRAINER_ALIX]
+   Kadabra | Lv 26 | - | - | - | default
+   Kirlia | Lv 26 | - | - | - | default
+
+>> Battle Girl Helene  [TRAINER_HELENE]
+   Meditite | Lv 26 | - | - | - | default
+   Makuhita | Lv 26 | - | - | - | default
+
+>> Psychic Marlene  [TRAINER_MARLENE]
+   Meditite | Lv 18 | - | - | - | default
+   Spoink | Lv 18 | - | - | - | default
+
+
+########## Meteor Falls 1F 2R ##########
+
+>> Dragon Tamer Nicolas  [TRAINER_NICOLAS_1]
+   Altaria | Lv 37 | - | - | - | default
+   Altaria | Lv 37 | - | - | - | default
+
+>> Old Couple John & Jay (double battle)  [TRAINER_JOHN_AND_JAY_1]
+   Medicham | Lv 39 | - | - | - | Psychic, Fire Punch, Psych Up, Protect
+   Hariyama | Lv 39 | - | - | - | Focus Punch, Rock Tomb, Rest, Belly Drum
+
+
+########## Mt Chimney ##########
+
+>> Magma Leader Maxie  [TRAINER_MAXIE_MT_CHIMNEY]
+   Mightyena | Lv 24 | - | - | - | default
+   Zubat | Lv 24 | - | - | - | default
+   Camerupt | Lv 25 | - | - | - | default
+
+>> Magma Admin Tabitha  [TRAINER_TABITHA_MT_CHIMNEY]
+   Numel | Lv 18 | - | - | - | default
+   Poochyena | Lv 20 | - | - | - | default
+   Numel | Lv 22 | - | - | - | default
+   Zubat | Lv 22 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MT_CHIMNEY_2]
+   Zubat | Lv 20 | - | - | - | default
+
+>> Expert Shelby  [TRAINER_SHELBY_1]
+   Meditite | Lv 21 | - | - | - | default
+   Makuhita | Lv 21 | - | - | - | default
+
+>> Beauty Melissa  [TRAINER_MELISSA]
+   Marill | Lv 21 | - | - | - | default
+
+>> Beauty Sheila  [TRAINER_SHEILA]
+   Shroomish | Lv 21 | - | - | - | default
+
+>> Beauty Shirley  [TRAINER_SHIRLEY]
+   Numel | Lv 21 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MT_CHIMNEY_1]
+   Numel | Lv 20 | - | - | - | default
+
+>> Hiker Sawyer  [TRAINER_SAWYER_1]
+   Geodude | Lv 21 | - | - | - | default
+
+
+########## Jagged Pass ##########
+
+>> Team Magma Grunt  [TRAINER_GRUNT_JAGGED_PASS]
+   Poochyena | Lv 22 | - | - | - | default
+   Numel | Lv 22 | - | - | - | default
+
+>> Hiker Eric  [TRAINER_ERIC]
+   Geodude | Lv 20 | - | - | - | default
+   Baltoy | Lv 20 | - | - | - | default
+
+>> Picnicker Diana  [TRAINER_DIANA_1]
+   Shroomish | Lv 19 | - | - | - | default
+   Oddish | Lv 19 | - | - | - | default
+   Swablu | Lv 19 | - | - | - | default
+
+>> Camper Ethan  [TRAINER_ETHAN_1]
+   Zigzagoon | Lv 20 | - | - | - | default
+   Taillow | Lv 20 | - | - | - | default
+
+>> Triathlete Julio  [TRAINER_JULIO]
+   Magnemite | Lv 21 | - | - | - | default
+
+>> Picnicker Autumn  [TRAINER_AUTUMN]
+   Shroomish | Lv 21 | - | - | - | default
+
+
+########## Lavaridge Town Gym 1F ##########
+
+>> Kindler Cole  [TRAINER_COLE]
+   Numel | Lv 23 | - | - | - | default
+
+>> Cooltrainer Gerald  [TRAINER_GERALD]
+   Kecleon | Lv 23 | - | - | - | Flamethrower, Fury Swipes, Feint Attack, Bind
+
+>> Kindler Axle  [TRAINER_AXLE]
+   Numel | Lv 23 | - | - | - | default
+
+>> Battle Girl Danielle  [TRAINER_DANIELLE]
+   Meditite | Lv 23 | - | - | - | Bide, Detect, Confusion, Fire Punch
+
+>> Leader Flannery  [TRAINER_FLANNERY_1]
+   Numel | Lv 24 | - | - | - | Overheat, Take Down, Magnitude, Sunny Day
+   Slugma | Lv 24 | - | - | - | Overheat, Smog, Light Screen, Sunny Day
+   Camerupt | Lv 26 | - | - | - | Overheat, Tackle, Sunny Day, Attract
+   Torkoal | Lv 29 | White Herb | - | - | Overheat, Sunny Day, Body Slam, Attract
+
+>> Kindler Keegan  [TRAINER_KEEGAN]
+   Slugma | Lv 23 | - | - | - | default
+
+>> Kindler Jace  [TRAINER_JACE]
+   Slugma | Lv 23 | - | - | - | default
+
+>> Kindler Jeff  [TRAINER_JEFF]
+   Slugma | Lv 22 | - | - | - | default
+   Slugma | Lv 22 | - | - | - | default
+
+>> Hiker Eli  [TRAINER_ELI]
+   Numel | Lv 23 | - | - | - | default
+
+
+########## Petalburg City Gym ##########
+
+>> Cooltrainer Randall  [TRAINER_RANDALL]
+   Swellow | Lv 26 | - | - | - | Quick Attack, Agility, Wing Attack
+
+>> Cooltrainer Mary  [TRAINER_MARY]
+   Delcatty | Lv 26 | - | - | - | Feint Attack, Shock Wave
+
+>> Cooltrainer Parker  [TRAINER_PARKER]
+   Spinda | Lv 26 | - | - | - | Teeter Dance, Dizzy Punch, Focus Punch
+
+>> Cooltrainer Alexia  [TRAINER_ALEXIA]
+   Wigglytuff | Lv 26 | - | - | - | Defense Curl, Double Edge, Shadow Ball
+
+>> Cooltrainer George  [TRAINER_GEORGE]
+   Slakoth | Lv 26 | Sitrus Berry | - | - | Slack Off, Counter, Shadow Ball
+
+>> Cooltrainer Jody  [TRAINER_JODY]
+   Zangoose | Lv 26 | - | - | - | Swords Dance, Slash
+
+>> Cooltrainer Berke  [TRAINER_BERKE]
+   Vigoroth | Lv 26 | - | - | - | Focus Energy, Slash
+
+>> Leader Norman  [TRAINER_NORMAN_1]
+   Spinda | Lv 27 | - | - | - | Teeter Dance, Psybeam, Facade, Encore
+   Vigoroth | Lv 27 | - | - | - | Slash, Facade, Encore, Feint Attack
+   Linoone | Lv 29 | - | - | - | Slash, Belly Drum, Facade, Headbutt
+   Slaking | Lv 31 | Sitrus Berry | - | - | Counter, Yawn, Facade, Feint Attack
+
+
+########## Route 105 ##########
+
+>> Ruin Maniac Foster  [TRAINER_FOSTER]
+   Sandshrew | Lv 25 | - | - | - | Dig, Slash, Sand Attack, Poison Sting
+   Sandslash | Lv 25 | - | - | - | Dig, Slash, Sand Attack, Poison Sting
+
+>> Swimmer M Luis  [TRAINER_LUIS]
+   Carvanha | Lv 26 | - | - | - | default
+
+>> Swimmer M Dominik  [TRAINER_DOMINIK]
+   Tentacool | Lv 26 | - | - | - | default
+
+>> Swimmer F Beverly  [TRAINER_BEVERLY]
+   Wingull | Lv 25 | - | - | - | default
+   Wailmer | Lv 25 | - | - | - | default
+
+>> Swimmer F Imani  [TRAINER_IMANI]
+   Marill | Lv 26 | - | - | - | default
+
+>> Bird Keeper Josue  [TRAINER_JOSUE]
+   Taillow | Lv 25 | - | - | - | default
+   Wingull | Lv 25 | - | - | - | default
+
+>> Ruin Maniac Andres  [TRAINER_ANDRES_1]
+   Sandshrew | Lv 25 | - | - | - | default
+   Sandshrew | Lv 25 | - | - | - | default
+
+
+########## Abandoned Ship Corridors 1F ##########
+
+>> Tuber M Charlie  [TRAINER_CHARLIE]
+   Marill | Lv 26 | - | - | - | default
+
+
+########## Abandoned Ship Corridors B1F ##########
+
+>> Sailor Duncan  [TRAINER_DUNCAN]
+   Spheal | Lv 25 | - | - | - | default
+   Machoke | Lv 25 | - | - | - | default
+
+
+########## Abandoned Ship Rooms 2 1F ##########
+
+>> Young Couple Kira & Dan (double battle)  [TRAINER_KIRA_AND_DAN_1]
+   Volbeat | Lv 25 | - | - | - | default
+   Illumise | Lv 25 | - | - | - | default
+
+>> Tuber F Jani  [TRAINER_JANI]
+   Marill | Lv 26 | - | - | - | default
+
+>> Ruin Maniac Garrison  [TRAINER_GARRISON]
+   Sandslash | Lv 26 | - | - | - | default
+
+
+########## Abandoned Ship Rooms 1F ##########
+
+>> Youngster Demetrius  [TRAINER_DEMETRIUS]
+   Zigzagoon | Lv 25 | - | - | - | default
+   Electrike | Lv 25 | - | - | - | default
+
+>> Beauty Thalia  [TRAINER_THALIA_1]
+   Wailmer | Lv 25 | - | - | - | default
+   Horsea | Lv 25 | - | - | - | default
+
+
+########## Route 118 ##########
+
+>> Aroma Lady Rose  [TRAINER_ROSE_1]
+   Roselia | Lv 14 | - | - | - | default
+   Shroomish | Lv 14 | - | - | - | default
+   Roselia | Lv 14 | - | - | - | default
+
+>> Fisherman Barny  [TRAINER_BARNY]
+   Tentacool | Lv 25 | - | - | - | default
+   Carvanha | Lv 25 | - | - | - | default
+
+>> Fisherman Wade  [TRAINER_WADE]
+   Tentacool | Lv 16 | - | - | - | default
+
+>> Guitarist Dalton  [TRAINER_DALTON_1]
+   Magnemite | Lv 15 | - | - | - | default
+   Whismur | Lv 15 | - | - | - | default
+
+>> Bird Keeper Perry  [TRAINER_PERRY]
+   Wingull | Lv 26 | - | - | - | default
+
+>> Bird Keeper Chester  [TRAINER_CHESTER]
+   Taillow | Lv 25 | - | - | - | default
+   Swellow | Lv 25 | - | - | - | default
+
+>> Youngster Deandre  [TRAINER_DEANDRE]
+   Zigzagoon | Lv 14 | - | - | - | default
+   Aron | Lv 14 | - | - | - | default
+   Electrike | Lv 14 | - | - | - | default
+
+
+########## Route 119 ##########
+
+>> Rival May  [TRAINER_MAY_ROUTE_119_TREECKO]
+   Pelipper | Lv 29 | - | - | - | default
+   Lombre | Lv 29 | - | - | - | default
+   Combusken | Lv 31 | - | - | - | default
+
+>> Rival May  [TRAINER_MAY_ROUTE_119_TORCHIC]
+   Lombre | Lv 29 | - | - | - | default
+   Slugma | Lv 29 | - | - | - | default
+   Marshtomp | Lv 31 | - | - | - | default
+
+>> Rival May  [TRAINER_MAY_ROUTE_119_MUDKIP]
+   Slugma | Lv 29 | - | - | - | default
+   Lombre | Lv 29 | - | - | - | default
+   Grovyle | Lv 31 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_119_TREECKO]
+   Pelipper | Lv 29 | - | - | - | default
+   Lombre | Lv 29 | - | - | - | default
+   Combusken | Lv 31 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_119_TORCHIC]
+   Lombre | Lv 29 | - | - | - | default
+   Slugma | Lv 29 | - | - | - | default
+   Marshtomp | Lv 31 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_119_MUDKIP]
+   Slugma | Lv 29 | - | - | - | default
+   Pelipper | Lv 29 | - | - | - | default
+   Grovyle | Lv 31 | - | - | - | default
+
+>> Bug Maniac Brent  [TRAINER_BRENT]
+   Surskit | Lv 26 | - | - | - | default
+
+>> Bug Maniac Donald  [TRAINER_DONALD]
+   Wurmple | Lv 24 | - | - | - | default
+   Silcoon | Lv 24 | - | - | - | default
+   Beautifly | Lv 24 | - | - | - | default
+
+>> Bug Maniac Taylor  [TRAINER_TAYLOR]
+   Wurmple | Lv 27 | - | - | - | default
+   Cascoon | Lv 27 | - | - | - | default
+   Dustox | Lv 27 | - | - | - | default
+
+>> Bug Catcher Doug  [TRAINER_DOUG]
+   Nincada | Lv 28 | - | - | - | default
+   Ninjask | Lv 28 | - | - | - | default
+
+>> Bug Catcher Greg  [TRAINER_GREG]
+   Volbeat | Lv 25 | - | - | - | default
+   Illumise | Lv 25 | - | - | - | default
+
+>> Bug Catcher Kent  [TRAINER_KENT]
+   Ninjask | Lv 25 | - | - | - | default
+
+>> Pkmn Ranger Jackson  [TRAINER_JACKSON_1]
+   Breloom | Lv 27 | - | - | - | default
+
+>> Pkmn Ranger Catherine  [TRAINER_CATHERINE_1]
+   Gloom | Lv 26 | - | - | - | default
+   Roselia | Lv 26 | - | - | - | default
+
+>> Bird Keeper Hugh  [TRAINER_HUGH]
+   Wingull | Lv 25 | - | - | - | default
+   Tropius | Lv 25 | - | - | - | default
+
+>> Bird Keeper Phil  [TRAINER_PHIL]
+   Swellow | Lv 26 | - | - | - | default
+
+>> Ninja Boy Yasu  [TRAINER_YASU]
+   Ninjask | Lv 26 | - | - | - | default
+
+>> Ninja Boy Takashi  [TRAINER_TAKASHI]
+   Ninjask | Lv 25 | - | - | - | default
+   Koffing | Lv 25 | - | - | - | default
+
+>> Ninja Boy Hideo  [TRAINER_HIDEO]
+   Koffing | Lv 25 | - | - | - | Tackle, Self Destruct, Sludge, Smokescreen
+   Koffing | Lv 25 | - | - | - | Tackle, Poison Gas, Sludge, Smokescreen
+
+>> Fisherman Chris  [TRAINER_CHRIS]
+   Magikarp | Lv 29 | - | - | - | default
+   Tentacool | Lv 20 | - | - | - | default
+   Feebas | Lv 26 | - | - | - | default
+   Carvanha | Lv 23 | - | - | - | default
+
+>> Guitarist Fabian  [TRAINER_FABIAN]
+   Manectric | Lv 26 | - | - | - | default
+
+>> Kindler Dayton  [TRAINER_DAYTON]
+   Slugma | Lv 25 | - | - | - | default
+   Numel | Lv 25 | - | - | - | default
+
+>> Parasol Lady Rachel  [TRAINER_RACHEL]
+   Goldeen | Lv 26 | - | - | - | default
+
+
+########## Route 119 Weather Institute 1F ##########
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_WEATHER_INST_1]
+   Zubat | Lv 27 | - | - | - | default
+   Poochyena | Lv 27 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_WEATHER_INST_4]
+   Carvanha | Lv 28 | - | - | - | default
+
+
+########## Route 119 Weather Institute 2F ##########
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_WEATHER_INST_5]
+   Zubat | Lv 27 | - | - | - | default
+   Poochyena | Lv 27 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_WEATHER_INST_2]
+   Poochyena | Lv 27 | - | - | - | default
+   Carvanha | Lv 27 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_WEATHER_INST_3]
+   Poochyena | Lv 26 | - | - | - | default
+   Zubat | Lv 26 | - | - | - | default
+   Carvanha | Lv 26 | - | - | - | default
+
+>> Aqua Admin Shelly  [TRAINER_SHELLY_WEATHER_INSTITUTE]
+   Carvanha | Lv 28 | - | - | - | default
+   Mightyena | Lv 28 | - | - | - | default
+
+
+########## Fortree City Gym ##########
+
+>> Leader Winona  [TRAINER_WINONA_1]
+   Swablu | Lv 29 | - | - | - | Perish Song, Mirror Move, Safeguard, Aerial Ace
+   Tropius | Lv 29 | - | - | - | Sunny Day, Aerial Ace, Solar Beam, Synthesis
+   Pelipper | Lv 30 | - | - | - | Water Gun, Supersonic, Protect, Aerial Ace
+   Skarmory | Lv 31 | - | - | - | Sand Attack, Fury Attack, Steel Wing, Aerial Ace
+   Altaria | Lv 33 | Oran Berry | - | - | Earthquake, Dragon Breath, Dragon Dance, Aerial Ace
+
+>> Bird Keeper Jared  [TRAINER_JARED]
+   Doduo | Lv 27 | - | - | - | default
+   Skarmory | Lv 27 | - | - | - | default
+   Tropius | Lv 27 | - | - | - | default
+
+>> Bird Keeper Edwardo  [TRAINER_EDWARDO]
+   Doduo | Lv 29 | - | - | - | default
+   Pelipper | Lv 29 | - | - | - | default
+
+>> Camper Flint  [TRAINER_FLINT]
+   Swellow | Lv 29 | - | - | - | default
+   Xatu | Lv 29 | - | - | - | default
+
+>> Picnicker Ashley  [TRAINER_ASHLEY]
+   Swablu | Lv 27 | - | - | - | default
+   Swablu | Lv 27 | - | - | - | default
+   Swablu | Lv 27 | - | - | - | default
+
+>> Bird Keeper Humberto  [TRAINER_HUMBERTO]
+   Skarmory | Lv 30 | - | - | - | default
+
+>> Bird Keeper Darius  [TRAINER_DARIUS]
+   Tropius | Lv 30 | - | - | - | default
+
+
+########## Route 120 ##########
+
+>> Bird Keeper Colin  [TRAINER_COLIN]
+   Wingull | Lv 28 | - | - | - | default
+   Natu | Lv 28 | - | - | - | default
+
+>> Bird Keeper Robert  [TRAINER_ROBERT_1]
+   Swablu | Lv 29 | - | - | - | default
+
+>> Pkmn Ranger Lorenzo  [TRAINER_LORENZO]
+   Seedot | Lv 28 | - | - | - | default
+   Nuzleaf | Lv 28 | - | - | - | default
+   Lombre | Lv 28 | - | - | - | default
+
+>> Pkmn Ranger Jenna  [TRAINER_JENNA]
+   Lotad | Lv 28 | - | - | - | default
+   Lombre | Lv 28 | - | - | - | default
+   Nuzleaf | Lv 28 | - | - | - | default
+
+>> Bug Maniac Jeffrey  [TRAINER_JEFFREY_1]
+   Surskit | Lv 27 | - | - | - | default
+   Surskit | Lv 27 | - | - | - | default
+   Surskit | Lv 27 | - | - | - | default
+
+>> Cooltrainer Jennifer  [TRAINER_JENNIFER]
+   Sableye | Lv 30 | - | - | - | default
+
+>> Ruin Maniac Chip  [TRAINER_CHIP]
+   Baltoy | Lv 27 | - | - | - | Psybeam, Self Destruct, Sandstorm, Ancient Power
+   Sandshrew | Lv 27 | - | - | - | Dig, Slash, Sand Attack, Poison Sting
+   Sandslash | Lv 27 | - | - | - | Dig, Slash, Sand Attack, Poison Sting
+
+>> Parasol Lady Clarissa  [TRAINER_CLARISSA]
+   Roselia | Lv 28 | - | - | - | default
+   Wailmer | Lv 28 | - | - | - | default
+
+>> Parasol Lady Angelica  [TRAINER_ANGELICA]
+   Castform | Lv 30 | - | - | - | Rain Dance, Weather Ball, Thunder, Water Pulse
+
+>> Ninja Boy Keigo  [TRAINER_KEIGO]
+   Koffing | Lv 28 | - | - | - | Poison Gas, Self Destruct, Sludge, Smokescreen
+   Ninjask | Lv 28 | - | - | - | Sand Attack, Double Team, Fury Cutter, Swords Dance
+
+>> Ninja Boy Riley  [TRAINER_RILEY]
+   Nincada | Lv 28 | - | - | - | Leech Life, Fury Swipes, Mind Reader, Dig
+   Koffing | Lv 28 | - | - | - | Tackle, Self Destruct, Sludge, Smokescreen
+
+>> Cooltrainer Leonel  [TRAINER_LEONEL]
+   Manectric | Lv 30 | - | - | - | Thunder, Quick Attack, Thunder Wave
+
+>> Battle Girl Callie  [TRAINER_CALLIE]
+   Meditite | Lv 28 | - | - | - | default
+   Makuhita | Lv 28 | - | - | - | default
+
+
+########## Route 121 ##########
+
+>> Pokefan Vanessa  [TRAINER_VANESSA]
+   Pikachu | Lv 30 | Oran Berry | - | - | default
+
+>> Gentleman Walter  [TRAINER_WALTER_1]
+   Manectric | Lv 29 | - | - | - | default
+
+>> Hex Maniac Tammy  [TRAINER_TAMMY]
+   Duskull | Lv 29 | - | - | - | default
+   Shuppet | Lv 29 | - | - | - | default
+
+>> Sr And Jr Kate & Joy (double battle)  [TRAINER_KATE_AND_JOY]
+   Spinda | Lv 30 | - | - | - | Hypnosis, Psybeam, Dizzy Punch, Teeter Dance
+   Slaking | Lv 32 | - | - | - | Focus Punch, Yawn, Slack Off, Feint Attack
+
+>> Beauty Jessica  [TRAINER_JESSICA_1]
+   Kecleon | Lv 29 | - | - | - | Bind, Lick, Fury Swipes, Feint Attack
+   Seviper | Lv 29 | - | - | - | Poison Tail, Screech, Glare, Crunch
+
+>> Bug Maniac Cale  [TRAINER_CALE]
+   Dustox | Lv 29 | - | - | - | default
+   Beautifly | Lv 29 | - | - | - | default
+
+>> Pkmn Breeder Myles  [TRAINER_MYLES]
+   Makuhita | Lv 25 | - | - | - | default
+   Wingull | Lv 25 | - | - | - | default
+   Tropius | Lv 25 | - | - | - | default
+   Zigzagoon | Lv 25 | - | - | - | default
+   Electrike | Lv 25 | - | - | - | default
+   Numel | Lv 25 | - | - | - | default
+
+>> Pkmn Breeder Pat  [TRAINER_PAT]
+   Poochyena | Lv 25 | - | - | - | default
+   Shroomish | Lv 25 | - | - | - | default
+   Electrike | Lv 25 | - | - | - | default
+   Marill | Lv 25 | - | - | - | default
+   Sandshrew | Lv 25 | - | - | - | default
+   Gulpin | Lv 25 | - | - | - | default
+
+>> Cooltrainer Marcel  [TRAINER_MARCEL]
+   Manectric | Lv 29 | - | - | - | default
+   Shiftry | Lv 29 | - | - | - | default
+
+>> Cooltrainer Cristin  [TRAINER_CRISTIN_1]
+   Loudred | Lv 29 | - | - | - | default
+   Vigoroth | Lv 29 | - | - | - | default
+
+
+########## Route 123 ##########
+
+>> Cooltrainer Wendy  [TRAINER_WENDY]
+   Mawile | Lv 29 | - | - | - | Baton Pass, Feint Attack, Fake Tears, Bite
+   Roselia | Lv 29 | - | - | - | Mega Drain, Magical Leaf, Grass Whistle, Leech Seed
+   Pelipper | Lv 29 | - | - | - | Fly, Water Gun, Mist, Protect
+
+>> Cooltrainer Braxton  [TRAINER_BRAXTON]
+   Swellow | Lv 28 | - | - | - | Focus Energy, Quick Attack, Wing Attack, Endeavor
+   Trapinch | Lv 28 | - | - | - | Bite, Dig, Feint Attack, Sand Tomb
+   Wailmer | Lv 28 | - | - | - | Rollout, Whirlpool, Astonish, Water Pulse
+   Magneton | Lv 28 | - | - | - | Thunderbolt, Supersonic, Thunder Wave, Sonic Boom
+   Shiftry | Lv 28 | - | - | - | Giga Drain, Feint Attack, Double Team, Swagger
+
+>> Aroma Lady Violet  [TRAINER_VIOLET]
+   Roselia | Lv 26 | - | - | - | default
+   Gloom | Lv 26 | - | - | - | default
+
+>> Psychic Cameron  [TRAINER_CAMERON_1]
+   Solrock | Lv 31 | - | - | - | default
+
+>> Psychic Jacki  [TRAINER_JACKI_1]
+   Kadabra | Lv 30 | - | - | - | default
+   Lunatone | Lv 30 | - | - | - | default
+
+>> Twins Miu & Yuki (double battle)  [TRAINER_MIU_AND_YUKI]
+   Beautifly | Lv 26 | - | - | - | default
+   Dustox | Lv 26 | - | - | - | default
+
+>> Hex Maniac Kindra  [TRAINER_KINDRA]
+   Duskull | Lv 30 | - | - | - | default
+   Shuppet | Lv 30 | - | - | - | default
+
+>> Expert Fredrick  [TRAINER_FREDRICK]
+   Makuhita | Lv 30 | - | - | - | default
+   Machoke | Lv 30 | - | - | - | default
+
+>> Bird Keeper Alberto  [TRAINER_ALBERTO]
+   Pelipper | Lv 30 | - | - | - | default
+   Xatu | Lv 30 | - | - | - | default
+
+>> Collector Ed  [TRAINER_ED]
+   Zangoose | Lv 30 | - | - | - | default
+   Seviper | Lv 30 | - | - | - | default
+
+>> Parasol Lady Kayley  [TRAINER_KAYLEY]
+   Castform | Lv 31 | - | - | - | Sunny Day, Weather Ball, Flamethrower, Solar Beam
+
+>> Ninja Boy Jonas  [TRAINER_JONAS]
+   Koffing | Lv 31 | - | - | - | Toxic, Thunder, Self Destruct, Sludge Bomb
+
+>> Cooltrainer 2 Jazmyn  [TRAINER_JAZMYN]
+   Absol | Lv 27 | - | - | - | default
+
+>> Bug Catcher Davis  [TRAINER_DAVIS]
+   Pinsir | Lv 27 | - | - | - | default
+
+>> Guitarist Fernando  [TRAINER_FERNANDO_1]
+   Electrike | Lv 30 | - | - | - | default
+   Loudred | Lv 30 | - | - | - | default
+
+
+########## Mt Pyre 2F ##########
+
+>> Pokemaniac Mark  [TRAINER_MARK]
+   Rhyhorn | Lv 31 | - | - | - | default
+
+>> Young Couple Dez & Luke (double battle)  [TRAINER_DEZ_AND_LUKE]
+   Delcatty | Lv 31 | - | - | - | default
+   Manectric | Lv 31 | - | - | - | default
+
+>> Hex Maniac Leah  [TRAINER_LEAH]
+   Spoink | Lv 31 | - | - | - | default
+
+>> Black Belt Zander  [TRAINER_ZANDER]
+   Hariyama | Lv 31 | - | - | - | default
+
+
+########## Mt Pyre 3F ##########
+
+>> Psychic William  [TRAINER_WILLIAM]
+   Ralts | Lv 26 | - | - | - | default
+   Ralts | Lv 26 | - | - | - | default
+   Kirlia | Lv 26 | - | - | - | default
+
+>> Psychic Kayla  [TRAINER_KAYLA]
+   Wobbuffet | Lv 26 | - | - | - | default
+   Natu | Lv 26 | - | - | - | default
+   Kadabra | Lv 26 | - | - | - | default
+
+>> Pkmn Breeder Gabrielle  [TRAINER_GABRIELLE_1]
+   Skitty | Lv 26 | - | - | - | default
+   Poochyena | Lv 26 | - | - | - | default
+   Zigzagoon | Lv 26 | - | - | - | default
+   Lotad | Lv 26 | - | - | - | default
+   Seedot | Lv 26 | - | - | - | default
+   Taillow | Lv 26 | - | - | - | default
+
+
+########## Mt Pyre 4F ##########
+
+>> Black Belt Atsushi  [TRAINER_ATSUSHI]
+   Hariyama | Lv 32 | - | - | - | default
+
+
+########## Mt Pyre 5F ##########
+
+>> Hex Maniac Tasha  [TRAINER_TASHA]
+   Shuppet | Lv 32 | - | - | - | default
+
+
+########## Mt Pyre 6F ##########
+
+>> Hex Maniac Valerie  [TRAINER_VALERIE_1]
+   Sableye | Lv 32 | - | - | - | default
+
+>> Psychic Cedric  [TRAINER_CEDRIC]
+   Wobbuffet | Lv 32 | - | - | - | Destiny Bond, Safeguard, Counter, Mirror Coat
+
+
+########## Mt Pyre Summit ##########
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_MT_PYRE_1]
+   Zubat | Lv 32 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_MT_PYRE_2]
+   Carvanha | Lv 32 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_MT_PYRE_3]
+   Poochyena | Lv 30 | - | - | - | default
+   Carvanha | Lv 30 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_MT_PYRE_4]
+   Wailmer | Lv 30 | - | - | - | default
+   Zubat | Lv 30 | - | - | - | default
+
+
+########## Lilycove City ##########
+
+>> Rival May  [TRAINER_MAY_LILYCOVE_TREECKO]
+   Tropius | Lv 31 | - | - | - | default
+   Pelipper | Lv 32 | - | - | - | default
+   Ludicolo | Lv 32 | - | - | - | default
+   Combusken | Lv 34 | - | - | - | default
+
+>> Rival May  [TRAINER_MAY_LILYCOVE_TORCHIC]
+   Tropius | Lv 31 | - | - | - | default
+   Ludicolo | Lv 32 | - | - | - | default
+   Slugma | Lv 32 | - | - | - | default
+   Marshtomp | Lv 34 | - | - | - | default
+
+>> Rival May  [TRAINER_MAY_LILYCOVE_MUDKIP]
+   Tropius | Lv 31 | - | - | - | default
+   Slugma | Lv 32 | - | - | - | default
+   Pelipper | Lv 32 | - | - | - | default
+   Grovyle | Lv 34 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_LILYCOVE_TREECKO]
+   Tropius | Lv 31 | - | - | - | default
+   Pelipper | Lv 32 | - | - | - | default
+   Ludicolo | Lv 32 | - | - | - | default
+   Combusken | Lv 34 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_LILYCOVE_TORCHIC]
+   Tropius | Lv 31 | - | - | - | default
+   Ludicolo | Lv 32 | - | - | - | default
+   Slugma | Lv 32 | - | - | - | default
+   Marshtomp | Lv 34 | - | - | - | default
+
+>> Rival Brendan  [TRAINER_BRENDAN_LILYCOVE_MUDKIP]
+   Tropius | Lv 31 | - | - | - | default
+   Slugma | Lv 32 | - | - | - | default
+   Pelipper | Lv 32 | - | - | - | default
+   Grovyle | Lv 34 | - | - | - | default
+
+
+########## Magma Hideout 1F ##########
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_1]
+   Zubat | Lv 29 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_2]
+   Poochyena | Lv 29 | - | - | - | default
+
+
+########## Magma Hideout 2F 1R ##########
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_14]
+   Mightyena | Lv 29 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_3]
+   Numel | Lv 29 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_4]
+   Baltoy | Lv 28 | - | - | - | default
+   Zubat | Lv 28 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_5]
+   Baltoy | Lv 28 | - | - | - | default
+   Numel | Lv 28 | - | - | - | default
+
+
+########## Magma Hideout 2F 2R ##########
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_15]
+   Numel | Lv 29 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_6]
+   Mightyena | Lv 29 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_7]
+   Zubat | Lv 29 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_8]
+   Poochyena | Lv 29 | - | - | - | default
+
+
+########## Magma Hideout 3F 1R ##########
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_9]
+   Zubat | Lv 29 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_16]
+   Baltoy | Lv 29 | - | - | - | default
+
+
+########## Magma Hideout 3F 2R ##########
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_10]
+   Mightyena | Lv 29 | - | - | - | default
+
+
+########## Magma Hideout 4F ##########
+
+>> Magma Leader Maxie  [TRAINER_MAXIE_MAGMA_HIDEOUT]
+   Mightyena | Lv 37 | - | - | - | default
+   Crobat | Lv 38 | - | - | - | default
+   Camerupt | Lv 39 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_11]
+   Baltoy | Lv 29 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_12]
+   Numel | Lv 29 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_MAGMA_HIDEOUT_13]
+   Zubat | Lv 29 | - | - | - | default
+
+>> Magma Admin Tabitha  [TRAINER_TABITHA_MAGMA_HIDEOUT]
+   Numel | Lv 26 | - | - | - | default
+   Mightyena | Lv 28 | - | - | - | default
+   Zubat | Lv 30 | - | - | - | default
+   Camerupt | Lv 33 | - | - | - | default
+
+
+########## Aqua Hideout 1F ##########
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_AQUA_HIDEOUT_1]
+   Poochyena | Lv 32 | - | - | - | default
+
+
+########## Aqua Hideout B1F ##########
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_AQUA_HIDEOUT_2]
+   Zubat | Lv 31 | - | - | - | default
+   Carvanha | Lv 31 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_AQUA_HIDEOUT_3]
+   Zubat | Lv 32 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_AQUA_HIDEOUT_5]
+   Carvanha | Lv 32 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_AQUA_HIDEOUT_7]
+   Poochyena | Lv 31 | - | - | - | default
+   Zubat | Lv 31 | - | - | - | default
+
+
+########## Aqua Hideout B2F ##########
+
+>> Aqua Admin Matt  [TRAINER_MATT]
+   Mightyena | Lv 34 | - | - | - | default
+   Golbat | Lv 34 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_AQUA_HIDEOUT_4]
+   Carvanha | Lv 32 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_AQUA_HIDEOUT_6]
+   Zubat | Lv 32 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_AQUA_HIDEOUT_8]
+   Carvanha | Lv 32 | - | - | - | default
+
+
+########## SSTidal Corridor ##########
+
+>> Sailor Phillip  [TRAINER_PHILLIP]
+   Tentacruel | Lv 44 | - | - | - | default
+   Machoke | Lv 44 | - | - | - | default
+
+>> Sailor Leonard  [TRAINER_LEONARD]
+   Machop | Lv 43 | - | - | - | default
+   Pelipper | Lv 43 | - | - | - | default
+   Machoke | Lv 43 | - | - | - | default
+
+>> Pokefan Colton  [TRAINER_COLTON]
+   Skitty | Lv 22 | Oran Berry | - | - | Assist, Charm, Feint Attack, Heal Bell
+   Skitty | Lv 36 | Oran Berry | - | - | Assist, Charm, Feint Attack, Heal Bell
+   Skitty | Lv 40 | Oran Berry | - | - | Assist, Charm, Feint Attack, Heal Bell
+   Skitty | Lv 12 | Oran Berry | - | - | Assist, Charm, Feint Attack, Heal Bell
+   Skitty | Lv 30 | Oran Berry | - | - | Assist, Charm, Feint Attack, Heal Bell
+   Delcatty | Lv 42 | Oran Berry | - | - | Assist, Charm, Feint Attack, Heal Bell
+
+>> Gentleman Micah  [TRAINER_MICAH]
+   Manectric | Lv 44 | - | - | - | default
+   Manectric | Lv 44 | - | - | - | default
+
+>> Gentleman Thomas  [TRAINER_THOMAS]
+   Zangoose | Lv 45 | - | - | - | default
+
+>> Young Couple Lea & Jed (double battle)  [TRAINER_LEA_AND_JED]
+   Luvdisc | Lv 45 | - | - | - | default
+   Luvdisc | Lv 45 | - | - | - | default
+
+>> Rich Boy Garret  [TRAINER_GARRET]
+   Azumarill | Lv 45 | Nugget | - | - | default
+
+>> Lady Naomi  [TRAINER_NAOMI]
+   Roselia | Lv 45 | Nugget | - | - | default
+
+
+########## Route 124 ##########
+
+>> Swimmer M Spencer  [TRAINER_SPENCER]
+   Tentacool | Lv 33 | - | - | - | default
+   Wingull | Lv 33 | - | - | - | default
+
+>> Swimmer M Roland  [TRAINER_ROLAND]
+   Carvanha | Lv 34 | - | - | - | default
+
+>> Swimmer F Jenny  [TRAINER_JENNY_1]
+   Wailmer | Lv 34 | - | - | - | default
+
+>> Swimmer F Grace  [TRAINER_GRACE]
+   Marill | Lv 34 | - | - | - | default
+
+>> Swimmer M Chad  [TRAINER_CHAD]
+   Tentacool | Lv 33 | - | - | - | default
+   Wailmer | Lv 33 | - | - | - | default
+
+>> Sis And Bro Lila & Roy (double battle)  [TRAINER_LILA_AND_ROY_1]
+   Chinchou | Lv 34 | - | - | - | default
+   Carvanha | Lv 33 | - | - | - | default
+
+>> Swimmer M Declan  [TRAINER_DECLAN]
+   Gyarados | Lv 34 | - | - | - | default
+
+>> Triathlete Isabella  [TRAINER_ISABELLA]
+   Staryu | Lv 34 | - | - | - | default
+
+
+########## Route 125 ##########
+
+>> Swimmer M Nolen  [TRAINER_NOLEN]
+   Tentacruel | Lv 34 | - | - | - | default
+
+>> Swimmer M Stan  [TRAINER_STAN]
+   Horsea | Lv 34 | - | - | - | default
+
+>> Swimmer F Tanya  [TRAINER_TANYA]
+   Luvdisc | Lv 34 | - | - | - | default
+
+>> Swimmer F Sharon  [TRAINER_SHARON]
+   Seaking | Lv 34 | - | - | - | default
+
+>> Sailor Ernest  [TRAINER_ERNEST_1]
+   Wingull | Lv 33 | - | - | - | default
+   Machoke | Lv 33 | - | - | - | default
+
+>> Sr And Jr Kim & Iris (double battle)  [TRAINER_KIM_AND_IRIS]
+   Swablu | Lv 32 | - | - | - | Sing, Fury Attack, Safeguard, Aerial Ace
+   Numel | Lv 35 | - | - | - | Flamethrower, Take Down, Rest, Earthquake
+
+>> Bird Keeper Presley  [TRAINER_PRESLEY]
+   Tropius | Lv 33 | - | - | - | default
+   Xatu | Lv 33 | - | - | - | default
+
+>> Expert Auron  [TRAINER_AURON]
+   Manectric | Lv 33 | - | - | - | default
+   Machamp | Lv 33 | - | - | - | default
+
+
+########## Route 126 ##########
+
+>> Swimmer M Barry  [TRAINER_BARRY]
+   Gyarados | Lv 34 | - | - | - | default
+
+>> Swimmer M Dean  [TRAINER_DEAN]
+   Carvanha | Lv 31 | - | - | - | default
+   Wingull | Lv 31 | - | - | - | default
+   Carvanha | Lv 31 | - | - | - | default
+
+>> Swimmer F Nikki  [TRAINER_NIKKI]
+   Marill | Lv 33 | - | - | - | default
+   Spheal | Lv 33 | - | - | - | default
+
+>> Swimmer F Brenda  [TRAINER_BRENDA]
+   Goldeen | Lv 34 | - | - | - | default
+
+>> Swimmer M Leonardo  [TRAINER_LEONARDO]
+   Carvanha | Lv 34 | - | - | - | default
+
+>> Triathlete Isobel  [TRAINER_ISOBEL]
+   Staryu | Lv 34 | - | - | - | default
+
+>> Swimmer F Sienna  [TRAINER_SIENNA]
+   Luvdisc | Lv 33 | - | - | - | default
+   Luvdisc | Lv 33 | - | - | - | default
+
+>> Triathlete Pablo  [TRAINER_PABLO_1]
+   Staryu | Lv 33 | - | - | - | default
+   Staryu | Lv 33 | - | - | - | default
+
+
+########## Route 127 ##########
+
+>> Triathlete Camden  [TRAINER_CAMDEN]
+   Staryu | Lv 33 | - | - | - | default
+   Staryu | Lv 33 | - | - | - | default
+
+>> Triathlete Donny  [TRAINER_DONNY]
+   Wingull | Lv 26 | - | - | - | default
+   Staryu | Lv 34 | - | - | - | default
+
+>> Fisherman Jonah  [TRAINER_JONAH]
+   Wailmer | Lv 30 | - | - | - | default
+   Tentacool | Lv 31 | - | - | - | default
+   Sharpedo | Lv 32 | - | - | - | default
+
+>> Fisherman Henry  [TRAINER_HENRY]
+   Carvanha | Lv 31 | - | - | - | default
+   Tentacruel | Lv 34 | - | - | - | default
+
+>> Fisherman Roger  [TRAINER_ROGER]
+   Magikarp | Lv 15 | - | - | - | default
+   Magikarp | Lv 25 | - | - | - | default
+   Gyarados | Lv 35 | - | - | - | default
+
+>> Bird Keeper Aidan  [TRAINER_AIDAN]
+   Swellow | Lv 32 | - | - | - | default
+   Skarmory | Lv 32 | - | - | - | default
+
+>> Cooltrainer Athena  [TRAINER_ATHENA]
+   Manectric | Lv 32 | - | - | - | Thunder, Thunder Wave, Quick Attack
+   Linoone | Lv 32 | - | - | - | Surf, Thief
+
+>> Black Belt Koji  [TRAINER_KOJI_1]
+   Machoke | Lv 34 | - | - | - | default
+
+
+########## Mossdeep City Gym ##########
+
+>> Leader Tate&Liza (double battle)  [TRAINER_TATE_AND_LIZA_1]
+   Claydol | Lv 41 | - | - | - | Earthquake, Ancient Power, Psychic, Light Screen
+   Xatu | Lv 41 | - | - | - | Psychic, Sunny Day, Confuse Ray, Calm Mind
+   Lunatone | Lv 42 | Sitrus Berry | - | - | Light Screen, Psychic, Hypnosis, Calm Mind
+   Solrock | Lv 42 | Sitrus Berry | - | - | Sunny Day, Solar Beam, Psychic, Flamethrower
+
+>> Psychic Preston  [TRAINER_PRESTON]
+   Kirlia | Lv 36 | - | - | - | default
+
+>> Psychic Virgil  [TRAINER_VIRGIL]
+   Ralts | Lv 36 | - | - | - | default
+
+>> Psychic Blake  [TRAINER_BLAKE]
+   Girafarig | Lv 36 | - | - | - | default
+
+>> Psychic Hannah  [TRAINER_HANNAH]
+   Kirlia | Lv 36 | - | - | - | default
+
+>> Psychic Samantha  [TRAINER_SAMANTHA]
+   Xatu | Lv 36 | - | - | - | default
+
+>> Psychic Maura  [TRAINER_MAURA]
+   Kadabra | Lv 36 | - | - | - | default
+
+>> Hex Maniac Sylvia  [TRAINER_SYLVIA]
+   Meditite | Lv 36 | - | - | - | default
+
+>> Gentleman Nate  [TRAINER_NATE]
+   Spoink | Lv 36 | - | - | - | default
+
+>> Psychic Macey  [TRAINER_MACEY]
+   Natu | Lv 36 | - | - | - | default
+
+>> Gentleman Clifford  [TRAINER_CLIFFORD]
+   Girafarig | Lv 36 | - | - | - | default
+
+>> Psychic Nicholas  [TRAINER_NICHOLAS]
+   Wobbuffet | Lv 36 | - | - | - | default
+
+>> Hex Maniac Kathleen  [TRAINER_KATHLEEN]
+   Kadabra | Lv 36 | - | - | - | default
+
+
+########## Mossdeep City Space Center 1F ##########
+
+>> Team Magma Grunt  [TRAINER_GRUNT_SPACE_CENTER_3]
+   Zubat | Lv 31 | - | - | - | default
+   Poochyena | Lv 31 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_SPACE_CENTER_1]
+   Numel | Lv 32 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_SPACE_CENTER_4]
+   Baltoy | Lv 32 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_SPACE_CENTER_2]
+   Mightyena | Lv 26 | - | - | - | default
+   Mightyena | Lv 28 | - | - | - | default
+   Numel | Lv 30 | - | - | - | default
+
+
+########## Mossdeep City Space Center 2F ##########
+
+>> Team Magma Grunt  [TRAINER_GRUNT_SPACE_CENTER_5]
+   Zubat | Lv 32 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_SPACE_CENTER_6]
+   Mightyena | Lv 32 | - | - | - | default
+
+>> Team Magma Grunt  [TRAINER_GRUNT_SPACE_CENTER_7]
+   Baltoy | Lv 32 | - | - | - | default
+
+>> Magma Leader Maxie  [TRAINER_MAXIE_MOSSDEEP]
+   Mightyena | Lv 42 | - | - | - | default
+   Crobat | Lv 43 | - | - | - | default
+   Camerupt | Lv 44 | - | - | - | default
+
+>> Magma Admin Tabitha  [TRAINER_TABITHA_MOSSDEEP]
+   Camerupt | Lv 36 | - | - | - | default
+   Mightyena | Lv 38 | - | - | - | default
+   Golbat | Lv 40 | - | - | - | default
+
+
+########## Route 128 ##########
+
+>> Triathlete Isaiah  [TRAINER_ISAIAH_1]
+   Staryu | Lv 35 | - | - | - | default
+
+>> Triathlete Katelyn  [TRAINER_KATELYN_1]
+   Staryu | Lv 35 | - | - | - | default
+
+>> Cooltrainer Alexa  [TRAINER_ALEXA]
+   Gloom | Lv 34 | - | - | - | default
+   Azumarill | Lv 34 | - | - | - | default
+
+>> Cooltrainer Ruben  [TRAINER_RUBEN]
+   Shiftry | Lv 34 | - | - | - | default
+   Nosepass | Lv 34 | - | - | - | default
+
+>> Fisherman Wayne  [TRAINER_WAYNE]
+   Tentacool | Lv 31 | - | - | - | default
+   Tentacool | Lv 31 | - | - | - | default
+   Wailmer | Lv 36 | - | - | - | default
+
+>> Swimmer M Harrison  [TRAINER_HARRISON]
+   Tentacruel | Lv 35 | - | - | - | default
+
+>> Swimmer F Carlee  [TRAINER_CARLEE]
+   Seaking | Lv 35 | - | - | - | default
+
+
+########## Seafloor Cavern Room 1 ##########
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_SEAFLOOR_CAVERN_1]
+   Poochyena | Lv 36 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_SEAFLOOR_CAVERN_2]
+   Carvanha | Lv 36 | - | - | - | default
+
+
+########## Seafloor Cavern Room 3 ##########
+
+>> Aqua Admin Shelly  [TRAINER_SHELLY_SEAFLOOR_CAVERN]
+   Sharpedo | Lv 37 | - | - | - | default
+   Mightyena | Lv 37 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_SEAFLOOR_CAVERN_5]
+   Mightyena | Lv 35 | - | - | - | default
+   Golbat | Lv 35 | - | - | - | default
+
+
+########## Seafloor Cavern Room 4 ##########
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_SEAFLOOR_CAVERN_3]
+   Zubat | Lv 36 | - | - | - | default
+
+>> Team Aqua Grunt  [TRAINER_GRUNT_SEAFLOOR_CAVERN_4]
+   Carvanha | Lv 36 | - | - | - | default
+
+
+########## Seafloor Cavern Room 9 ##########
+
+>> Aqua Leader Archie  [TRAINER_ARCHIE]
+   Mightyena | Lv 41 | - | - | - | default
+   Crobat | Lv 41 | - | - | - | default
+   Sharpedo | Lv 43 | - | - | - | default
+
+
+########## Route 129 ##########
+
+>> Triathlete Chase  [TRAINER_CHASE]
+   Wingull | Lv 26 | - | - | - | default
+   Staryu | Lv 34 | - | - | - | default
+
+>> Triathlete Allison  [TRAINER_ALLISON]
+   Wingull | Lv 27 | - | - | - | default
+   Staryu | Lv 33 | - | - | - | default
+
+>> Swimmer M Reed  [TRAINER_REED]
+   Spheal | Lv 33 | - | - | - | default
+   Sharpedo | Lv 33 | - | - | - | default
+
+>> Swimmer F Tisha  [TRAINER_TISHA]
+   Chinchou | Lv 34 | - | - | - | default
+
+>> Swimmer M Clarence  [TRAINER_CLARENCE]
+   Sharpedo | Lv 34 | - | - | - | default
+
+
+########## Route 130 ##########
+
+>> Swimmer M Rodney  [TRAINER_RODNEY]
+   Gyarados | Lv 34 | - | - | - | default
+
+>> Swimmer F Katie  [TRAINER_KATIE]
+   Goldeen | Lv 33 | - | - | - | default
+   Spheal | Lv 33 | - | - | - | default
+
+>> Swimmer M Santiago  [TRAINER_SANTIAGO]
+   Tentacruel | Lv 33 | - | - | - | default
+   Wailmer | Lv 33 | - | - | - | default
+
+
+########## Route 131 ##########
+
+>> Swimmer M Richard  [TRAINER_RICHARD]
+   Pelipper | Lv 34 | - | - | - | default
+
+>> Swimmer M Herman  [TRAINER_HERMAN]
+   Wingull | Lv 33 | - | - | - | default
+   Tentacruel | Lv 33 | - | - | - | default
+
+>> Swimmer F Susie  [TRAINER_SUSIE]
+   Luvdisc | Lv 34 | - | - | - | default
+
+>> Swimmer F Kara  [TRAINER_KARA]
+   Seaking | Lv 34 | - | - | - | default
+
+>> Sis And Bro Reli & Ian (double battle)  [TRAINER_RELI_AND_IAN]
+   Azumarill | Lv 35 | - | - | - | default
+   Wingull | Lv 33 | - | - | - | default
+
+>> Triathlete Talia  [TRAINER_TALIA]
+   Staryu | Lv 34 | - | - | - | default
+
+>> Swimmer M Kevin  [TRAINER_KEVIN]
+   Spheal | Lv 34 | - | - | - | default
+
+
+########## Route 132 ##########
+
+>> Swimmer M Gilbert  [TRAINER_GILBERT]
+   Sharpedo | Lv 34 | - | - | - | default
+
+>> Swimmer F Dana  [TRAINER_DANA]
+   Azumarill | Lv 34 | - | - | - | default
+
+>> Fisherman Ronald  [TRAINER_RONALD]
+   Magikarp | Lv 19 | - | - | - | default
+   Gyarados | Lv 21 | - | - | - | default
+   Gyarados | Lv 23 | - | - | - | default
+   Gyarados | Lv 26 | - | - | - | default
+   Gyarados | Lv 30 | - | - | - | default
+   Gyarados | Lv 35 | - | - | - | default
+
+>> Black Belt Kiyo  [TRAINER_KIYO]
+   Hariyama | Lv 34 | - | - | - | default
+
+>> Expert Paxton  [TRAINER_PAXTON]
+   Swellow | Lv 33 | - | - | - | default
+   Breloom | Lv 33 | - | - | - | default
+
+>> Cooltrainer Darcy  [TRAINER_DARCY]
+   Pelipper | Lv 33 | - | - | - | default
+   Camerupt | Lv 33 | - | - | - | default
+
+>> Cooltrainer Jonathan  [TRAINER_JONATHAN]
+   Kecleon | Lv 33 | - | - | - | default
+   Loudred | Lv 33 | - | - | - | default
+
+>> Expert Makayla  [TRAINER_MAKAYLA]
+   Roselia | Lv 33 | - | - | - | default
+   Medicham | Lv 33 | - | - | - | default
+
+
+########## Route 133 ##########
+
+>> Swimmer M Franklin  [TRAINER_FRANKLIN]
+   Sealeo | Lv 34 | - | - | - | default
+
+>> Swimmer F Debra  [TRAINER_DEBRA]
+   Seaking | Lv 34 | - | - | - | default
+
+>> Swimmer F Linda  [TRAINER_LINDA]
+   Horsea | Lv 33 | - | - | - | default
+   Seadra | Lv 33 | - | - | - | default
+
+>> Cooltrainer Warren  [TRAINER_WARREN]
+   Graveler | Lv 33 | - | - | - | default
+   Ludicolo | Lv 33 | - | - | - | default
+
+>> Bird Keeper Beck  [TRAINER_BECK]
+   Tropius | Lv 34 | - | - | - | default
+
+>> Expert Mollie  [TRAINER_MOLLIE]
+   Whiscash | Lv 33 | - | - | - | default
+   Meditite | Lv 33 | - | - | - | default
+
+>> Expert Conor  [TRAINER_CONOR]
+   Chinchou | Lv 33 | - | - | - | default
+   Hariyama | Lv 33 | - | - | - | default
+
+
+########## Route 134 ##########
+
+>> Swimmer M Jack  [TRAINER_JACK]
+   Gyarados | Lv 34 | - | - | - | default
+
+>> Swimmer F Laurel  [TRAINER_LAUREL]
+   Luvdisc | Lv 33 | - | - | - | default
+   Luvdisc | Lv 33 | - | - | - | default
+
+>> Bird Keeper Alex  [TRAINER_ALEX]
+   Natu | Lv 33 | - | - | - | default
+   Swellow | Lv 33 | - | - | - | default
+
+>> Dragon Tamer Aaron  [TRAINER_AARON]
+   Bagon | Lv 34 | - | - | - | Dragon Breath, Headbutt, Focus Energy, Ember
+
+>> Black Belt Hitoshi  [TRAINER_HITOSHI]
+   Machop | Lv 32 | - | - | - | default
+   Machoke | Lv 32 | - | - | - | default
+
+>> Sailor Hudson  [TRAINER_HUDSON]
+   Wailmer | Lv 34 | - | - | - | default
+
+>> Battle Girl Reyna  [TRAINER_REYNA]
+   Meditite | Lv 33 | - | - | - | default
+   Hariyama | Lv 33 | - | - | - | default
+
+>> Cooltrainer Marley  [TRAINER_MARLEY]
+   Manectric | Lv 34 | - | - | - | Bite, Roar, Thunder Wave, Thunderbolt
+
+>> Sailor Kelvin  [TRAINER_KELVIN]
+   Machoke | Lv 33 | - | - | - | default
+   Spheal | Lv 33 | - | - | - | default
+
+
+########## Sootopolis City Gym 1F ##########
+
+>> Leader Juan  [TRAINER_JUAN_1]
+   Luvdisc | Lv 41 | - | - | - | Water Pulse, Attract, Sweet Kiss, Flail
+   Whiscash | Lv 41 | - | - | - | Rain Dance, Water Pulse, Amnesia, Earthquake
+   Sealeo | Lv 43 | - | - | - | Encore, Body Slam, Aurora Beam, Water Pulse
+   Crawdaunt | Lv 43 | - | - | - | Water Pulse, Crabhammer, Taunt, Leer
+   Kingdra | Lv 46 | Chesto Berry | - | - | Water Pulse, Double Team, Ice Beam, Rest
+
+
+########## Sootopolis City Gym B1F ##########
+
+>> Lass Andrea  [TRAINER_ANDREA]
+   Luvdisc | Lv 40 | - | - | - | default
+
+>> Lass Crissy  [TRAINER_CRISSY]
+   Goldeen | Lv 39 | - | - | - | default
+   Wailmer | Lv 39 | - | - | - | default
+
+>> Lady Brianna  [TRAINER_BRIANNA]
+   Seaking | Lv 40 | Nugget | - | - | default
+
+>> Beauty Connie  [TRAINER_CONNIE]
+   Goldeen | Lv 40 | - | - | - | default
+
+>> Beauty Bridget  [TRAINER_BRIDGET]
+   Azumarill | Lv 40 | - | - | - | default
+
+>> Beauty Olivia  [TRAINER_OLIVIA]
+   Clamperl | Lv 35 | - | - | - | Iron Defense, Whirlpool, Rain Dance, Water Pulse
+   Corphish | Lv 37 | - | - | - | Taunt, Crabhammer, Water Pulse
+   Lombre | Lv 39 | - | - | - | Uproar, Fury Swipes, Fake Out, Water Pulse
+
+>> Beauty Tiffany  [TRAINER_TIFFANY]
+   Carvanha | Lv 39 | - | - | - | default
+   Sharpedo | Lv 39 | - | - | - | default
+
+>> Pokefan Bethany  [TRAINER_BETHANY]
+   Azurill | Lv 35 | Oran Berry | - | - | default
+   Marill | Lv 37 | Oran Berry | - | - | default
+   Azumarill | Lv 39 | Oran Berry | - | - | default
+
+>> Pokefan Annika  [TRAINER_ANNIKA]
+   Feebas | Lv 39 | Oran Berry | - | - | Flail, Water Pulse, Return, Attract
+   Feebas | Lv 39 | Oran Berry | - | - | Flail, Water Pulse, Return, Attract
+
+>> Lady Daphne  [TRAINER_DAPHNE]
+   Luvdisc | Lv 39 | Nugget | - | - | Attract, Sweet Kiss, Flail, Water Pulse
+   Luvdisc | Lv 39 | Nugget | - | - | Attract, Safeguard, Take Down, Water Pulse
+
+
+########## Victory Road 1F ##########
+
+>> Rival Wally  [TRAINER_WALLY_VR_1]
+   Altaria | Lv 44 | - | - | - | Aerial Ace, Safeguard, Dragon Breath, Dragon Dance
+   Delcatty | Lv 43 | - | - | - | Sing, Assist, Charm, Feint Attack
+   Roselia | Lv 44 | - | - | - | Magical Leaf, Leech Seed, Giga Drain, Toxic
+   Magneton | Lv 41 | - | - | - | Supersonic, Thunderbolt, Tri Attack, Screech
+   Gardevoir | Lv 45 | - | - | - | Double Team, Calm Mind, Psychic, Future Sight
+
+>> Rival Wally  [TRAINER_WALLY_VR_2]
+   Altaria | Lv 47 | - | - | - | Aerial Ace, Safeguard, Dragon Breath, Dragon Dance
+   Delcatty | Lv 46 | - | - | - | Sing, Assist, Charm, Feint Attack
+   Roselia | Lv 47 | - | - | - | Magical Leaf, Leech Seed, Giga Drain, Toxic
+   Magneton | Lv 44 | - | - | - | Supersonic, Thunderbolt, Tri Attack, Screech
+   Gardevoir | Lv 48 | - | - | - | Double Team, Calm Mind, Psychic, Future Sight
+
+>> Cooltrainer Edgar  [TRAINER_EDGAR]
+   Cacturne | Lv 43 | - | - | - | default
+   Pelipper | Lv 43 | - | - | - | default
+
+>> Cooltrainer Albert  [TRAINER_ALBERT]
+   Magneton | Lv 43 | - | - | - | default
+   Muk | Lv 43 | - | - | - | default
+
+>> Cooltrainer Hope  [TRAINER_HOPE]
+   Roselia | Lv 45 | - | - | - | default
+
+>> Cooltrainer Quincy  [TRAINER_QUINCY]
+   Slaking | Lv 43 | - | - | - | Attract, Ice Beam, Thunderbolt, Flamethrower
+   Dusclops | Lv 43 | - | - | - | Skill Swap, Protect, Will O Wisp, Toxic
+
+>> Cooltrainer Katelynn  [TRAINER_KATELYNN]
+   Gardevoir | Lv 43 | - | - | - | Skill Swap, Psychic, Thunderbolt, Calm Mind
+   Slaking | Lv 43 | - | - | - | Earthquake, Shadow Ball, Aerial Ace, Brick Break
+
+
+########## Victory Road B1F ##########
+
+>> Cooltrainer Samuel  [TRAINER_SAMUEL]
+   Swellow | Lv 42 | - | - | - | default
+   Mawile | Lv 42 | - | - | - | default
+   Kadabra | Lv 42 | - | - | - | default
+
+>> Cooltrainer Shannon  [TRAINER_SHANNON]
+   Claydol | Lv 45 | - | - | - | default
+
+>> Cooltrainer Michelle  [TRAINER_MICHELLE]
+   Torkoal | Lv 42 | - | - | - | default
+   Medicham | Lv 42 | - | - | - | default
+   Ludicolo | Lv 42 | - | - | - | default
+
+>> Cooltrainer Mitchell  [TRAINER_MITCHELL]
+   Lunatone | Lv 43 | - | - | - | Explosion, Reflect, Light Screen, Psychic
+   Solrock | Lv 43 | - | - | - | Explosion, Reflect, Light Screen, Shadow Ball
+
+>> Cooltrainer Halle  [TRAINER_HALLE]
+   Sableye | Lv 43 | - | - | - | default
+   Absol | Lv 43 | - | - | - | default
+
+
+########## Victory Road B2F ##########
+
+>> Cooltrainer Vito  [TRAINER_VITO]
+   Dodrio | Lv 42 | - | - | - | default
+   Kadabra | Lv 42 | - | - | - | default
+   Electrode | Lv 42 | - | - | - | default
+   Shiftry | Lv 42 | - | - | - | default
+
+>> Cooltrainer Owen  [TRAINER_OWEN]
+   Kecleon | Lv 42 | - | - | - | default
+   Graveler | Lv 42 | - | - | - | default
+   Wailord | Lv 42 | - | - | - | default
+
+>> Cooltrainer Caroline  [TRAINER_CAROLINE]
+   Skarmory | Lv 43 | - | - | - | default
+   Sableye | Lv 43 | - | - | - | default
+
+>> Cooltrainer Julie  [TRAINER_JULIE]
+   Sandslash | Lv 42 | - | - | - | default
+   Ninetales | Lv 42 | - | - | - | default
+   Tropius | Lv 42 | - | - | - | default
+
+>> Cooltrainer Felix  [TRAINER_FELIX]
+   Medicham | Lv 43 | - | - | - | Psychic
+   Claydol | Lv 43 | - | - | - | Skill Swap, Earthquake
+
+>> Cooltrainer Dianne  [TRAINER_DIANNE]
+   Claydol | Lv 43 | - | - | - | Skill Swap, Earthquake
+   Lanturn | Lv 43 | - | - | - | Thunderbolt, Earthquake
+
+
+########## Ever Grande City Sidneys Room ##########
+
+>> Elite Four Sidney  [TRAINER_SIDNEY]
+   Mightyena | Lv 46 | - | - | - | Roar, Double Edge, Sand Attack, Crunch
+   Shiftry | Lv 48 | - | - | - | Torment, Double Team, Swagger, Extrasensory
+   Cacturne | Lv 46 | - | - | - | Leech Seed, Feint Attack, Needle Arm, Cotton Spore
+   Crawdaunt | Lv 48 | - | - | - | Surf, Swords Dance, Strength, Facade
+   Absol | Lv 49 | Sitrus Berry | - | - | Aerial Ace, Rock Slide, Swords Dance, Slash
+
+
+########## Ever Grande City Phoebes Room ##########
+
+>> Elite Four Phoebe  [TRAINER_PHOEBE]
+   Dusclops | Lv 48 | - | - | - | Shadow Punch, Confuse Ray, Curse, Protect
+   Banette | Lv 49 | - | - | - | Shadow Ball, Grudge, Will O Wisp, Feint Attack
+   Sableye | Lv 50 | - | - | - | Shadow Ball, Double Team, Night Shade, Feint Attack
+   Banette | Lv 49 | - | - | - | Shadow Ball, Psychic, Thunderbolt, Facade
+   Dusclops | Lv 51 | Sitrus Berry | - | - | Shadow Ball, Ice Beam, Rock Slide, Earthquake
+
+
+########## Ever Grande City Glacias Room ##########
+
+>> Elite Four Glacia  [TRAINER_GLACIA]
+   Sealeo | Lv 50 | - | - | - | Encore, Body Slam, Hail, Ice Ball
+   Glalie | Lv 50 | - | - | - | Light Screen, Crunch, Icy Wind, Ice Beam
+   Sealeo | Lv 52 | - | - | - | Attract, Double Edge, Hail, Blizzard
+   Glalie | Lv 52 | - | - | - | Shadow Ball, Explosion, Hail, Ice Beam
+   Walrein | Lv 53 | Sitrus Berry | - | - | Surf, Body Slam, Ice Beam, Sheer Cold
+
+
+########## Ever Grande City Drakes Room ##########
+
+>> Elite Four Drake  [TRAINER_DRAKE]
+   Shelgon | Lv 52 | - | - | - | Rock Tomb, Dragon Claw, Protect, Double Edge
+   Altaria | Lv 54 | - | - | - | Double Edge, Dragon Breath, Dragon Dance, Aerial Ace
+   Kingdra | Lv 53 | - | - | - | Smokescreen, Dragon Dance, Surf, Body Slam
+   Flygon | Lv 53 | - | - | - | Flamethrower, Crunch, Dragon Breath, Earthquake
+   Salamence | Lv 55 | Sitrus Berry | - | - | Flamethrower, Dragon Claw, Rock Slide, Crunch
+
+
+########## Ever Grande City Champions Room ##########
+
+>> Champion Wallace  [TRAINER_WALLACE]
+   Wailord | Lv 57 | - | - | - | Rain Dance, Water Spout, Double Edge, Blizzard
+   Tentacruel | Lv 55 | - | - | - | Toxic, Hydro Pump, Sludge Bomb, Ice Beam
+   Ludicolo | Lv 56 | - | - | - | Giga Drain, Surf, Leech Seed, Double Team
+   Whiscash | Lv 56 | - | - | - | Earthquake, Surf, Amnesia, Hyper Beam
+   Gyarados | Lv 56 | - | - | - | Dragon Dance, Earthquake, Hyper Beam, Surf
+   Milotic | Lv 58 | Sitrus Berry | - | - | Recover, Surf, Ice Beam, Toxic
+
+
+########## Meteor Falls Stevens Cave ##########
+
+>> Rival Steven  [TRAINER_STEVEN]
+   Skarmory | Lv 77 | - | - | - | Toxic, Aerial Ace, Spikes, Steel Wing
+   Claydol | Lv 75 | - | - | - | Reflect, Light Screen, Ancient Power, Earthquake
+   Aggron | Lv 76 | - | - | - | Thunder, Earthquake, Solar Beam, Dragon Claw
+   Cradily | Lv 76 | - | - | - | Giga Drain, Ancient Power, Ingrain, Confuse Ray
+   Armaldo | Lv 76 | - | - | - | Water Pulse, Ancient Power, Aerial Ace, Slash
+   Metagross | Lv 78 | Sitrus Berry | - | - | Earthquake, Psychic, Meteor Mash, Shadow Ball
+
+
+########## Gabby and Ty (TV crew) ##########
+
+>> Interviewer Gabby & Ty (double battle)  [TRAINER_GABBY_AND_TY_6]
+   Magneton | Lv 39 | - | - | - | Sonic Boom, Thunder Wave, Metal Sound, Thunderbolt
+   Exploud | Lv 39 | - | - | - | Astonish, Stomp, Supersonic, Hyper Voice
+
+>> Interviewer Gabby & Ty (double battle)  [TRAINER_GABBY_AND_TY_1]
+   Magnemite | Lv 17 | - | - | - | default
+   Whismur | Lv 17 | - | - | - | default
+
+>> Interviewer Gabby & Ty (double battle)  [TRAINER_GABBY_AND_TY_2]
+   Magnemite | Lv 27 | - | - | - | default
+   Loudred | Lv 27 | - | - | - | default
+
+>> Interviewer Gabby & Ty (double battle)  [TRAINER_GABBY_AND_TY_3]
+   Magneton | Lv 30 | - | - | - | default
+   Loudred | Lv 30 | - | - | - | default
+
+>> Interviewer Gabby & Ty (double battle)  [TRAINER_GABBY_AND_TY_4]
+   Magneton | Lv 33 | - | - | - | default
+   Loudred | Lv 33 | - | - | - | default
+
+>> Interviewer Gabby & Ty (double battle)  [TRAINER_GABBY_AND_TY_5]
+   Magneton | Lv 36 | - | - | - | default
+   Loudred | Lv 36 | - | - | - | default
+

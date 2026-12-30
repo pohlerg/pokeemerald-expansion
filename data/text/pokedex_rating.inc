@@ -1,5 +1,5 @@
 gBirchDexRatingText_AreYouCurious::
-	.string "PROF. BIRCH: Ah, {PLAYER}{KUN}!\p"
+	.string "Prof. Birch: Ah, {PLAYER}{KUN}!\p"
 	.string "Are you curious about how your\n"
 	.string "POKéDEX is coming along?$"
 
@@ -92,7 +92,7 @@ gBirchDexRatingText_LessThan170::
 
 gBirchDexRatingText_LessThan180::
 	.string "I would say you already qualify as\n"
-	.string "a POKéMON PROFESSOR, and a good\l"
+	.string "a POKéMON Professor, and a good\l"
 	.string "one, too!$"
 
 gBirchDexRatingText_LessThan190::
@@ -117,7 +117,7 @@ gBirchDexRatingText_OnANationwideBasis::
 @ FRLG
 
 PokedexRating_Text_HowIsPokedexComingAlong::
-	.string "OAK: Good to see you!\n"
+	.string "Oak: Good to see you!\n"
 	.string "How is your POKéDEX coming along?\p"
 	.string "Here, let me take a look.$"
 
@@ -126,7 +126,7 @@ PokedexRating_Text_SeenXOwnedY::
 	.string "on your POKéDEX is:\p"
 	.string "{STR_VAR_1} POKéMON seen and\n"
 	.string "{STR_VAR_2} POKéMON owned.\p"
-	.string "{FONT_NORMAL}PROF. OAK's rating:$"
+	.string "{FONT_NORMAL}Prof. Oak's rating:$"
 
 PokedexRating_Text_LessThan10::
 	.string "You still have lots to do.\p"
@@ -198,7 +198,7 @@ PokedexRating_Text_LessThan140::
 
 PokedexRating_Text_LessThan150::
 	.string "I have nothing left to say!\n"
-	.string "You're the POKéMON PROFESSOR now!$"
+	.string "You're the POKéMON Professor now!$"
 
 PokedexRating_Text_Complete::
 	.string "Your POKéDEX is entirely complete!\n"
@@ -229,7 +229,7 @@ PokedexRating_Text_ThankYouMadeDreamReality::
 	.string "You've made my dream a reality!$"
 
 PokedexRating_Text_LoveSeeingYourPokedex::
-	.string "OAK: Ah, welcome!\p"
+	.string "Oak: Ah, welcome!\p"
 	.string "Tell me, how is your POKéDEX\n"
 	.string "coming along?\p"
 	.string "Wahaha!\p"

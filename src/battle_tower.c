@@ -1962,6 +1962,8 @@ struct FacilityMonGenerator GetFacilityMonGenerator(u16 trainerId)
         errorf("Unkown level mode %d", generator.lvlMode);
         partyLevel = 1;
     }
+    if (P_TRAINER_PERFECT_IVS)
+        generator.fixedIV = MAX_PER_STAT_IVS;
     generator.partyLevel = partyLevel;
     return generator;
 }

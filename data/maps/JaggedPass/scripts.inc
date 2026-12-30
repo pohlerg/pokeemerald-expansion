@@ -217,7 +217,7 @@ JaggedPass_Text_EthanRematchDefeat:
 	.string "bumpy ground…$"
 
 JaggedPass_Text_EthanPostRematch:
-	.string "I should get an ACRO BIKE from RYDEL\n"
+	.string "I should get an ACRO BIKE from Rydel\n"
 	.string "in MAUVILLE CITY…$"
 
 JaggedPass_Text_GruntIntro:

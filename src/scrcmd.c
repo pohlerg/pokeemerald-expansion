@@ -2329,7 +2329,24 @@ bool8 ScrCmd_checkfieldmove(struct ScriptContext *ctx)
         {
             gSpecialVar_Result = i;
             gSpecialVar_0x8004 = species;
-            break;
+            return FALSE;
+        }
+    }
+
+    // Nobody knows the move, but the HM is in the Bag: let the first non-Egg Pokémon do it.
+    if (CanUseFieldMoveFromBag(fieldMove))
+    {
+        for (enum PartySlot i = PARTY_SLOT_0; i < PARTY_SIZE; i++)
+        {
+            enum Species species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES);
+            if (!species)
+                break;
+            if (!GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_IS_EGG))
+            {
+                gSpecialVar_Result = i;
+                gSpecialVar_0x8004 = species;
+                break;
+            }
         }
     }
 

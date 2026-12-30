@@ -29,6 +29,8 @@ struct FieldMoveInfo
     u32 padding:3;
 };
 
+bool32 CanUseFieldMoveFromBag(enum FieldMove fieldMove);
+
 extern const struct FieldMoveInfo gFieldMoveInfo[];
 extern const struct FieldMoveUnlock gFieldMoveUnlocks[];
 
