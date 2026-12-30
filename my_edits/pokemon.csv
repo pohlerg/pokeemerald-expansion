@@ -282,7 +282,7 @@ SPECIES_CHIKORITA,Chikorita,Grass,,Overgrow,,Leaf Guard,45,49,65,49,65,45
 SPECIES_BAYLEEF,Bayleef,Grass,,Overgrow,,Leaf Guard,60,62,80,63,80,60
 SPECIES_MEGANIUM,Meganium,Grass,,Overgrow,,Leaf Guard,80,82,100,83,100,80
 SPECIES_MEGANIUM_MEGA,Meganium,Grass,Fairy,Mega Sol,Mega Sol,Mega Sol,80,92,115,143,115,80
-SPECIES_CYNDAQUIL,Cyndaquil,Fire,,Blaze,,Flash Fire,39,52,43,60,50,65
+SPECIES_CYNDAQUIL,Cyndaquil,Fire,,Adaptability,,Flash Fire,39,52,43,60,50,65
 SPECIES_QUILAVA,Quilava,Fire,,Blaze,,Flash Fire,58,64,58,80,65,80
 SPECIES_TYPHLOSION,Typhlosion,Fire,,Blaze,,Flash Fire,78,84,78,109,85,100
 SPECIES_TYPHLOSION_HISUI,Typhlosion,Fire,Ghost,Blaze,,Frisk,73,84,78,119,85,95
@@ -601,7 +601,7 @@ SPECIES_TORTERRA,Torterra,Grass,Ground,Overgrow,,Shell Armor,95,109,105,75,85,56
 SPECIES_CHIMCHAR,Chimchar,Fire,,Blaze,,Iron Fist,44,58,44,58,44,61
 SPECIES_MONFERNO,Monferno,Fire,Fighting,Blaze,,Iron Fist,64,78,52,78,52,81
 SPECIES_INFERNAPE,Infernape,Fire,Fighting,Blaze,,Iron Fist,76,104,71,104,71,108
-SPECIES_PIPLUP,Piplup,Water,,Torrent,,Competitive,53,51,53,61,56,40
+SPECIES_PIPLUP,Piplup,Water,,Clear Body,,Competitive,53,51,53,61,56,40
 SPECIES_PRINPLUP,Prinplup,Water,,Torrent,,Competitive,64,66,68,81,76,50
 SPECIES_EMPOLEON,Empoleon,Water,Steel,Torrent,,Competitive,84,86,88,111,101,60
 SPECIES_STARLY,Starly,Normal,Flying,Keen Eye,,Reckless,40,55,30,30,30,60
@@ -916,7 +916,7 @@ SPECIES_GENESECT_DOUSE,Genesect,Bug,Steel,Download,,,71,120,95,120,95,99
 SPECIES_GENESECT_SHOCK,Genesect,Bug,Steel,Download,,,71,120,95,120,95,99
 SPECIES_GENESECT_BURN,Genesect,Bug,Steel,Download,,,71,120,95,120,95,99
 SPECIES_GENESECT_CHILL,Genesect,Bug,Steel,Download,,,71,120,95,120,95,99
-SPECIES_CHESPIN,Chespin,Grass,,Overgrow,,Bulletproof,56,61,65,48,45,38
+SPECIES_CHESPIN,Chespin,Grass,,Battle Armor,,Bulletproof,56,61,65,48,45,38
 SPECIES_QUILLADIN,Quilladin,Grass,,Overgrow,,Bulletproof,61,78,95,56,58,57
 SPECIES_CHESNAUGHT,Chesnaught,Grass,Fighting,Overgrow,,Bulletproof,88,107,122,74,75,64
 SPECIES_CHESNAUGHT_MEGA,Chesnaught,Grass,Fighting,Bulletproof,Bulletproof,Bulletproof,88,137,172,74,115,44

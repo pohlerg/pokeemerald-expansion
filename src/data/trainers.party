@@ -9513,7 +9513,7 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Eevee
+Treecko
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9568,7 +9568,7 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Eevee
+Torchic
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9623,7 +9623,7 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Eevee
+Mudkip
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9678,7 +9678,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Eevee
+Treecko
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9733,7 +9733,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Eevee
+Torchic
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9788,7 +9788,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Eevee
+Mudkip
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -16879,3 +16879,247 @@ Double Battle: No
 Kyogre
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_BRENDAN_ROUTE_103_BRIDGE_TREECKO ===
+Name: Brendan
+Class: Rival
+Pic: Brendan
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Aron @ Chople Berry
+Level: 8
+Ability: Sturdy
+Impish Nature
+- Stealth Rock
+- Rock Tomb
+- Metal Claw
+
+Torchic @ Oran Berry
+Level: 9
+Ability: Speed Boost
+Adamant Nature
+- Ember
+- Double Kick
+- Protect
+
+Bagon @ Muscle Band
+Level: 8
+Adamant Nature
+- Headbutt
+- Dragon Dance
+- Ember
+- Bite
+
+Taillow @ Flame Orb
+Level: 7
+Ability: Guts
+Jolly Nature
+- Peck
+- Protect
+- Quick Attack
+
+=== TRAINER_BRENDAN_ROUTE_103_BRIDGE_TORCHIC ===
+Name: Brendan
+Class: Rival
+Pic: Brendan
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Aron @ Chople Berry
+Level: 8
+Ability: Sturdy
+Impish Nature
+- Stealth Rock
+- Rock Tomb
+- Metal Claw
+
+Mudkip @ Oran Berry
+Level: 9
+Adamant Nature
+- Aqua Jet
+- Bulldoze
+- Growl
+
+Bagon @ Muscle Band
+Level: 8
+Adamant Nature
+- Headbutt
+- Dragon Dance
+- Ember
+- Bite
+
+Taillow @ Flame Orb
+Level: 7
+Ability: Guts
+Jolly Nature
+- Peck
+- Protect
+- Quick Attack
+
+=== TRAINER_BRENDAN_ROUTE_103_BRIDGE_MUDKIP ===
+Name: Brendan
+Class: Rival
+Pic: Brendan
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+
+Aron @ Chople Berry
+Level: 8
+Ability: Sturdy
+Impish Nature
+- Stealth Rock
+- Rock Tomb
+- Metal Claw
+
+Treecko @ Oran Berry
+Level: 9
+Timid Nature
+- Absorb
+- Leech Seed
+- Detect
+- Aerial Ace
+
+Bagon @ Muscle Band
+Level: 8
+Adamant Nature
+- Headbutt
+- Dragon Dance
+- Ember
+- Bite
+
+Taillow @ Flame Orb
+Level: 7
+Ability: Guts
+Jolly Nature
+- Peck
+- Protect
+- Quick Attack
+
+=== TRAINER_MAY_ROUTE_103_BRIDGE_TREECKO ===
+Name: May
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Aron @ Chople Berry
+Level: 8
+Ability: Sturdy
+Impish Nature
+- Stealth Rock
+- Rock Tomb
+- Metal Claw
+
+Torchic @ Oran Berry
+Level: 9
+Ability: Speed Boost
+Adamant Nature
+- Ember
+- Double Kick
+- Protect
+
+Bagon @ Muscle Band
+Level: 8
+Adamant Nature
+- Headbutt
+- Dragon Dance
+- Ember
+- Bite
+
+Taillow @ Flame Orb
+Level: 7
+Ability: Guts
+Jolly Nature
+- Peck
+- Protect
+- Quick Attack
+
+=== TRAINER_MAY_ROUTE_103_BRIDGE_TORCHIC ===
+Name: May
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Aron @ Chople Berry
+Level: 8
+Ability: Sturdy
+Impish Nature
+- Stealth Rock
+- Rock Tomb
+- Metal Claw
+
+Mudkip @ Oran Berry
+Level: 9
+Adamant Nature
+- Aqua Jet
+- Bulldoze
+- Growl
+
+Bagon @ Muscle Band
+Level: 8
+Adamant Nature
+- Headbutt
+- Dragon Dance
+- Ember
+- Bite
+
+Taillow @ Flame Orb
+Level: 7
+Ability: Guts
+Jolly Nature
+- Peck
+- Protect
+- Quick Attack
+
+=== TRAINER_MAY_ROUTE_103_BRIDGE_MUDKIP ===
+Name: May
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Smart Trainer
+
+Aron @ Chople Berry
+Level: 8
+Ability: Sturdy
+Impish Nature
+- Stealth Rock
+- Rock Tomb
+- Metal Claw
+
+Treecko @ Oran Berry
+Level: 9
+Timid Nature
+- Absorb
+- Leech Seed
+- Detect
+- Aerial Ace
+
+Bagon @ Muscle Band
+Level: 8
+Adamant Nature
+- Headbutt
+- Dragon Dance
+- Ember
+- Bite
+
+Taillow @ Flame Orb
+Level: 7
+Ability: Guts
+Jolly Nature
+- Peck
+- Protect
+- Quick Attack

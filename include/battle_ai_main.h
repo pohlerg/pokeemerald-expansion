@@ -4,6 +4,8 @@
 
 typedef s32 (*AiScoreFunc)(u32, u32, u32, s32);
 
+s32 AI_CheckBadMove(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score);
+
 #define UNKNOWN_NO_OF_HITS UINT32_MAX
 
 // for AI_WhoStrikesFirst

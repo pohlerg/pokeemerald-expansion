@@ -1,5 +1,6 @@
 #include "global.h"
 #include "battle.h"
+#include "battle_ai_main.h"
 #include "battle_setup.h"
 #include "battle_util.h"
 #include "event_data.h"
@@ -9,8 +10,11 @@
 #include "malloc.h"
 #include "move.h"
 #include "pokemon.h"
+#include "starter_choose.h"
 #include "wild_encounter.h"
+#include "constants/battle_ai.h"
 #include "constants/item.h"
+#include "constants/opponents.h"
 #include "test/overworld_script.h"
 #include "test/test.h"
 
@@ -138,4 +142,37 @@ TEST("Baseline rules: only one-hit KO moves can be inaccurate")
         EXPECT(GetMoveAccuracy(move) == 0 || GetMoveAccuracy(move) >= 100);
         EXPECT(!MoveHas50AccuracyInSun(move));
     }
+}
+
+TEST("Baseline rules: starters are Chespin, Cyndaquil and Piplup with their custom abilities")
+{
+    EXPECT_EQ(GetStarterPokemon(0), SPECIES_CHESPIN);
+    EXPECT_EQ(GetStarterPokemon(1), SPECIES_CYNDAQUIL);
+    EXPECT_EQ(GetStarterPokemon(2), SPECIES_PIPLUP);
+    for (u32 slot = 0; slot < 2; slot++)
+    {
+        EXPECT_EQ(GetAbilityBySpecies(SPECIES_CHESPIN, slot), ABILITY_BATTLE_ARMOR);
+        EXPECT_EQ(GetAbilityBySpecies(SPECIES_CYNDAQUIL, slot), ABILITY_ADAPTABILITY);
+        EXPECT_EQ(GetAbilityBySpecies(SPECIES_PIPLUP, slot), ABILITY_CLEAR_BODY);
+    }
+}
+
+TEST("Baseline rules: Every normal trainer uses the Run & Bun AI")
+{
+    static const u16 trainers[] = { TRAINER_MAY_ROUTE_103_BRIDGE_TREECKO, TRAINER_ROXANNE_1 };
+    u32 savedFlags = gBattleTypeFlags;
+    u32 savedOpponent = TRAINER_BATTLE_PARAM.opponentA;
+    bool32 allMatch = TRUE;
+
+    gBattleTypeFlags = BATTLE_TYPE_TRAINER;
+    for (u32 i = 0; i < ARRAY_COUNT(trainers); i++)
+    {
+        TRAINER_BATTLE_PARAM.opponentA = trainers[i];
+        if (GetAiFlags(trainers[i], B_BATTLER_1) != AI_FLAG_RUN_AND_BUN_TRAINER)
+            allMatch = FALSE;
+    }
+    gBattleTypeFlags = savedFlags;
+    TRAINER_BATTLE_PARAM.opponentA = savedOpponent;
+
+    EXPECT(allMatch);
 }

@@ -7,29 +7,69 @@ HOW TO EDIT
 - Write (boss) at the end of a trainer's line starting with ">>" if beating them should raise the level cap.
 - Leave the code in [brackets] alone. It tells me which trainer you mean.
 - Trainers you don't touch stay as they are. IVs are always 31 and EVs always 0, so they aren't listed.
-- Rivals appear 3 times each for May and Brendan: MUDKIP / TREECKO / TORCHIC in the code is YOUR starter.
+- Rivals appear 3 times each for May and Brendan: MUDKIP / TREECKO / TORCHIC in the code is YOUR starter's type:
+  TREECKO = Grass (Chespin), TORCHIC = Fire (Cyndaquil), MUDKIP = Water (Piplup).
 - Phone rematches are not included.
 
 
 ########## Route 103 ##########
 
 >> Rival May  [TRAINER_MAY_ROUTE_103_TREECKO]
-   Eevee | Lv 5 | - | - | - | default
+   Torchic | Lv 5 | - | - | - | default
 
 >> Rival May  [TRAINER_MAY_ROUTE_103_TORCHIC]
-   Eevee | Lv 5 | - | - | - | default
+   Mudkip | Lv 5 | - | - | - | default
 
 >> Rival May  [TRAINER_MAY_ROUTE_103_MUDKIP]
-   Eevee | Lv 5 | - | - | - | default
+   Treecko | Lv 5 | - | - | - | default
 
 >> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_TREECKO]
-   Eevee | Lv 5 | - | - | - | default
+   Torchic | Lv 5 | - | - | - | default
 
 >> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_TORCHIC]
-   Eevee | Lv 5 | - | - | - | default
+   Mudkip | Lv 5 | - | - | - | default
 
 >> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_MUDKIP]
-   Eevee | Lv 5 | - | - | - | default
+   Treecko | Lv 5 | - | - | - | default
+
+
+########## Route 103 bridge ##########
+
+>> Rival May  [TRAINER_MAY_ROUTE_103_BRIDGE_TREECKO] (boss)
+   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Torchic | Lv 9 | Oran Berry | Speed Boost | Adamant | Ember, Double Kick, Protect
+   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
+
+>> Rival May  [TRAINER_MAY_ROUTE_103_BRIDGE_TORCHIC] (boss)
+   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Mudkip | Lv 9 | Oran Berry | - | Adamant | Aqua Jet, Bulldoze, Growl
+   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
+
+>> Rival May  [TRAINER_MAY_ROUTE_103_BRIDGE_MUDKIP] (boss)
+   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Treecko | Lv 9 | Oran Berry | - | Timid | Absorb, Leech Seed, Detect, Aerial Ace
+   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_BRIDGE_TREECKO] (boss)
+   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Torchic | Lv 9 | Oran Berry | Speed Boost | Adamant | Ember, Double Kick, Protect
+   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_BRIDGE_TORCHIC] (boss)
+   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Mudkip | Lv 9 | Oran Berry | - | Adamant | Aqua Jet, Bulldoze, Growl
+   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
+
+>> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_BRIDGE_MUDKIP] (boss)
+   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Treecko | Lv 9 | Oran Berry | - | Timid | Absorb, Leech Seed, Detect, Aerial Ace
+   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
 
 
 ########## Route 102 ##########

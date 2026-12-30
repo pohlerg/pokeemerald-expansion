@@ -6,7 +6,17 @@ Route103_MapScripts::
 Route103_OnTransition:
 	call Common_EventScript_SetupRivalGfxId
 	call ProfBirch_EventScript_UpdateLocation
+	call Route103_EventScript_UpdateBridgeRival
 	end
+
+@ The boss rival only waits on the bridge between the first rival battle and being beaten
+Route103_EventScript_UpdateBridgeRival::
+	setflag FLAG_HIDE_ROUTE_103_BRIDGE_RIVAL
+	goto_if_unset FLAG_DEFEATED_RIVAL_ROUTE103, Common_EventScript_NopReturn
+	goto_if_eq VAR_ROUTE103_BRIDGE_STATE, 2, Common_EventScript_NopReturn
+	setvar VAR_ROUTE103_BRIDGE_STATE, 1
+	clearflag FLAG_HIDE_ROUTE_103_BRIDGE_RIVAL
+	return
 
 Route103_OnLoad:
 	call_if_set FLAG_SYS_GAME_CLEAR, Route103_EventScript_OpenAlteringCave
@@ -141,6 +151,7 @@ Route103_EventScript_RivalEnd::
 	setvar VAR_BIRCH_LAB_STATE, 4
 	clearflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL
 	setflag FLAG_DEFEATED_RIVAL_ROUTE103
+	call Route103_EventScript_UpdateBridgeRival
 	setvar VAR_OLDALE_RIVAL_STATE, 1
 	clearflag FLAG_HIDE_OLDALE_TOWN_RIVAL
 	savebgm MUS_DUMMY
@@ -185,6 +196,167 @@ Route103_Movement_RivalExit2:
 Route103_Movement_WatchRivalExitFacingEastOrWest:
 	delay_16
 	walk_in_place_faster_down
+	step_end
+
+@ Boss battle on the bridge
+Route103_EventScript_BridgeRivalTriggerTop::
+	setvar VAR_0x8008, 0
+	goto Route103_EventScript_BridgeRivalScene
+	end
+
+Route103_EventScript_BridgeRivalTriggerMiddle::
+	setvar VAR_0x8008, 1
+	goto Route103_EventScript_BridgeRivalScene
+	end
+
+Route103_EventScript_BridgeRivalTriggerBottom::
+	setvar VAR_0x8008, 2
+	goto Route103_EventScript_BridgeRivalScene
+	end
+
+Route103_EventScript_BridgeRivalScene::
+	lockall
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, Route103_EventScript_BridgeRivalMayMusic
+	call_if_eq VAR_RESULT, FEMALE, Route103_EventScript_BridgeRivalBrendanMusic
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_ROUTE103_BRIDGE_RIVAL, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_ROUTE103_BRIDGE_RIVAL, Common_Movement_Delay48
+	waitmovement 0
+	call_if_eq VAR_0x8008, 0, Route103_EventScript_BridgeRivalApproachTop
+	call_if_eq VAR_0x8008, 1, Route103_EventScript_BridgeRivalApproachMiddle
+	call_if_eq VAR_0x8008, 2, Route103_EventScript_BridgeRivalApproachBottom
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, Route103_EventScript_BridgeRivalMay
+	goto_if_eq VAR_RESULT, FEMALE, Route103_EventScript_BridgeRivalBrendan
+	releaseall
+	end
+
+Route103_EventScript_BridgeRivalMayMusic::
+	playbgm MUS_ENCOUNTER_MAY, TRUE
+	return
+
+Route103_EventScript_BridgeRivalBrendanMusic::
+	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	return
+
+Route103_EventScript_BridgeRivalApproachTop::
+	applymovement LOCALID_ROUTE103_BRIDGE_RIVAL, Route103_Movement_BridgeRivalApproachTop
+	waitmovement 0
+	return
+
+Route103_EventScript_BridgeRivalApproachMiddle::
+	applymovement LOCALID_ROUTE103_BRIDGE_RIVAL, Route103_Movement_BridgeRivalApproachMiddle
+	waitmovement 0
+	return
+
+Route103_EventScript_BridgeRivalApproachBottom::
+	applymovement LOCALID_ROUTE103_BRIDGE_RIVAL, Route103_Movement_BridgeRivalApproachBottom
+	waitmovement 0
+	return
+
+Route103_EventScript_BridgeRivalMay::
+	msgbox Route103_Text_BridgeMayIntro, MSGBOX_DEFAULT
+	switch VAR_STARTER_MON
+	case 0, Route103_EventScript_BridgeRivalMayGrass
+	case 1, Route103_EventScript_BridgeRivalMayFire
+	case 2, Route103_EventScript_BridgeRivalMayWater
+	end
+
+Route103_EventScript_BridgeRivalMayGrass::
+	trainerbattle_no_intro TRAINER_MAY_ROUTE_103_BRIDGE_TREECKO, Route103_Text_BridgeRivalDefeated
+	goto Route103_EventScript_BridgeRivalMayAfter
+	end
+
+Route103_EventScript_BridgeRivalMayFire::
+	trainerbattle_no_intro TRAINER_MAY_ROUTE_103_BRIDGE_TORCHIC, Route103_Text_BridgeRivalDefeated
+	goto Route103_EventScript_BridgeRivalMayAfter
+	end
+
+Route103_EventScript_BridgeRivalMayWater::
+	trainerbattle_no_intro TRAINER_MAY_ROUTE_103_BRIDGE_MUDKIP, Route103_Text_BridgeRivalDefeated
+	goto Route103_EventScript_BridgeRivalMayAfter
+	end
+
+Route103_EventScript_BridgeRivalMayAfter::
+	msgbox Route103_Text_BridgeMayAfter, MSGBOX_DEFAULT
+	goto Route103_EventScript_BridgeRivalExit
+	end
+
+Route103_EventScript_BridgeRivalBrendan::
+	msgbox Route103_Text_BridgeBrendanIntro, MSGBOX_DEFAULT
+	switch VAR_STARTER_MON
+	case 0, Route103_EventScript_BridgeRivalBrendanGrass
+	case 1, Route103_EventScript_BridgeRivalBrendanFire
+	case 2, Route103_EventScript_BridgeRivalBrendanWater
+	end
+
+Route103_EventScript_BridgeRivalBrendanGrass::
+	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_103_BRIDGE_TREECKO, Route103_Text_BridgeRivalDefeated
+	goto Route103_EventScript_BridgeRivalBrendanAfter
+	end
+
+Route103_EventScript_BridgeRivalBrendanFire::
+	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_103_BRIDGE_TORCHIC, Route103_Text_BridgeRivalDefeated
+	goto Route103_EventScript_BridgeRivalBrendanAfter
+	end
+
+Route103_EventScript_BridgeRivalBrendanWater::
+	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_103_BRIDGE_MUDKIP, Route103_Text_BridgeRivalDefeated
+	goto Route103_EventScript_BridgeRivalBrendanAfter
+	end
+
+Route103_EventScript_BridgeRivalBrendanAfter::
+	msgbox Route103_Text_BridgeBrendanAfter, MSGBOX_DEFAULT
+	goto Route103_EventScript_BridgeRivalExit
+	end
+
+Route103_EventScript_BridgeRivalExit::
+	closemessage
+	applymovement LOCALID_ROUTE103_BRIDGE_RIVAL, Route103_Movement_BridgeRivalExit
+	waitmovement 0
+	removeobject LOCALID_ROUTE103_BRIDGE_RIVAL
+	setvar VAR_ROUTE103_BRIDGE_STATE, 2
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+Route103_Movement_BridgeRivalApproachTop:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_in_place_faster_left
+	step_end
+
+Route103_Movement_BridgeRivalApproachMiddle:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+Route103_Movement_BridgeRivalApproachBottom:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_down
+	walk_in_place_faster_left
+	step_end
+
+Route103_Movement_BridgeRivalExit:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
 	step_end
 
 Route103_EventScript_Boy::
@@ -351,3 +523,32 @@ Route103_Text_RouteSign:
 	.string "ROUTE 103\n"
 	.string "{DOWN_ARROW} OLDALE TOWN$"
 
+Route103_Text_BridgeMayIntro:
+	.string "May: There you are, {PLAYER}!\p"
+	.string "My team and I have been training\n"
+	.string "since last time.\p"
+	.string "You're not crossing this bridge\n"
+	.string "until you beat us!$"
+
+Route103_Text_BridgeMayAfter:
+	.string "May: Okay, you win.\p"
+	.string "The road ahead gets tougher,\n"
+	.string "so keep training.\p"
+	.string "See you out there!$"
+
+Route103_Text_BridgeBrendanIntro:
+	.string "Brendan: There you are, {PLAYER}!\p"
+	.string "My team and I have been training\n"
+	.string "since last time.\p"
+	.string "You're not crossing this bridge\n"
+	.string "until you beat us!$"
+
+Route103_Text_BridgeBrendanAfter:
+	.string "Brendan: Okay, you win.\p"
+	.string "The road ahead gets tougher,\n"
+	.string "so keep training.\p"
+	.string "See you out there!$"
+
+Route103_Text_BridgeRivalDefeated:
+	.string "No way…\n"
+	.string "You've gotten even stronger!$"

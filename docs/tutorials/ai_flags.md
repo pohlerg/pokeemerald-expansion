@@ -234,3 +234,6 @@ AI will randomly choose between eligible switchin candidates rather than always 
 
 ## `AI_FLAG_RANDOMIZE_PARTY_INDICES`
 AI will randomize the order of the mons in their party before battle starts. This means that lead choice is randommized, but so is the last mon for things like Illusion or the Ace flag, so be mindful when using it.
+
+## `AI_FLAG_RUN_AND_BUN`
+Replaces the regular scoring with rules modelled on Pokemon Run & Bun 1.07 (see `src/battle_ai_rnb.c`). Use the composite `AI_FLAG_RUN_AND_BUN_TRAINER`, and do not combine it with `AI_FLAG_CHECK_BAD_MOVE`, `AI_FLAG_CHECK_VIABILITY`, `AI_FLAG_TRY_TO_FAINT` or the smart switching flags. `AI_RUN_AND_BUN_TRAINERS` in `include/config/ai.h` gives it to every normal trainer.

@@ -2,6 +2,7 @@
 #include "battle.h"
 #include "constants/battle_ai.h"
 #include "battle_ai_main.h"
+#include "battle_ai_rnb.h"
 #include "battle_ai_switch.h"
 #include "battle_ai_util.h"
 #include "battle_util.h"
@@ -1459,6 +1460,16 @@ bool32 ShouldSwitch(enum BattlerId battler)
     if (gDynamicAiSwitchFunc != NULL && gDynamicAiSwitchFunc(&switchContext)) // Create custom AI functions for specific battles via "setdynamicswitchaifunc" cmd
         return TRUE;
 
+    // Run & Bun AI only leaves early when it is about to faint from Perish Song.
+    // Its other reason to switch depends on the move scores, see ShouldSwitchRunAndBun.
+    if (gAiThinkingStruct->aiFlags[battler] & AI_FLAG_RUN_AND_BUN)
+    {
+        if (!gBattleMons[battler].volatiles.perishSong || gBattleMons[battler].volatiles.perishSongTimer != 0)
+            return FALSE;
+        gAiLogicData->mostSuitableMonId[battler] = GetMostSuitableMonToSwitchInto(battler, SWITCH_MID_BATTLE_FORCED);
+        return TRUE;
+    }
+
     // NOTE: The sequence of the below functions matter! Do not change unless you have carefully considered the outcome.
     // Since the order is sequential, and some of these functions prompt switch to specific party members.
 
@@ -1550,6 +1561,27 @@ bool32 ShouldStayInToUseMove(struct SwitchAiContext *switchContext)
     return FALSE;
 }
 
+// Run & Bun: in single battles, a Pokemon at 50% HP or more whose moves are all useless
+// has a 50% chance to switch, if a teammate can safely take its place.
+static bool32 ShouldSwitchRunAndBun(struct SwitchAiContext *switchContext)
+{
+    enum BattlerId battler = switchContext->battler;
+
+    if (IsDoubleBattle())
+        return FALSE;
+    if (gBattleMons[battler].hp < gBattleMons[battler].maxHP / 2)
+        return FALSE;
+    if (gAiLogicData->mostSuitableMonId[battler] == PARTY_SLOT_NONE) // Only safe teammates are listed, see GetBestMonRunAndBun
+        return FALSE;
+
+    for (u32 moveIndex = 0; moveIndex < MAX_MON_MOVES; moveIndex++)
+    {
+        if (gAiBattleData->finalScore[battler][switchContext->opposingBattler][moveIndex] > AI_SCORE_DEFAULT - 5)
+            return FALSE;
+    }
+    return RandomPercentage(RNG_AI_RNB_SWITCH, 50);
+}
+
 void ModifySwitchAfterMoveScoring(enum BattlerId battler)
 {
     struct SwitchAiContext switchContext = {0};
@@ -1569,6 +1601,13 @@ void ModifySwitchAfterMoveScoring(enum BattlerId battler)
 
     if (switchContext.eligiblePartyMons == 0)
         return;
+
+    if (gAiThinkingStruct->aiFlags[battler] & AI_FLAG_RUN_AND_BUN)
+    {
+        if (ShouldSwitchRunAndBun(&switchContext))
+            gAiLogicData->shouldSwitch |= (1u << battler);
+        return;
+    }
 
     if (ShouldSwitchIfAllScoresBad(&switchContext))
         gAiLogicData->shouldSwitch |= (1u << battler);
@@ -2646,6 +2685,103 @@ static enum PartySlot GetNextMonInParty(struct SwitchAiContext *switchContext)
     return PARTY_SLOT_NONE;
 }
 
+// Score of the Pokemon that InitializeSwitchinCandidate just simulated, from the "Post-KO Switch-in AI" document.
+static s32 GetRunAndBunSwitchinScore(enum BattlerId battler, enum BattlerId opposingBattler, bool32 *isSafe)
+{
+    u32 hp = gBattleMons[battler].hp;
+    u32 foeHp = gBattleMons[opposingBattler].hp;
+    u32 damage = RnbMaxDamage(battler, opposingBattler);
+    u32 foeDamage = RnbMaxDamage(opposingBattler, battler);
+    // Shares of the full HP bar, where anything past 100% makes no difference.
+    u32 damagePercent = min(100, damage * 100 / gBattleMons[opposingBattler].maxHP);
+    u32 foeDamagePercent = min(100, foeDamage * 100 / gBattleMons[battler].maxHP);
+    bool32 faster = AI_IsFaster(battler, opposingBattler, MOVE_NONE, MOVE_NONE, DONT_CONSIDER_PRIORITY);
+    bool32 kills = damage >= foeHp;
+    bool32 isKilled = foeDamage >= hp;
+
+    *isSafe = faster ? !isKilled : foeDamage * 2 < hp;
+
+    switch (gBattleMons[battler].species)
+    {
+    case SPECIES_DITTO:
+        return 2;
+    case SPECIES_WYNAUT:
+    case SPECIES_WOBBUFFET:
+        if (faster || !isKilled)
+            return 2;
+        break;
+    default:
+        break;
+    }
+
+    if (faster && kills)
+        return 5;
+    if (!faster && kills && !isKilled)
+        return 4;
+    if (damagePercent > foeDamagePercent)
+        return faster ? 3 : 2;
+    if (faster)
+        return 1;
+    return isKilled ? -1 : 0;
+}
+
+static enum PartySlot GetBestMonRunAndBun(struct SwitchAiContext *switchContext)
+{
+    enum BattlerId battler = switchContext->battler;
+    enum PartySlot bestMonId = PARTY_SLOT_NONE, aceMonId = PARTY_SLOT_NONE;
+    s32 bestScore = 0;
+    bool32 isOptional = switchContext->switchType == SWITCH_MID_BATTLE_OPTIONAL;
+
+    // It never chooses to switch in double battles, so there is nothing to work out.
+    if (isOptional && IsDoubleBattle())
+        return PARTY_SLOT_NONE;
+
+    struct AiLogicData *savedAiLogicData = AllocSaveAiLogicData();
+    struct BattlePokemon *savedBattleMons = AllocSaveBattleMons();
+    u32 savedNotOnField = gBattleStruct->battlerState[battler].notOnField;
+
+    gBattleStruct->battlerState[battler].notOnField = FALSE;
+
+    for (enum PartySlot monIndex = PARTY_SLOT_0; monIndex < switchContext->lastId; monIndex++)
+    {
+        bool32 isSafe;
+        s32 score;
+
+        if (!IsMonValidAndAliveForBattle(&switchContext->party[monIndex]))
+            continue;
+        if (IsPartyMonOnFieldOrChosenToSwitch(battler, monIndex, switchContext->battlerIn1, switchContext->battlerIn2))
+            continue;
+        if (IsPartyMonPlannedToBeSwitchedInByPartner(monIndex, battler))
+            continue;
+        if (IsAceMon(battler, monIndex))
+        {
+            if (aceMonId == PARTY_SLOT_NONE)
+                aceMonId = monIndex;
+            continue;
+        }
+
+        InitializeSwitchinCandidate(battler, monIndex, &switchContext->party[monIndex]);
+        score = GetRunAndBunSwitchinScore(battler, switchContext->opposingBattler, &isSafe);
+
+        if (isOptional && !isSafe)
+            continue;
+        if (bestMonId == PARTY_SLOT_NONE || score > bestScore) // Ties go to the first in party order
+        {
+            bestMonId = monIndex;
+            bestScore = score;
+        }
+    }
+
+    gBattleStruct->battlerState[battler].notOnField = savedNotOnField;
+    FreeRestoreAiLogicData(savedAiLogicData);
+    FreeRestoreBattleMons(savedBattleMons);
+    SetBattlerAiData(battler, gAiLogicData);
+
+    if (bestMonId == PARTY_SLOT_NONE && !isOptional)
+        return aceMonId;
+    return bestMonId;
+}
+
 enum PartySlot GetMostSuitableMonToSwitchInto(enum BattlerId battler, enum SwitchType switchType)
 {
     enum BattlerId opposingBattler = 0;
@@ -2678,6 +2814,9 @@ enum PartySlot GetMostSuitableMonToSwitchInto(enum BattlerId battler, enum Switc
         bestMonId = GetNextMonInParty(&switchContext);
         return bestMonId;
     }
+
+    if (gAiThinkingStruct->aiFlags[battler] & AI_FLAG_RUN_AND_BUN)
+        return GetBestMonRunAndBun(&switchContext);
 
     // Only use better mon selection if AI_FLAG_SMART_MON_CHOICES is set for the trainer.
     if (gAiThinkingStruct->aiFlags[battler] & AI_FLAG_SMART_MON_CHOICES && !IsDoubleBattle()) // Double Battles aren't included in AI_FLAG_SMART_MON_CHOICE. Defaults to regular switch in logic

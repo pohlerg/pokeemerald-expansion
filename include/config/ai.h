@@ -1,6 +1,11 @@
 #ifndef GUARD_CONFIG_AI_H
 #define GUARD_CONFIG_AI_H
 
+// If TRUE, every normal trainer uses the Run & Bun style AI (AI_FLAG_RUN_AND_BUN) no matter what its "AI:" line in trainers.party says.
+// Only the flags about team order (ace Pokemon, fixed or random order) and attacking the partner are kept from that line.
+// If FALSE, only trainers with "AI: Run And Bun Trainer" use it. The Battle Frontier and wild Pokemon are not affected.
+#define AI_RUN_AND_BUN_TRAINERS                                 TRUE
+
 // For the details on what specific factors the switching functions are considering, go read the corresponding function inside ShouldSwitch in src/battle_ai_switch_items.c
 // These configuration options control how likely the AI is to switch if it determines that a switch meets all of its criteria
 // Think of them almost like success rates; if the AI has determined that it needs to switch out to hit Wonder Guard, how often do you want it to actually take that course of action? Etc.

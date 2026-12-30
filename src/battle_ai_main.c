@@ -7,6 +7,7 @@
 #include "battle_ai_items.h"
 #include "battle_ai_switch.h"
 #include "battle_ai_main.h"
+#include "battle_ai_rnb.h"
 #include "battle_ai_record.h"
 #include "battle_stat_change.h"
 #include "battle_controllers.h"
@@ -64,7 +65,6 @@ EWRAM_DATA AiSwitchFunc gDynamicAiSwitchFunc = NULL;
 EWRAM_DATA AiMonChoiceFunc gDynamicAiMonChoiceFunc = NULL;
 
 // const rom data
-static s32 AI_CheckBadMove(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score);
 static s32 AI_TryToFaint(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score);
 static s32 AI_CheckViability(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score);
 static s32 AI_ForceSetupFirstTurn(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score);
@@ -123,7 +123,7 @@ static s32 (*const sBattleAiFuncTable[])(enum BattlerId, enum BattlerId, enum Mo
     [35] = NULL,                     // AI_FLAG_ITEM_OMNISCIENCE
     [36] = NULL,                     // AI_FLAG_MOVE_OMNISCIENCE
     [37] = NULL,                     // AI_FLAG_DEEP_PARTNER_THINKING
-    [38] = NULL,                     // Unused
+    [38] = AI_RunAndBun,             // AI_FLAG_RUN_AND_BUN
     [39] = NULL,                     // Unused
     [40] = NULL,                     // Unused
     [41] = NULL,                     // Unused
@@ -256,6 +256,9 @@ static bool32 IsSmartBattle(void)
     return BattleTypeHasAi() || IsWildMonSmart();
 }
 
+// What a trainer keeps from its own AI flags when AI_RUN_AND_BUN_TRAINERS is on
+#define RUN_AND_BUN_KEPT_FLAGS (AI_FLAG_ACE_POKEMON | AI_FLAG_DOUBLE_ACE_POKEMON | AI_FLAG_SEQUENCE_SWITCHING | AI_FLAG_ATTACKS_PARTNER | AI_FLAG_RANDOMIZE_PARTY_INDICES)
+
 u64 GetAiFlags(u16 trainerId, enum BattlerId battler)
 {
     u64 flags = 0;
@@ -283,10 +286,14 @@ u64 GetAiFlags(u16 trainerId, enum BattlerId battler)
         else if (HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_EREADER_TRAINER | BATTLE_TYPE_TRAINER_HILL | BATTLE_TYPE_SECRET_BASE))
             flags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT;
         else
+        {
             flags = GetTrainerAIFlagsFromId(trainerId);
+            if (AI_RUN_AND_BUN_TRAINERS)
+                flags = (flags & RUN_AND_BUN_KEPT_FLAGS) | AI_FLAG_RUN_AND_BUN_TRAINER;
+        }
     }
 
-    if (IsDoubleBattle() && flags != 0)
+    if (IsDoubleBattle() && flags != 0 && !(flags & AI_FLAG_RUN_AND_BUN)) // Run & Bun AI has its own double battle rules
     {
         flags |= AI_FLAG_DOUBLE_BATTLE;
     }
@@ -1415,7 +1422,7 @@ void BattleAI_DoAIProcessing_PredictedSwitchin(struct AiThinkingStruct *aiThink,
 
 // AI Score Functions
 // AI_FLAG_CHECK_BAD_MOVE - decreases move scores
-static s32 AI_CheckBadMove(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score)
+s32 AI_CheckBadMove(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score)
 {
     if (IsTargetingPartner(battlerAtk, battlerDef))
         return score;
@@ -1574,12 +1581,14 @@ static s32 AI_CheckBadMove(enum BattlerId battlerAtk, enum BattlerId battlerDef,
                 RETURN_SCORE_MINUS(20);
             break;
         case ABILITY_JUSTIFIED:
-            if (moveType == TYPE_DARK && !IsBattleMoveStatus(move) && !IsTargetingPartner(battlerAtk, battlerDef))
+            if (moveType == TYPE_DARK && !IsBattleMoveStatus(move) && !IsTargetingPartner(battlerAtk, battlerDef)
+             && !(gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_RUN_AND_BUN))
                 RETURN_SCORE_MINUS(10);
             break;
         case ABILITY_RATTLED:
             if (!IsBattleMoveStatus(move)
-              && (moveType == TYPE_DARK || moveType == TYPE_GHOST || moveType == TYPE_BUG))
+              && (moveType == TYPE_DARK || moveType == TYPE_GHOST || moveType == TYPE_BUG)
+              && !(gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_RUN_AND_BUN))
                 RETURN_SCORE_MINUS(10);
             break;
         case ABILITY_AROMA_VEIL:
