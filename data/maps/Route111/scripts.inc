@@ -45,8 +45,28 @@ Route111_OnTransition:
 	call_if_eq VAR_MIRAGE_TOWER_STATE, 2, Route111_EventScript_SetMirageTowerGone
 	call Route111_EventScript_CheckSetSandstorm
 	call GabbyAndTy_EventScript_UpdateLocation
-	goto_if_not_defeated TRAINER_VICKY, Route111_EventScript_SetWinstratesNotDefeated
+	goto Route111_EventScript_HideWinstratesAndGabbyAndTy
 	end
+
+@ The Winstrates are on hold: a later battle will bring them back. To do that, call Route111_EventScript_SetWinstratesNotDefeated
+@ here again and move warp 0 (now at 0,0) back to their door at 13,113, which also has to be walkable again.
+@ Gabby and Ty are hidden because there are no trainers before the desert.
+Route111_EventScript_HideWinstratesAndGabbyAndTy::
+	setflag FLAG_HIDE_ROUTE_111_VICTOR_WINSTRATE
+	setflag FLAG_HIDE_ROUTE_111_VICTORIA_WINSTRATE
+	setflag FLAG_HIDE_ROUTE_111_VIVI_WINSTRATE
+	setflag FLAG_HIDE_ROUTE_111_VICKY_WINSTRATE
+	setflag FLAG_HIDE_ROUTE_111_GABBY_AND_TY_1
+	setflag FLAG_HIDE_ROUTE_111_GABBY_AND_TY_2
+	setflag FLAG_HIDE_ROUTE_111_GABBY_AND_TY_3
+	end
+
+Route111_EventScript_WinstrateHouseLocked::
+	msgbox Route111_Text_WinstrateHouseLocked, MSGBOX_SIGN
+	end
+
+Route111_Text_WinstrateHouseLocked:
+	.string "It's locked. Nobody seems to be home.$"
 
 Route111_EventScript_SetFallingPlayerGfx::
 	checkplayergender
@@ -720,5 +740,5 @@ Route111_EventScript_LockdownGuard::
 Route111_Text_Lockdown:
 	.string "MAUVILLE is on lockdown! TEAM AQUA\n"
 	.string "was planning a siege.\p"
-	.string "The north road stays shut until a\n"
-	.string "TRAINER beats Wattson and Roxanne.$"
+	.string "The north road is closed for now.\n"
+	.string "Please turn back.$"

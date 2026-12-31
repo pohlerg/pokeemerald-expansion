@@ -2,6 +2,7 @@
 #include "overworld.h"
 #include "battle_pyramid.h"
 #include "battle_setup.h"
+#include "boss_ace.h"
 #include "battle_util.h"
 #include "berry.h"
 #include "bg.h"
@@ -562,6 +563,8 @@ void LoadObjEventTemplatesFromHeader(void)
         else
         {
             gSaveBlock1Ptr->objectEventTemplates[i] = gMapHeader.events->objectEvents[i];
+            if (IsBossAceTemplate(&gSaveBlock1Ptr->objectEventTemplates[i]))
+                SetBossAceGraphics(&gSaveBlock1Ptr->objectEventTemplates[i]);
         }
     }
 }
@@ -2119,8 +2122,37 @@ static void FieldCB_FadeTryShowMapPopup(void)
     FieldCB_WarpExitFadeFromBlack();
 }
 
+// TRUE if the ROM was updated since this save was made and the map's characters are no longer the same ones.
+// Without this, the saved characters would get each other's scripts until the player leaves the map.
+static bool32 AreSavedObjectsOutdated(void)
+{
+    if (gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_FLOOR || GetCurrentTrainerHillMapId() != 0)
+        return FALSE;
+
+    for (u32 i = 0; i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
+    {
+        const struct ObjectEventTemplate *saved = &gSaveBlock1Ptr->objectEventTemplates[i];
+        const struct ObjectEventTemplate *current = &gMapHeader.events->objectEvents[i];
+
+        if (i >= gMapHeader.events->objectEventCount)
+        {
+            if (saved->localId != LOCALID_NONE)
+                return TRUE;
+            continue;
+        }
+        if (current->kind == OBJ_KIND_CLONE)
+            continue;
+        if (saved->localId != current->localId || saved->flagId != current->flagId)
+            return TRUE;
+        if (!IsBossAceTemplate(current) && saved->trainerRange_berryTreeId != current->trainerRange_berryTreeId)
+            return TRUE;
+    }
+    return FALSE;
+}
+
 void CB2_ContinueSavedGame(void)
 {
+    bool32 reloadMap;
     u8 trainerHillMapId;
 
     FieldClearVBlankHBlankCallbacks();
@@ -2129,6 +2161,8 @@ void CB2_ContinueSavedGame(void)
         ResetWinStreaks();
 
     LoadSaveblockMapHeader();
+    reloadMap = AreSavedObjectsOutdated();
+    RemoveForbiddenMovesFromSave();
     ClearDiveAndHoleWarps();
     trainerHillMapId = GetCurrentTrainerHillMapId();
     if (gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_FLOOR)
@@ -2158,6 +2192,17 @@ void CB2_ContinueSavedGame(void)
         ClearContinueGameWarpStatus();
         SetWarpDestinationToContinueGameWarp();
         WarpIntoMap();
+        TryPutTodaysRivalTrainerOnAir();
+        SetMainCallback2(CB2_LoadMap);
+    }
+    else if (reloadMap)
+    {
+        // Enter the same map again, at the same spot
+        struct Coords16 pos = gSaveBlock1Ptr->pos;
+
+        SetWarpDestination(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum, WARP_ID_NONE, 0, 0);
+        WarpIntoMap();
+        gSaveBlock1Ptr->pos = pos; // Warps store coords in 8 bits, which is too small for the tallest maps
         TryPutTodaysRivalTrainerOnAir();
         SetMainCallback2(CB2_LoadMap);
     }

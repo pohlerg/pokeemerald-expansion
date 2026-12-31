@@ -299,11 +299,31 @@ Route118_Text_RouteSign119:
 	.string "{UP_ARROW} ROUTE 119$"
 
 Route118_EventScript_LockdownGuard::
-	msgbox Route118_Text_Lockdown, MSGBOX_NPC
+	lock
+	faceplayer
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_gt VAR_0x8004, 5, Route118_EventScript_LockdownBringBack
+	msgbox Route118_Text_Lockdown, MSGBOX_DEFAULT
+	release
 	end
+
+@ Safety net: a player who is already behind the road block is taken back to its west side
+Route118_EventScript_LockdownBringBack::
+	msgbox Route118_Text_LockdownBringBack, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_ROUTE118, 2, 8
+	waitstate
+	release
+	end
+
+Route118_Text_LockdownBringBack:
+	.string "Hey! How did you get back there?\n"
+	.string "It isn't safe!\p"
+	.string "Come on, I'll take you back to the\n"
+	.string "MAUVILLE side.$"
 
 Route118_Text_Lockdown:
 	.string "The east road is shut. TEAM AQUA's\n"
 	.string "boats were seen in the bay.\p"
-	.string "We open it when a TRAINER beats\n"
-	.string "both Wattson and Roxanne.$"
+	.string "It isn't safe out there for now.\n"
+	.string "Please turn back.$"

@@ -7,6 +7,7 @@
 #include "battle_gimmick.h"
 #include "battle_z_move.h"
 #include "event_data.h"
+#include "field_weather.h"
 #include "fieldmap.h"
 #include "item_menu.h"
 #include "main.h"
@@ -19,6 +20,7 @@
 #include "constants/characters.h"
 #include "constants/trainers.h"
 #include "constants/abilities.h"
+#include "constants/weather.h"
 
 #if defined(__INTELLISENSE__)
 #undef TestRunner_Battle_RecordAbilityPopUp
@@ -542,6 +544,8 @@ static void BattleTest_Run(void *data)
         DATA.recordedBattle.playersBattlers |= (i << (2 * (i >> 1) + 4 * (i & BIT_SIDE))); // Trainer0/1 second mon occupies same bits as trainer2/3 mon
     }
 
+    // Estimating the cost of a test runs its body, which can leave map weather behind.
+    gWeatherPtr->currWeather = WEATHER_NONE;
     STATE->runRandomly = TRUE;
     STATE->runGiven = TRUE;
     STATE->runWhen = TRUE;

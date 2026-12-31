@@ -1494,9 +1494,114 @@ u16 GiveMoveToMon(struct Pokemon *mon, enum Move move)
     return GiveMoveToBoxMon(&mon->box, move);
 }
 
+// Status moves that raise the user's own stats. Damaging moves such as Power-Up Punch don't count.
+bool32 IsSetupMove(enum Move move)
+{
+    if (move == MOVE_NONE || GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS)
+        return FALSE;
+
+    switch (GetMoveEffect(move))
+    {
+    case EFFECT_ACUPRESSURE:
+    case EFFECT_PSYCH_UP:
+    case EFFECT_CURSE:
+        return TRUE;
+    default:
+        break;
+    }
+
+    switch (GetMoveTarget(move))
+    {
+    case TARGET_USER:
+    case TARGET_USER_AND_ALLY:
+    case TARGET_USER_OR_ALLY:
+    case TARGET_ALL_BATTLERS:
+        break;
+    default:
+        return FALSE;
+    }
+
+    for (u32 i = 0; i < GetMoveAdditionalEffectCount(move); i++)
+    {
+        if (GetMoveAdditionalEffectById(move, i)->moveEffect == STAT_CHANGE_EFFECT_PLUS)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+bool32 IsMoveForbiddenForPlayer(enum Move move)
+{
+    return !GetConfig(B_PLAYER_SETUP_MOVES) && IsSetupMove(move);
+}
+
+void RemoveForbiddenMoves(struct BoxPokemon *boxMon)
+{
+    enum Move moves[MAX_MON_MOVES] = {MOVE_NONE};
+    u32 pp[MAX_MON_MOVES] = {0};
+    u32 ppBonuses = GetBoxMonData(boxMon, MON_DATA_PP_BONUSES);
+    u32 newPPBonuses = 0, count = 0;
+    bool32 removed = FALSE;
+
+    if (GetBoxMonData(boxMon, MON_DATA_SPECIES) == SPECIES_NONE)
+        return;
+
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+    {
+        enum Move move = GetBoxMonData(boxMon, MON_DATA_MOVE1 + i);
+        if (move == MOVE_NONE)
+            continue;
+        if (IsMoveForbiddenForPlayer(move))
+        {
+            removed = TRUE;
+            continue;
+        }
+        moves[count] = move;
+        pp[count] = GetBoxMonData(boxMon, MON_DATA_PP1 + i);
+        newPPBonuses |= ((ppBonuses >> (i * 2)) & 3) << (count * 2);
+        count++;
+    }
+
+    if (!removed)
+        return;
+
+    SetBoxMonData(boxMon, MON_DATA_PP_BONUSES, &newPPBonuses);
+    if (count == 0)
+    {
+        GiveBoxMonInitialMoveset(boxMon);
+        return;
+    }
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+    {
+        SetBoxMonData(boxMon, MON_DATA_MOVE1 + i, &moves[i]);
+        SetBoxMonData(boxMon, MON_DATA_PP1 + i, &pp[i]);
+    }
+}
+
+// For saves made before these moves were forbidden
+void RemoveForbiddenMovesFromSave(void)
+{
+    if (GetConfig(B_PLAYER_SETUP_MOVES))
+        return;
+
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+        RemoveForbiddenMoves(&gParties[B_TRAINER_PLAYER][i].box);
+    for (u32 box = 0; box < TOTAL_BOXES_COUNT; box++)
+    {
+        for (u32 i = 0; i < IN_BOX_COUNT; i++)
+            RemoveForbiddenMoves(GetBoxedMonPtr(box, i));
+    }
+    for (u32 i = 0; i < DAYCARE_MON_COUNT; i++)
+        RemoveForbiddenMoves(&gSaveBlock1Ptr->daycare.mons[i].mon);
+}
+
 u16 GiveMoveToBoxMon(struct BoxPokemon *boxMon, enum Move move)
 {
     s32 i;
+
+    // Callers skip moves that are already known without a message
+    if (IsMoveForbiddenForPlayer(move))
+        return MON_ALREADY_KNOWS_MOVE;
+
     for (i = 0; i < MAX_MON_MOVES; i++)
     {
         enum Move existingMove = GetBoxMonData(boxMon, MON_DATA_MOVE1 + i);
@@ -1564,8 +1669,22 @@ void GiveMonInitialMoveset(struct Pokemon *mon)
     GiveBoxMonInitialMoveset(&mon->box);
 }
 
-void GiveBoxMonInitialMoveset(struct BoxPokemon *boxMon) //Credit: AsparagusEduardo
+static void GiveInitialMoveset(struct BoxPokemon *boxMon, bool32 isTrainerMon);
+
+void GiveBoxMonInitialMoveset(struct BoxPokemon *boxMon)
 {
+    GiveInitialMoveset(boxMon, FALSE);
+}
+
+// Trainers' Pokémon may have the moves that are forbidden for the player
+void GiveTrainerMonInitialMoveset(struct Pokemon *mon)
+{
+    GiveInitialMoveset(&mon->box, TRUE);
+}
+
+static void GiveInitialMoveset(struct BoxPokemon *boxMon, bool32 isTrainerMon) //Credit: AsparagusEduardo
+{
+    bool32 skippedMove = FALSE;
     enum Species species = GetBoxMonData(boxMon, MON_DATA_SPECIES);
     s32 level = GetLevelFromBoxMonExp(boxMon);
     s32 i;
@@ -1582,6 +1701,11 @@ void GiveBoxMonInitialMoveset(struct BoxPokemon *boxMon) //Credit: AsparagusEdua
             break;
         if (learnset[i].level == 0)
             continue;
+        if (!isTrainerMon && IsMoveForbiddenForPlayer(learnset[i].move))
+        {
+            skippedMove = TRUE;
+            continue;
+        }
 
         for (j = 0; j < addedMoves; j++)
         {
@@ -1607,6 +1731,9 @@ void GiveBoxMonInitialMoveset(struct BoxPokemon *boxMon) //Credit: AsparagusEdua
             }
         }
     }
+    if (addedMoves == 0 && skippedMove) // For example a Metapod that only has Harden
+        moves[0] = MOVE_TACKLE;
+
     for (i = 0; i < MAX_MON_MOVES; i++)
     {
         SetBoxMonData(boxMon, MON_DATA_MOVE1 + i, &moves[i]);
@@ -1634,6 +1761,8 @@ void GiveBoxMonDefaultMove(struct BoxPokemon *boxMon, enum MoveSlot slot)
         if (learnset[i].level > level)
             break;
         if (learnset[i].level == 0)
+            continue;
+        if (IsMoveForbiddenForPlayer(learnset[i].move))
             continue;
 
         for (j = 0; j < slot; j++)
@@ -2939,6 +3068,7 @@ u8 GiveCapturedMonToPlayer(struct Pokemon *mon)
     SetMonData(mon, MON_DATA_OT_NAME, gSaveBlock2Ptr->playerName);
     SetMonData(mon, MON_DATA_OT_GENDER, &gSaveBlock2Ptr->playerGender);
     SetMonData(mon, MON_DATA_OT_ID, gSaveBlock2Ptr->playerTrainerId);
+    RemoveForbiddenMoves(&mon->box);
 
     for (i = 0; i < PARTY_SIZE; i++)
     {
@@ -5039,6 +5169,8 @@ bool32 CanLearnTeachableMove(enum Species species, enum Move move)
     const u16 *teachableLearnset = GetSpeciesTeachableLearnset(species);
     if (species == SPECIES_EGG)
         return FALSE;
+    if (IsMoveForbiddenForPlayer(move))
+        return FALSE;
     for (u32 i = 0; teachableLearnset[i] != MOVE_UNAVAILABLE; i++)
     {
         if (teachableLearnset[i] == move)
@@ -6724,6 +6856,8 @@ u32 GiveScriptedMonToPlayer(struct Pokemon *mon, u8 slot)
 {
     u32 sentToPc;
     u32 i = 0;
+
+    RemoveForbiddenMoves(&mon->box);
     if (slot < PARTY_SIZE)
     {
         CopyMon(&gParties[B_TRAINER_PLAYER][slot], mon, sizeof(struct Pokemon));

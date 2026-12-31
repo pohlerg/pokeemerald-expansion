@@ -2613,6 +2613,7 @@ static void HandleSetEffectSketch(struct BattleCalcValues *cv, struct SetEffect 
      || moveToSketch == MOVE_UNAVAILABLE
      || moveToSketch == MOVE_NONE
      || !CanMoveBeSketched(cv->battlerAtk, moveToSketch)
+     || (IsOnPlayerSide(cv->battlerAtk) && IsMoveForbiddenForPlayer(moveToSketch))
      || IsMoveSketchBanned(moveToSketch))
     {
         SetEffectFail(BattleScript_ButItFailedRet, cv->isStatusMove);

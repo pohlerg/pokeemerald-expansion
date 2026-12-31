@@ -2177,9 +2177,36 @@ static u32 CountSpeciesEggMoves(enum Species species)
     u32 numEggMoves = 0;
     const u16 *eggMoveLearnset = GetSpeciesEggMoves(species);
     for (u32 i = 0; eggMoveLearnset[i] != MOVE_UNAVAILABLE; i++)
-        numEggMoves++;
+    {
+        if (!IsMoveForbiddenForPlayer(eggMoveLearnset[i]))
+            numEggMoves++;
+    }
 
     return numEggMoves;
+}
+
+// The lists below leave out the moves that the player's Pokémon cannot have
+static enum Move GetListedMove(const u16 *moves, u32 index)
+{
+    for (u32 i = 0; moves[i] != MOVE_UNAVAILABLE; i++)
+    {
+        if (!IsMoveForbiddenForPlayer(moves[i]) && index-- == 0)
+            return moves[i];
+    }
+    return MOVE_NONE;
+}
+
+static const struct LevelUpMove *GetListedLevelUpMove(enum Species species, u32 index)
+{
+    const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
+    u32 i;
+
+    for (i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
+    {
+        if (!IsMoveForbiddenForPlayer(learnset[i].move) && index-- == 0)
+            break;
+    }
+    return &learnset[i];
 }
 
 static bool8 CalculateMoves(void)
@@ -2204,12 +2231,18 @@ static bool8 CalculateMoves(void)
     // Level up moves
     const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
     for (i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
-        numLevelUpMoves++;
+    {
+        if (!IsMoveForbiddenForPlayer(learnset[i].move))
+            numLevelUpMoves++;
+    }
 
     // TM and Tutor moves
     const u16 *teachableLearnset = GetSpeciesTeachableLearnset(species);
     for (i = 0; teachableLearnset[i] != MOVE_UNAVAILABLE; i++)
-        numTeachableMoves++;
+    {
+        if (!IsMoveForbiddenForPlayer(teachableLearnset[i]))
+            numTeachableMoves++;
+    }
 
     sPokedexView->numEggMoves = numEggMoves;
     sPokedexView->numLevelUpMoves = numLevelUpMoves;
@@ -2224,18 +2257,18 @@ static enum Move GetSelectedMove(enum Species species, u32 selected)
     if (selected < sPokedexView->numEggMoves)
     {
         if (!HGSS_SHOW_EGG_MOVES_FOR_EVOS)
-            return GetSpeciesEggMoves(species)[selected];
+            return GetListedMove(GetSpeciesEggMoves(species), selected);
         enum Species preSpecies = species;
         while (GetSpeciesPreEvolution(preSpecies) != SPECIES_NONE)
             preSpecies = GetSpeciesPreEvolution(preSpecies);
-        return GetSpeciesEggMoves(preSpecies)[selected];
+        return GetListedMove(GetSpeciesEggMoves(preSpecies), selected);
     }
     selected -= sPokedexView->numEggMoves;
     if (selected < sPokedexView->numLevelUpMoves)
-        return GetSpeciesLevelUpLearnset(species)[selected].move;
+        return GetListedLevelUpMove(species, selected)->move;
     selected -= sPokedexView->numLevelUpMoves;
     if (selected < sPokedexView->numTeachableMoves)
-        return GetSpeciesTeachableLearnset(species)[selected];
+        return GetListedMove(GetSpeciesTeachableLearnset(species), selected);
     return MOVE_NONE; //It should never get here but it allows us to visually see errors
 }
 
@@ -2262,7 +2295,7 @@ static void PrintStatsScreen_Moves_Top(u8 taskId)
     }
     else if (selected < (sPokedexView->numLevelUpMoves + sPokedexView->numEggMoves))
     {
-        u32 level = GetSpeciesLevelUpLearnset(species)[selected - sPokedexView->numEggMoves].level;
+        u32 level = GetListedLevelUpMove(species, selected - sPokedexView->numEggMoves)->level;
         ConvertIntToDecimalStringN(gStringVar1, level, STR_CONV_MODE_LEFT_ALIGN, 3); //Move learn lvl
         PrintStatsScreenTextSmall(WIN_STATS_MOVES_TOP, sText_Stats_MoveLevel, moves_x + 113, moves_y + 3); //Level text
         PrintStatsScreenTextSmall(WIN_STATS_MOVES_TOP, gStringVar1, moves_x + 113, moves_y + 14); //Print level

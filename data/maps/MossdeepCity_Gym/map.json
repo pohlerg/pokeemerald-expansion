@@ -133,6 +133,19 @@
       "flag": "0"
     },
     {
+      "graphics_id": "OBJ_EVENT_GFX_BOSS_ACE",
+      "x": 25,
+      "y": 9,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "TRAINER_TATE_AND_LIZA_1",
+      "script": "BossAce_EventScript",
+      "flag": "0"
+    },
+    {
       "graphics_id": "OBJ_EVENT_GFX_TRICK_HOUSE_STATUE",
       "x": 2,
       "y": 30,

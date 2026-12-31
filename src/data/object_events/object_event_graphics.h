@@ -655,3 +655,8 @@ const u32 gObjectEventPic_LeafAcroBike[] = INCGFX_U32("graphics/object_events/pi
 const u32 gObjectEventPic_LeafFishing[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
 const u32 gObjectEventPic_LeafWatering[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/watering.png", ".4bpp", "-mwidth 4 -mheight 4");
 const u32 gObjectEventPic_LeafDecorating[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/decorating.png", ".4bpp");
+
+#if !IS_FRLG // the policemen around Mauville
+const u16 gObjectEventPal_NpcBlue[] = INCGFX_U16("graphics/object_events/palettes/npc_blue.pal", ".gbapal");
+const u16 gObjectEventPic_Policeman[] = INCGFX_U16("graphics/object_events/pics/people/policeman.png", ".4bpp", "-mwidth 2 -mheight 4");
+#endif // !IS_FRLG

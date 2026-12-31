@@ -286,3 +286,81 @@ TEST("Baseline rules: The Pokémon Center helper changes natures and maximizes I
     CenterServiceSetNature();
     EXPECT_EQ(gSpecialVar_Result, FALSE);
 }
+
+TEST("Baseline rules: Only status moves that raise the user's own stats are setup moves")
+{
+    static const enum Move setupMoves[] = {
+        MOVE_GROWTH, MOVE_AMNESIA, MOVE_DRAGON_DANCE, MOVE_SWORDS_DANCE, MOVE_CALM_MIND, MOVE_BULK_UP, MOVE_NASTY_PLOT,
+        MOVE_AGILITY, MOVE_HARDEN, MOVE_DEFENSE_CURL, MOVE_WITHDRAW, MOVE_DOUBLE_TEAM, MOVE_MINIMIZE, MOVE_BELLY_DRUM,
+        MOVE_CURSE, MOVE_CHARGE, MOVE_STOCKPILE, MOVE_SHELL_SMASH, MOVE_HOWL, MOVE_COIL, MOVE_GEOMANCY, MOVE_NO_RETREAT,
+        MOVE_CLANGOROUS_SOUL, MOVE_FILLET_AWAY, MOVE_TIDY_UP, MOVE_TAKE_HEART, MOVE_STUFF_CHEEKS, MOVE_ACUPRESSURE,
+        MOVE_PSYCH_UP, MOVE_AUTOTOMIZE, MOVE_GEAR_UP, MOVE_MAGNETIC_FLUX, MOVE_ROTOTILLER, MOVE_FLOWER_SHIELD,
+    };
+    static const enum Move otherMoves[] = {
+        MOVE_NONE, MOVE_POWER_UP_PUNCH, MOVE_TORCH_SONG, MOVE_FLAME_CHARGE, MOVE_GROWL, MOVE_LEER, MOVE_SWAGGER, MOVE_RECOVER,
+        MOVE_REFLECT, MOVE_PROTECT, MOVE_RAIN_DANCE, MOVE_TAILWIND, MOVE_STRENGTH_SAP, MOVE_FOCUS_ENERGY, MOVE_SUBSTITUTE,
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(setupMoves); i++)
+        EXPECT(IsSetupMove(setupMoves[i]));
+    for (u32 i = 0; i < ARRAY_COUNT(otherMoves); i++)
+        EXPECT(!IsSetupMove(otherMoves[i]));
+}
+
+TEST("Baseline rules: The player's Pokémon never get setup moves")
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    enum Move moves[] = {MOVE_SWORDS_DANCE, MOVE_TACKLE, MOVE_GROWTH, MOVE_GROWL};
+    enum Move learned;
+    u32 pp = 2, ppBonuses = 0xE4;
+    bool32 firstMove;
+
+    SetConfig(CONFIG_B_PLAYER_SETUP_MOVES, FALSE);
+
+    // Moves the Pokémon already has are removed. The others keep their PP and PP Ups
+    CreateMon(mon, SPECIES_WOBBUFFET, 50, 0, OTID_STRUCT_PLAYER_ID);
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+        SetMonMoveSlot(mon, moves[i], i);
+    SetMonData(mon, MON_DATA_PP2, &pp);
+    SetMonData(mon, MON_DATA_PP_BONUSES, &ppBonuses);
+    RemoveForbiddenMoves(&mon->box);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_MOVE1), MOVE_TACKLE);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_MOVE2), MOVE_GROWL);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_MOVE3), MOVE_NONE);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_MOVE4), MOVE_NONE);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_PP1), 2);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_PP_BONUSES), 1 | (3 << 2));
+
+    EXPECT_EQ(GiveMoveToMon(mon, MOVE_DRAGON_DANCE), MON_ALREADY_KNOWS_MOVE);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_MOVE3), MOVE_NONE);
+
+    // Every species: wild moves, level up moves and TMs. No Pokémon is left without a move because of the rule
+    for (u32 species = SPECIES_BULBASAUR; species < NUM_SPECIES; species += 7)
+    {
+        if (!IsSpeciesEnabled(species))
+            continue;
+        CreateMon(mon, species, 30, 0, OTID_STRUCT_PLAYER_ID);
+        GiveMonInitialMoveset(mon);
+        firstMove = TRUE;
+        while ((learned = MonTryLearningNewMove(mon, firstMove)) != MOVE_NONE)
+            firstMove = FALSE;
+        for (u32 i = 0; i < MAX_MON_MOVES; i++)
+            EXPECT(!IsSetupMove(GetMonData(mon, MON_DATA_MOVE1 + i)));
+        EXPECT_NE(GetMonData(mon, MON_DATA_MOVE1), MOVE_NONE);
+        EXPECT(!CanLearnTeachableMove(species, MOVE_DOUBLE_TEAM));
+        EXPECT(!CanLearnTeachableMove(species, MOVE_CALM_MIND));
+    }
+}
+
+TEST("Baseline rules: Trainers' Pokémon may have setup moves")
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    bool32 hasSetupMove = FALSE;
+
+    SetConfig(CONFIG_B_PLAYER_SETUP_MOVES, FALSE);
+    CreateMon(mon, SPECIES_KAKUNA, 7, 0, OTID_STRUCT_PLAYER_ID);
+    GiveTrainerMonInitialMoveset(mon);
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+        hasSetupMove |= IsSetupMove(GetMonData(mon, MON_DATA_MOVE1 + i));
+    EXPECT(hasSetupMove);
+}

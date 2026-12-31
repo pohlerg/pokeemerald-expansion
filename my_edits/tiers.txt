@@ -6,6 +6,8 @@ Ask for trainers by tier, for example: "make 3 B tier trainers".
 ########## C tier ##########
 Pokemon: base stat total of 300 or lower
 Items:   type-resist berries, Oran Berry, Lum Berry, small type boosters (Charcoal, Miracle Seed, Fairy Feather...)
+Moves:   attacks of 60 power or lower (one hit of a multi-hit move counts), any status move.
+         Four useful moves each, covering what beats the Pokemon. No filler such as Growl, Leer or Bind.
 
 ########## B tier ##########
 Pokemon: (not decided yet)

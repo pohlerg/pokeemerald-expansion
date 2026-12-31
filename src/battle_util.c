@@ -2779,7 +2779,7 @@ bool32 TryFieldEffects(enum FieldEffectCases caseId)
         }
         break;
     case FIELD_EFFECT_OVERWORLD_WEATHER:
-        if (!HasAnyBattleFlags(BATTLE_TYPE_RECORDED))
+        if (TESTING || !HasAnyBattleFlags(BATTLE_TYPE_RECORDED)) // tests count as recorded battles
         {
             switch (GetCurrentWeather())
             {

@@ -38,6 +38,8 @@
 extern const u8 EventScript_SprayWoreOff[];
 
 #define NUM_OLDALE_TOWN_TABLES 2
+#define ROUTE_102_WATERFALL_TOP_Y 1
+#define ROUTE_102_WATERFALL_LEFT_X 39
 #define MAX_ENCOUNTER_RATE 2880
 
 #define NUM_FEEBAS_SPOTS 6
@@ -455,6 +457,13 @@ u16 GetCurrentMapWildMonHeaderId(void)
                      gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_OLDALE_TOWN))
             {
                 i += Random() % NUM_OLDALE_TOWN_TABLES;
+            }
+            // The pool above the waterfall has its own list, right after the normal one
+            else if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE102) &&
+                     gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE102) &&
+                     gSaveBlock1Ptr->pos.y <= ROUTE_102_WATERFALL_TOP_Y && gSaveBlock1Ptr->pos.x >= ROUTE_102_WATERFALL_LEFT_X)
+            {
+                i++;
             }
 
             return i;

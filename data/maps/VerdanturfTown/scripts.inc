@@ -5,7 +5,96 @@ VerdanturfTown_MapScripts::
 VerdanturfTown_OnTransition:
 	setflag FLAG_VISITED_VERDANTURF_TOWN
 	setvar VAR_CONTEST_HALL_STATE, 0
+	call_if_set FLAG_RESCUED_RYDEL, VerdanturfTown_EventScript_DisableRescue
 	end
+
+VerdanturfTown_EventScript_DisableRescue::
+	setvar VAR_TEMP_1, 1
+	return
+
+@ Two Magma grunts hold Rydel, the owner of the bike shop. Their battles come back to back with no healing in between.
+@ Runs from every tile around them, so nothing here may depend on where the player stands
+VerdanturfTown_EventScript_RescueRydel::
+	lockall
+	playbgm MUS_ENCOUNTER_MAGMA, FALSE
+	applymovement LOCALID_VERDANTURF_HOSTAGE_GRUNT_1, Common_Movement_FacePlayer
+	applymovement LOCALID_VERDANTURF_HOSTAGE_GRUNT_2, Common_Movement_FacePlayer
+	applymovement LOCALID_VERDANTURF_RYDEL, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox VerdanturfTown_Text_RydelSeesPlayer, MSGBOX_DEFAULT
+	playse SE_PIN
+	applymovement LOCALID_VERDANTURF_HOSTAGE_GRUNT_1, Common_Movement_ExclamationMark
+	waitmovement 0
+	msgbox VerdanturfTown_Text_BackToBackIntro, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_GRUNT_VERDANTURF_1, VerdanturfTown_Text_HostageGrunt1Defeat
+	msgbox VerdanturfTown_Text_SecondIntro, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_GRUNT_VERDANTURF_2, VerdanturfTown_Text_HostageGrunt2Defeat
+	msgbox VerdanturfTown_Text_BackToBackAfter, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_VERDANTURF_HOSTAGE_GRUNT_1
+	removeobject LOCALID_VERDANTURF_HOSTAGE_GRUNT_2
+	playse SE_EXIT
+	delay 30
+	fadescreen FADE_FROM_BLACK
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	applymovement LOCALID_VERDANTURF_RYDEL, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox VerdanturfTown_Text_RydelThanks, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_VERDANTURF_RYDEL
+	setflag FLAG_RESCUED_RYDEL
+	setvar VAR_TEMP_1, 1
+	playse SE_EXIT
+	delay 30
+	fadescreen FADE_FROM_BLACK
+	releaseall
+	end
+
+VerdanturfTown_EventScript_TabithaRydelFirst::
+	msgbox VerdanturfTown_Text_TabithaRydelFirst, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+VerdanturfTown_Text_TabithaRydelFirst:
+	.string "Tabitha: You want to fight me? Beat\n"
+	.string "the two in the town square first.\p"
+	.string "They're guarding our bike expert.$"
+
+VerdanturfTown_Text_RydelSeesPlayer:
+	.string "Rydel: You came all the way from\n"
+	.string "MAUVILLE to help me!$"
+
+VerdanturfTown_Text_BackToBackIntro:
+	.string "GRUNT: It's that kid again! How did\n"
+	.string "you get past our wall?\p"
+	.string "GRUNT: Who cares? You can fight both\n"
+	.string "of us, one after the other!$"
+
+VerdanturfTown_Text_HostageGrunt1Defeat:
+	.string "Heh. You're worn out now.$"
+
+VerdanturfTown_Text_SecondIntro:
+	.string "GRUNT: My turn! And no, you don't get\n"
+	.string "to heal first!$"
+
+VerdanturfTown_Text_HostageGrunt2Defeat:
+	.string "How are you still standing?!$"
+
+VerdanturfTown_Text_BackToBackAfter:
+	.string "GRUNT: Fine, keep your bikes! You'll\n"
+	.string "never get past Tabitha anyway!$"
+
+VerdanturfTown_Text_RydelThanks:
+	.string "Rydel: You saved me! I can't thank you\n"
+	.string "enough, {PLAYER}.\p"
+	.string "I'm going back to my shop in MAUVILLE.\n"
+	.string "Come and see me. A BIKE is yours!$"
 
 VerdanturfTown_EventScript_Twin::
 	lock
@@ -152,6 +241,7 @@ VerdanturfTown_EventScript_Tabitha::
 	lockall
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
+	goto_if_unset FLAG_RESCUED_RYDEL, VerdanturfTown_EventScript_TabithaRydelFirst
 	playbgm MUS_ENCOUNTER_MAGMA, FALSE
 	msgbox VerdanturfTown_Text_TabithaIntro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, VerdanturfTown_EventScript_TabithaDeclined

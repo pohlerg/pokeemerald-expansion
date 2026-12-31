@@ -2598,3 +2598,9 @@ static const struct SpriteFrameImage sPicTable_LeafWatering[] = {
 static const struct SpriteFrameImage sPicTable_LeafDecorating[] = {
     obj_frame_tiles(gObjectEventPic_LeafDecorating),
 };
+
+#if !IS_FRLG // the policemen around Mauville
+static const struct SpriteFrameImage sPicTable_Policeman[] = {
+    overworld_ascending_frames(gObjectEventPic_Policeman, 2, 4),
+};
+#endif // !IS_FRLG

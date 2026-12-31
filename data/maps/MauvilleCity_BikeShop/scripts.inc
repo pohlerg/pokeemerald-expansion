@@ -1,21 +1,22 @@
 MauvilleCity_BikeShop_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MauvilleCity_BikeShop_OnTransition
 	.byte 0
+
+@ FLAG_TEMP_1 hides Rydel while Team Magma holds him in Verdanturf
+MauvilleCity_BikeShop_OnTransition:
+	call_if_unset FLAG_RESCUED_RYDEL, MauvilleCity_BikeShop_EventScript_HideRydel
+	end
+
+MauvilleCity_BikeShop_EventScript_HideRydel::
+	setflag FLAG_TEMP_1
+	return
 
 MauvilleCity_BikeShop_EventScript_Rydel::
 	lock
 	faceplayer
 	goto_if_set FLAG_RECEIVED_BIKE, MauvilleCity_BikeShop_EventScript_AskSwitchBikes
-	goto_if_set FLAG_DECLINED_BIKE, MauvilleCity_BikeShop_EventScript_SkipGreeting
-	msgbox MauvilleCity_BikeShop_Text_RydelGreeting, MSGBOX_DEFAULT
-	msgbox MauvilleCity_BikeShop_Text_DidYouComeFromFarAway, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, MauvilleCity_BikeShop_EventScript_YesFar
-	goto_if_eq VAR_RESULT, NO, MauvilleCity_BikeShop_EventScript_NotFar
-	end
-
-MauvilleCity_BikeShop_EventScript_SkipGreeting::
-	msgbox MauvilleCity_BikeShop_Text_DidYouComeFromFarAway, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, MauvilleCity_BikeShop_EventScript_YesFar
-	goto_if_eq VAR_RESULT, NO, MauvilleCity_BikeShop_EventScript_NotFar
+	setflag FLAG_RECEIVED_BIKE
+	goto MauvilleCity_BikeShop_EventScript_ChooseBike
 	end
 
 MauvilleCity_BikeShop_EventScript_ChooseBike::
@@ -25,17 +26,6 @@ MauvilleCity_BikeShop_EventScript_ChooseBike::
 	switch VAR_RESULT
 	case 0, MauvilleCity_BikeShop_EventScript_GetMachBike
 	case 1, MauvilleCity_BikeShop_EventScript_GetAcroBike
-	end
-
-MauvilleCity_BikeShop_EventScript_NotFar::
-	setflag FLAG_DECLINED_BIKE
-	msgbox MauvilleCity_BikeShop_Text_GuessYouDontNeedBike, MSGBOX_DEFAULT
-	release
-	end
-
-MauvilleCity_BikeShop_EventScript_YesFar::
-	setflag FLAG_RECEIVED_BIKE
-	goto MauvilleCity_BikeShop_EventScript_ChooseBike
 	end
 
 MauvilleCity_BikeShop_EventScript_GetMachBike::
@@ -97,8 +87,19 @@ MauvilleCity_BikeShop_EventScript_SwitchMachForAcro::
 	end
 
 MauvilleCity_BikeShop_EventScript_Assistant::
+	goto_if_unset FLAG_RESCUED_RYDEL, MauvilleCity_BikeShop_EventScript_AssistantRydelInTrouble
 	msgbox MauvilleCity_BikeShop_Text_HandbooksAreInBack, MSGBOX_NPC
 	end
+
+MauvilleCity_BikeShop_EventScript_AssistantRydelInTrouble::
+	msgbox MauvilleCity_BikeShop_Text_RydelInTrouble, MSGBOX_NPC
+	end
+
+MauvilleCity_BikeShop_Text_RydelInTrouble:
+	.string "TEAM MAGMA grabbed Rydel and ran off\n"
+	.string "to VERDANTURF with him!\p"
+	.string "Please get him back. Nobody else can\n"
+	.string "hand out our BIKES!$"
 
 MauvilleCity_BikeShop_EventScript_MachBikeHandbook::
 	message MauvilleCity_BikeShop_Text_MachHandbookWhichPage
@@ -176,36 +177,11 @@ MauvilleCity_BikeShop_EventScript_ExitAcroHandbook::
 	release
 	end
 
-MauvilleCity_BikeShop_Text_RydelGreeting:
-	.string "Well, well, what have we here?\n"
-	.string "A most energetic customer!\p"
-	.string "Me? You may call me Rydel.\n"
-	.string "I'm the owner of this cycle shop.$"
-
-MauvilleCity_BikeShop_Text_DidYouComeFromFarAway:
-	.string "Rydel: Your RUNNING SHOES…\n"
-	.string "They're awfully filthy.\p"
-	.string "Did you come from far away?$"
-
-MauvilleCity_BikeShop_Text_GuessYouDontNeedBike:
-	.string "Rydel: Is that right?\p"
-	.string "Then, I guess you have no need for\n"
-	.string "any of my BIKES.$"
-
 MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne:
-	.string "Rydel: Hm, hm… … … … …\p"
-	.string "You're saying that you came all this\n"
-	.string "way from LITTLEROOT?\p"
-	.string "My goodness!\n"
-	.string "That's ridiculously far!\p"
-	.string "If you had one of my BIKES, you could\n"
-	.string "go anywhere easily while feeling the\l"
-	.string "gentle caress of the wind!\p"
-	.string "I'll tell you what!\n"
-	.string "I'll give you a BIKE!\p"
-	.string "Oh, wait a second!\p"
-	.string "I forgot to tell you that there are\n"
-	.string "two kinds of BIKES!\p"
+	.string "Rydel: There's my hero! Welcome to my\n"
+	.string "cycle shop, {PLAYER}!\p"
+	.string "A promise is a promise. I'll give you\n"
+	.string "a BIKE! There are two kinds.\p"
 	.string "They are the MACH BIKE and\n"
 	.string "the ACRO BIKE!\p"
 	.string "The MACH BIKE is for cyclists who want\n"

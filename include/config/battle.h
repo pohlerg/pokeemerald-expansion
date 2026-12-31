@@ -267,6 +267,11 @@
 #else
 #define B_STATUS_MOVE_MAX_PP        4          // Status moves have at most this much PP for everyone, and PP Ups don't raise it. 0 turns the limit off.
 #endif
+#if TESTING // The original tests use every move
+#define B_PLAYER_SETUP_MOVES        TRUE
+#else
+#define B_PLAYER_SETUP_MOVES        FALSE      // If FALSE, the player's Pokémon cannot have status moves that raise their own stats (see IsSetupMove). Trainers' Pokémon still can.
+#endif
 #define B_TRAINER_STATUS_MOVE_PP    3          // Status moves of trainers' Pokémon have at most this much PP. 0 turns the limit off. Doesn't apply to the player, wild Pokémon or battle facilities.
 #define B_RESTORE_HELD_BERRIES      TRUE       // If TRUE, Berries used up in battle are also restored to their holder afterwards. Requires B_RESTORE_HELD_BATTLE_ITEMS >= GEN_9.
 #define B_SOUL_DEW_BOOST            GEN_LATEST // In Gen7+, Soul Dew increases the power of the Latis' Psychic- and Dragon-type moves by ~20%. In Gen6 and earlier, it increased their Sp. Atk and Sp. Def by 50% each.

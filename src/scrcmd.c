@@ -3,6 +3,7 @@
 #include "battle_setup.h"
 #include "battle_util.h"
 #include "berry.h"
+#include "boss_ace.h"
 #include "clock.h"
 #include "coins.h"
 #include "contest.h"
@@ -1301,6 +1302,7 @@ bool8 ScrCmd_applymovement(struct ScriptContext *ctx)
 
     gObjectEvents[objectEventId].directionOverwrite = DIR_NONE;
     ScriptMovement_StartObjectMovementScript(localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, movementScript);
+    BossAce_ApplyMovement(localId, movementScript);
     sMovingNpcId = localId;
     if (localId != OBJ_EVENT_ID_FOLLOWER
      && !FlagGet(FLAG_SAFE_FOLLOWER_MOVEMENT)
@@ -1397,6 +1399,7 @@ bool8 ScrCmd_removeobject(struct ScriptContext *ctx)
 
     Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE | SCREFF_HARDWARE);
 
+    BossAce_Remove(localId);
     RemoveObjectEventByLocalIdAndMap(localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup);
     return FALSE;
 }
@@ -1420,6 +1423,7 @@ bool8 ScrCmd_addobject(struct ScriptContext *ctx)
     Script_RequestEffects(SCREFF_V1 | SCREFF_HARDWARE);
 
     TrySpawnObjectEvent(objectId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup);
+    BossAce_Add(objectId);
     return FALSE;
 }
 
@@ -1447,6 +1451,7 @@ bool8 ScrCmd_setobjectxy(struct ScriptContext *ctx)
     if (localId == OBJ_EVENT_ID_NPC_FOLLOWER)
         SetFollowerNPCData(FNPC_DATA_COME_OUT_DOOR, FNPC_DOOR_NO_POS_SET);
 
+    BossAce_MoveObject(localId, x, y);
     TryMoveObjectEventToMapCoords(localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, x, y);
     return FALSE;
 }
@@ -1459,6 +1464,7 @@ bool8 ScrCmd_setobjectxyperm(struct ScriptContext *ctx)
 
     Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
 
+    BossAce_MoveTemplate(localId, x, y);
     SetObjEventTemplateCoords(localId, x, y);
     return FALSE;
 }
@@ -1470,6 +1476,7 @@ bool8 ScrCmd_copyobjectxytoperm(struct ScriptContext *ctx)
     Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
 
     TryOverrideObjectEventTemplateCoords(localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup);
+    BossAce_CopyCoordsToTemplate(localId);
     return FALSE;
 }
 

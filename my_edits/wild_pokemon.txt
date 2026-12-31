@@ -4,13 +4,15 @@ HOW TO EDIT
 - Change a Pokemon's name to swap it. The percentages are fixed slots, so keep the same number of lines.
 - Tell me when you are done and I will put your changes in the game.
 - About half are Pokemon whose final form is weak (like Beautifly or Ledian), so they can shine early.
+- Every area has a theme. Weak ones are common, good ones are rare.
 - No Pokemon appears in two places before the bridge. Stronger ones are the rarer ones.
 - Wild Pokemon are always at least 4 levels below the level cap (cap 8: Lv 4, cap 12: Lv 8, cap 15: Lv 11, cap 20: Lv 16).
 - Before the bridge boss no Pokemon has a stat total above 350.
-- Not allowed: Ghost and Fairy types (for now), and lines with an Ability that sets weather (never).
+- Not allowed: Ghost types (for now), and lines with an Ability that sets weather (never).
 - Fishing with the Super Rod always works.
 
 ########## Littleroot Town ##########
+Theme: Lost starters near the lab
 Grass (Lv 3)
   20% Pikachu
   20% Eevee
@@ -19,53 +21,54 @@ Grass (Lv 3)
   20% Bulbasaur
 
 ########## Route 101 ##########
+Theme: Rodents and early birds, the first friends every Trainer makes
 Grass (Lv 2-3)
-  20% Wurmple
   20% Sentret
+  20% Taillow
   10% Zigzagoon
-  10% Poochyena
-  10% Kricketot
-  10% Scatterbug
-   5% Bidoof
+  10% Bidoof
+  10% Pikipek
+  10% Rattata
    5% Rookidee
-   4% Yamper
-   4% Nidoran♂
-   1% Growlithe
-   1% Zorua
-Super Rod (Lv 3-4)
-  40% Spheal
-  40% Finneon
-  15% Clauncher
-   4% Mareanie
-   1% Skrelp
+   5% Lillipup
+   4% Fletchling
+   4% Pidgey
+   1% Starly
+   1% Buneary
 
 ########## Oldale Town (babies only) ##########
+Theme: The nursery: baby Pokemon only
 Grass (Lv 2-3)
-  15% Wynaut
-  15% Chingling
-  15% Happiny
-11.5% Smoochum
-  10% Budew
-  10% Tyrogue
   10% Bonsly
- 6.5% Mantyke
-   5% Toxel
-   2% Riolu
+  10% Azurill
+  10% Budew
+  10% Igglybuff
+  10% Smoochum
+  10% Happiny
+  10% Chingling
+ 7.5% Tyrogue
+ 7.5% Cleffa
+   5% Mantyke
+   4% Toxel
+ 2.5% Togepi
+   2% Mime Jr.
+ 1.5% Riolu
 
 ########## Route 103 ##########
+Theme: The overgrown garden: every single one is a Grass type
 Grass (Lv 3-4)
-  20% Pikipek
-  20% Taillow
-  10% Pawmi
-  10% Blitzle
-  10% Meowth
+  20% Lotad
+  20% Seedot
+  10% Sunkern
   10% Hoppip
-   5% Pidove
+  10% Oddish
+  10% Cacnea
    5% Applin
-   4% Doduo
-   4% Phanpy
-   1% Noibat
-   1% Charcadet
+   5% Cottonee
+   4% Exeggcute
+   4% Ferroseed
+   1% Capsakid
+   1% Snivy
 Super Rod (Lv 4)
   40% Shellos (East)
   40% Goldeen
@@ -73,48 +76,58 @@ Super Rod (Lv 4)
    4% Arrokuda
 
 ########## Route 102 ##########
+Theme: Bug country: everything crawls and buzzes, and Hoothoot comes to eat them
 Grass (Lv 3-4)
-  20% Lotad
-  20% Seedot
+  20% Wurmple
+  20% Kricketot
   10% Ledyba
   10% Spinarak
-  10% Paras
-  10% Shinx
+  10% Scatterbug
+  10% Hoothoot
+   5% Paras
    5% Nymble
-   5% Combee
-   4% Minccino
-   4% Gothita
-   1% Abra
-   1% Pawniard
+   4% Cutiefly
+   4% Sewaddle
+   1% Venipede
+   1% Joltik
 Super Rod (Lv 4)
   40% Surskit
-  40% Wooper
-  15% Wiglett
-   4% Ducklett
-   1% Dewpider
+  40% Dewpider
+  15% Ducklett
+   4% Wiglett
+   1% Totodile
+
+########## Route 102, above the waterfall (needs Surf and Waterfall) ##########
+Surfing (Lv 35-40)
+  60% Dratini
+  40% Bagon
+Super Rod (Lv 35-40)
+  56% Dratini
+  44% Bagon
 
 ########## Petalburg City ##########
 Super Rod (Lv 4)
   40% Remoraid
-  40% Psyduck
+  40% Finneon
   15% Chewtle
-   4% Buizel
+   4% Slowpoke
    1% Feebas
 
 ########## Route 104 (south of the woods) ##########
+Theme: Hot sand, cold sea: Fire and Water share the beach
 Grass (Lv 3-4)
-  20% Starly
-  20% Skitty
-  10% Hoothoot
-  10% Yungoos
-  10% Swinub
-  10% Sunkern
-   5% Salandit
-   5% Makuhita
-   4% Houndour
-   4% Rockruff
-   1% Axew
-   1% Stufful
+  20% Slugma
+  20% Wooper
+  10% Salandit
+  10% Psyduck
+  10% Rolycoly
+  10% Buizel
+   5% Numel
+   5% Clobbopus
+   4% Growlithe
+   4% Oshawott
+   1% Houndour
+   1% Froakie
 Super Rod (Lv 4)
   40% Krabby
   40% Wishiwashi
@@ -123,10 +136,11 @@ Super Rod (Lv 4)
    1% Staryu
 
 ########## Altering Cave (after the bridge, Route 103) ##########
+Theme: Deep underground: rocks, bats and diggers, with young dragons asleep at the back
 Cave floor (Lv 6-8)
   20% Zubat
   20% Geodude
-  10% Whismur
+  10% Baltoy
   10% Nacli
   10% Woobat
   10% Diglett
@@ -143,43 +157,94 @@ Super Rod (Lv 7-8)
    4% Binacle
    1% Dratini
 
-########## Route 110 (after the bridge, not reworked yet) ##########
+########## Route 110 (south of Mauville, only C tier) ##########
+Theme: Power lines and exhaust fumes: Electric types charge up, Poison types breathe it in
 Grass (Lv 6-8)
-  30% Electrike
-  20% Poochyena
-  15% Gulpin
-  15% Minun
-  10% Oddish
-   8% Wattrel
-   2% Plusle
-Super Rod (Lv 8 at most until Shelly is beaten, then 11)
- 100% Wailmer
+  20% Electrike
+  20% Ekans
+  10% Bellsprout
+  10% Croagunk
+  10% Helioptile
+  10% Shroodle
+   5% Mareep
+   5% Tadbulb
+   4% Varoom
+   4% Blitzle
+   1% Tynamo
+   1% Beldum
+Super Rod (Lv 7-8)
+  40% Magikarp
+  40% Wimpod
+  15% Spheal
+   4% Arrokuda
+   1% Horsea
 
-########## Route 117 (after Wattson, levels changed only) ##########
-Lv 13-15
-  40% Oddish
-  30% Poochyena
-  19% Volbeat
-  10% Psyduck
-   1% Seedot
-Super Rod (Lv 14-16)
- 100% Corphish
-
-########## Rusturf Tunnel (levels changed only) ##########
-Lv 13-15
- 100% Whismur
-
-########## Route 116 (levels changed only) ##########
-Lv 13-15
-  28% Poochyena
-  20% Whismur
-  20% Nincada
-  20% Taillow
-  10% Abra
-   2% Skitty
-Super Rod (Lv 14-16)
+########## Route 117 (west of Mauville, only C tier) ##########
+Theme: The flower fields by the Day Care, and the diggers that ruin them
+Grass (Lv 13-15, but at most 11 until Wattson is beaten)
+  20% Wooloo
+  20% Bounsweet
+  10% Fomantis
+  10% Sandshrew
+  10% Cherubi
+  10% Bunnelby
+   5% Shroomish
+   5% Sandile
+   4% Trapinch
+   4% Slakoth
+   1% Goomy
+   1% Deino
+Super Rod (Lv 14-16, but at most 11 until Wattson is beaten)
+  40% Magikarp
   40% Barboach
-  40% Tympole
-  15% Goldeen
-   4% Corphish
-   1% Chewtle
+  15% Tympole
+   4% Chewtle
+   1% Feebas
+
+########## Verdanturf Town (only C tier) ##########
+Theme: Fresh air and daydreams: petals, little sleepers and gentle minds
+Grass in the south west (Lv 13-15)
+  20% Gossifleur
+  20% Blipbug
+  10% Milcery
+  10% Morelull
+  10% Smoliv
+  10% Minccino
+   5% Petilil
+   5% Foongus
+   4% Solosis
+   4% Ralts
+   1% Inkay
+   1% Munna
+
+########## Rusturf Tunnel ##########
+Theme: The building site: noise, workers and drills, with fossils in the rubble
+Lv 13-15
+  20% Whismur
+  20% Timburr
+  10% Machop
+  10% Noibat
+  10% Drilbur
+  10% Swinub
+   5% Cufant
+   5% Bronzor
+   4% Rhyhorn
+   4% Tinkatink
+   1% Cranidos
+   1% Shieldon
+
+########## Route 116 ##########
+Theme: Troublemakers who skip class at the Rustboro school
+Lv 13-15
+  20% Poochyena
+  20% Meowth
+  10% Skitty
+  10% Nickit
+  10% Impidimp
+  10% Mankey
+   5% Pancham
+   5% Snubbull
+   4% Abra
+   4% Makuhita
+   1% Zorua
+   1% Scraggy

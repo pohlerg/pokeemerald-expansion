@@ -7,10 +7,134 @@ MauvilleCity_OnTransition:
 	clearflag FLAG_FORCE_MIRAGE_TOWER_VISIBLE
 	clearflag FLAG_HIDE_SLATEPORT_MUSEUM_POPULATION
 	setflag FLAG_SYS_TV_START
-	clearflag FLAG_MAUVILLE_GYM_BARRIERS_STATE
-	setvar VAR_MAUVILLE_GYM_STATE, 0
 	call_if_set FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON, MauvilleCity_EventScript_MoveWattsonBackToGym
+	call_if_set FLAG_BADGE03_GET, MauvilleCity_EventScript_StormIsOver
+	call_if_set FLAG_RYDEL_TAKEN_TO_VERDANTURF, MauvilleCity_EventScript_DisableRydelScene
 	end
+
+@ Wattson has calmed down: no thunderstorm, no Team Magma
+MauvilleCity_EventScript_StormIsOver::
+	setweather WEATHER_SUNNY
+	setflag FLAG_RYDEL_TAKEN_TO_VERDANTURF
+	return
+
+MauvilleCity_EventScript_DisableRydelScene::
+	setvar VAR_TEMP_1, 1
+	return
+
+@ Seen when entering from the south: two Magma grunts run off to Verdanturf with Rydel, the owner of the bike shop.
+@ The wall of grunts on Route 117 keeps the player out until Wattson is beaten. The rescue is in VerdanturfTown.
+MauvilleCity_EventScript_RydelTakenAway::
+	lockall
+	setvar VAR_TEMP_1, 1
+	playbgm MUS_ENCOUNTER_MAGMA, FALSE
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	msgbox MauvilleCity_Text_MagmaTakeRydel, MSGBOX_DEFAULT
+	msgbox MauvilleCity_Text_RydelHelp, MSGBOX_DEFAULT
+	closemessage
+	playse SE_PIN
+	applymovement LOCALID_MAUVILLE_MAGMA_1, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_MAUVILLE_MAGMA_1, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox MauvilleCity_Text_MagmaRunOff, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_MAUVILLE_MAGMA_2, MauvilleCity_Movement_RunOffWithRydel
+	applymovement LOCALID_MAUVILLE_RYDEL, MauvilleCity_Movement_RunOffWithRydel
+	applymovement LOCALID_MAUVILLE_MAGMA_1, MauvilleCity_Movement_RunOffWithRydel
+	waitmovement 0
+	removeobject LOCALID_MAUVILLE_MAGMA_1
+	removeobject LOCALID_MAUVILLE_MAGMA_2
+	removeobject LOCALID_MAUVILLE_RYDEL
+	setflag FLAG_RYDEL_TAKEN_TO_VERDANTURF
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+MauvilleCity_Movement_RunOffWithRydel:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+MauvilleCity_EventScript_MagmaNpc1::
+	msgbox MauvilleCity_Text_MagmaNpc1, MSGBOX_NPC
+	end
+
+MauvilleCity_EventScript_MagmaNpc2::
+	msgbox MauvilleCity_Text_MagmaNpc2, MSGBOX_NPC
+	end
+
+MauvilleCity_EventScript_MagmaNpc3::
+	msgbox MauvilleCity_Text_MagmaNpc3, MSGBOX_NPC
+	end
+
+MauvilleCity_EventScript_MagmaNpc4::
+	msgbox MauvilleCity_Text_MagmaNpc4, MSGBOX_NPC
+	end
+
+MauvilleCity_EventScript_MagmaNpc5::
+	msgbox MauvilleCity_Text_MagmaNpc5, MSGBOX_NPC
+	end
+
+MauvilleCity_EventScript_MagmaNpc6::
+	msgbox MauvilleCity_Text_MagmaNpc6, MSGBOX_NPC
+	end
+
+MauvilleCity_EventScript_MagmaNpc7::
+	msgbox MauvilleCity_Text_MagmaNpc7, MSGBOX_NPC
+	end
+
+MauvilleCity_Text_MagmaTakeRydel:
+	.string "GRUNT: You're coming with us, old man!\n"
+	.string "TEAM MAGMA needs your BIKES.$"
+
+MauvilleCity_Text_RydelHelp:
+	.string "Rydel: Help! I'm only the owner of the\n"
+	.string "bike shop! I don't know any secrets!$"
+
+MauvilleCity_Text_MagmaRunOff:
+	.string "GRUNT: Hey, that kid is watching us!\n"
+	.string "Quick, take him to VERDANTURF!\p"
+	.string "GRUNT: Our wall on the road west will\n"
+	.string "stop anyone who follows. Run!$"
+
+MauvilleCity_Text_MagmaNpc1:
+	.string "The old man in that GYM is making this\n"
+	.string "storm. He really hates us!$"
+
+MauvilleCity_Text_MagmaNpc2:
+	.string "I'm not lost. I'm patrolling.\n"
+	.string "Now move along!$"
+
+MauvilleCity_Text_MagmaNpc3:
+	.string "TEAM MAGMA makes the land bigger.\n"
+	.string "MAUVILLE should be honored!$"
+
+MauvilleCity_Text_MagmaNpc4:
+	.string "Our boss wants every BIKE in that\n"
+	.string "shop. Don't ask me why.$"
+
+MauvilleCity_Text_MagmaNpc5:
+	.string "The MART raised its prices just for\n"
+	.string "us. That's the real crime here!$"
+
+MauvilleCity_Text_MagmaNpc6:
+	.string "I'm watching the GAME CORNER.\n"
+	.string "From the outside. Sadly.$"
+
+MauvilleCity_Text_MagmaNpc7:
+	.string "VERDANTURF is that way, and it's ours.\n"
+	.string "The bike man is there by now, too.$"
+
 
 MauvilleCity_EventScript_MoveWattsonBackToGym::
 	clearflag FLAG_HIDE_MAUVILLE_GYM_WATTSON

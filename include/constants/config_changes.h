@@ -230,6 +230,7 @@
     /* Weather settings */ \
     F(B_PERMANENT_WEATHER,         permanentWeather,        (u32, 1)) \
     F(B_STATUS_MOVE_MAX_PP,        statusMoveMaxPP,         (u32, 64)) \
+    F(B_PLAYER_SETUP_MOVES,        playerSetupMoves,        (u32, 1)) \
     F(B_ABILITY_WEATHER,           abilityWeather,          (u32, GEN_COUNT - 1)) \
     F(B_SANDSTORM_SPDEF_BOOST,     sandstormSpDefBoost,     (u32, GEN_COUNT - 1)) \
     F(B_OVERWORLD_FOG,             overworldFog,            (u32, GEN_COUNT - 1)) /* TODO: use in tests */ \

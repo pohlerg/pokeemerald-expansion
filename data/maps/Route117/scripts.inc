@@ -1,6 +1,3 @@
-.set LOCALID_DAYCARE_MON_0, 18
-.set LOCALID_DAYCARE_MON_1, 19
-
 Route117_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, Route117_OnTransition
 	.byte 0
@@ -237,65 +234,13 @@ Route117_Text_DayCareSign:
 	.string "POKéMON DAY CARE\n"
 	.string "“Let us raise your POKéMON.”$"
 
-Route117_EventScript_LockdownGuard::
-	msgbox Route117_Text_Lockdown, MSGBOX_NPC
+@ A wall of Magma grunts outside Verdanturf. It is gone once Wattson is beaten
+Route117_EventScript_MagmaWall::
+	msgbox Route117_Text_MagmaWall, MSGBOX_NPC
 	end
 
-Route117_Text_Lockdown:
-	.string "TEAM MAGMA is up ahead! You'll need\n"
-	.string "to be strong to pass.\p"
-	.string "Beat Wattson at the MAUVILLE GYM,\n"
-	.string "then I'll let you through.$"
-
-@ Two Magma grunts guard the road into Verdanturf. They stand in the only gap, so they can't be avoided
-Route117_EventScript_MagmaDuo::
-	lockall
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	playbgm MUS_ENCOUNTER_MAGMA, FALSE
-	msgbox Route117_Text_MagmaIntro, MSGBOX_DEFAULT
-	special HasEnoughMonsForDoubleBattle
-	goto_if_ne VAR_RESULT, PLAYER_HAS_TWO_USABLE_MONS, Route117_EventScript_MagmaNeedTwoMons
-	closemessage
-	trainerbattle_two_trainers TRAINER_GRUNT_ROUTE_117_1, Route117_Text_Magma1Defeat, TRAINER_GRUNT_ROUTE_117_2, Route117_Text_Magma2Defeat
-	msgbox Route117_Text_MagmaAfter, MSGBOX_DEFAULT
-	closemessage
-	fadescreen FADE_TO_BLACK
-	setflag FLAG_BEAT_ROUTE_117_MAGMA_DUO
-	removeobject LOCALID_ROUTE117_MAGMA_1
-	removeobject LOCALID_ROUTE117_MAGMA_2
-	playse SE_EXIT
-	delay 30
-	fadescreen FADE_FROM_BLACK
-	savebgm MUS_DUMMY
-	fadedefaultbgm
-	releaseall
-	end
-
-Route117_EventScript_MagmaNeedTwoMons::
-	msgbox Route117_Text_MagmaNeedTwoMons, MSGBOX_DEFAULT
-	closemessage
-	savebgm MUS_DUMMY
-	fadedefaultbgm
-	releaseall
-	end
-
-Route117_Text_MagmaIntro:
-	.string "GRUNT: VERDANTURF belongs to TEAM\n"
-	.string "MAGMA now. Nobody gets in!\p"
-	.string "GRUNT: You again? You beat our two\n"
-	.string "friends at PETALBURG WOODS!$"
-
-Route117_Text_Magma1Defeat:
-	.string "We were the gate!$"
-
-Route117_Text_Magma2Defeat:
-	.string "And the gate just fell!$"
-
-Route117_Text_MagmaNeedTwoMons:
-	.string "GRUNT: There are two of us. Come back\n"
-	.string "with two healthy POKéMON.$"
-
-Route117_Text_MagmaAfter:
-	.string "GRUNT: Go on in, then. Tabitha will\n"
-	.string "bury you at the tunnel!$"
+Route117_Text_MagmaWall:
+	.string "VERDANTURF is TEAM MAGMA's now.\n"
+	.string "And so is the bike man! Get lost!\p"
+	.string "Only Wattson could move us, and he's\n"
+	.string "stuck in his GYM. Gwahahah!$"
