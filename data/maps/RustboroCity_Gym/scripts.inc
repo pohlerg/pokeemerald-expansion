@@ -2,6 +2,11 @@ RustboroCity_Gym_MapScripts::
 	.byte 0
 
 RustboroCity_Gym_EventScript_Roxanne::
+	goto_if_set FLAG_BADGE01_GET, RustboroCity_Gym_EventScript_RoxanneReady
+	goto_if_not_defeated TRAINER_JOSH, RustboroCity_Gym_EventScript_RoxanneNotReady
+	goto_if_not_defeated TRAINER_TOMMY, RustboroCity_Gym_EventScript_RoxanneNotReady
+	goto_if_not_defeated TRAINER_MARC, RustboroCity_Gym_EventScript_RoxanneNotReady
+RustboroCity_Gym_EventScript_RoxanneReady::
 	trainerbattle_single TRAINER_ROXANNE_1, RustboroCity_Gym_Text_RoxanneIntro, RustboroCity_Gym_Text_RoxanneDefeat, RustboroCity_Gym_EventScript_RoxanneDefeated, NO_MUSIC
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, RustboroCity_Gym_EventScript_RoxanneRematch
@@ -17,6 +22,9 @@ RustboroCity_Gym_EventScript_RoxanneDefeated::
 	msgbox RustboroCity_Gym_Text_StoneBadgeInfoTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_DEFEATED_RUSTBORO_GYM
 	setflag FLAG_BADGE01_GET
+	playfanfare MUS_LEVEL_UP
+	msgbox RustboroCity_Gym_Text_LevelCapRaised, MSGBOX_DEFAULT
+	waitfanfare
 	setvar VAR_RUSTBORO_CITY_STATE, 1
 	addvar VAR_PETALBURG_GYM_STATE, 1
 	setvar VAR_0x8008, 1
@@ -281,3 +289,15 @@ RustboroCity_Gym_Text_RoxanneRematchNeedTwoMons:
 	.string "You only have one POKéMON with you?\p"
 	.string "Please return with at least one more\n"
 	.string "POKéMON.$"
+
+RustboroCity_Gym_EventScript_RoxanneNotReady::
+	msgbox RustboroCity_Gym_Text_RoxanneNotReady, MSGBOX_NPC
+	end
+
+RustboroCity_Gym_Text_RoxanneNotReady:
+	.string "Please finish your homework first.\n"
+	.string "Beat all three of my students!$"
+
+RustboroCity_Gym_Text_LevelCapRaised:
+	.string "Your POKéMON can now grow\n"
+	.string "up to Lv. 26!$"

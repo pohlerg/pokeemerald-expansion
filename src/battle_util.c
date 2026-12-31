@@ -1934,7 +1934,7 @@ enum WeatherFailure TryChangeBattleWeather(enum BattlerId battler, u32 battleWea
         return WEATHER_FAILURE_PRIMAL;
     }
 
-    if (GetConfig(B_ABILITY_WEATHER) < GEN_6 && ability != ABILITY_NONE)
+    if (GetConfig(B_PERMANENT_WEATHER) || (GetConfig(B_ABILITY_WEATHER) < GEN_6 && ability != ABILITY_NONE))
     {
         gBattleWeather = gBattleWeatherInfo[battleWeatherId].flag;
         gBattleStruct->weatherDuration = 0;
@@ -2450,7 +2450,7 @@ static bool32 SetStartingWeatherStatus(enum BattleWeather weather, bool32 isPerm
     if (GetConfig(B_OVERWORLD_WEATHER_OVERRIDE) >= GEN_9)
         gBattleStruct->overworldWeatherPresent = TRUE;
 
-    if (isPermanent)
+    if (isPermanent || GetConfig(B_PERMANENT_WEATHER))
         gBattleStruct->weatherDuration = 0;
     else
         gBattleStruct->weatherDuration = 5;

@@ -303,6 +303,8 @@ RusturfTunnel_EventScript_Grunt::
 	msgbox RusturfTunnel_Text_GruntTakePackage, MSGBOX_DEFAULT
 	giveitem ITEM_DEVON_PARTS
 	closemessage
+	getplayerxy VAR_TEMP_2, VAR_TEMP_3
+	goto_if_ge VAR_TEMP_2, 14, RusturfTunnel_EventScript_GruntBeatenFromEast
 	applymovement LOCALID_PLAYER, RusturfTunnel_Movement_PushPlayerAsideForGrunt
 	applymovement LOCALID_RUSTURF_TUNNEL_GRUNT, RusturfTunnel_Movement_GruntEscape
 	waitmovement 0
@@ -523,3 +525,41 @@ RusturfTunnel_Text_MikePostBattle:
 	.string "protect POKéMON, right?\l"
 	.string "There's a feel-good story!$"
 
+@ Now that the tunnel is open before the Devon Goods are stolen, the player can reach the grunt from behind
+RusturfTunnel_EventScript_GruntBeatenFromEast::
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_RUSTURF_TUNNEL_GRUNT
+	removeobject LOCALID_RUSTURF_TUNNEL_PEEKO
+	playse SE_EXIT
+	delay 30
+	fadescreen FADE_FROM_BLACK
+	msgbox RusturfTunnel_Text_PeekoFlewHome, MSGBOX_DEFAULT
+	closemessage
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	clearflag FLAG_DEVON_GOODS_STOLEN
+	setflag FLAG_RECOVERED_DEVON_GOODS
+	setvar VAR_RUSTBORO_CITY_STATE, 4
+	setvar VAR_BRINEY_HOUSE_STATE, 1
+	setflag FLAG_HIDE_ROUTE_116_MR_BRINEY
+	release
+	end
+
+RusturfTunnel_EventScript_MagmaDigger::
+	trainerbattle_single TRAINER_GRUNT_RUSTURF_TUNNEL_MAGMA, RusturfTunnel_Text_DiggerIntro, RusturfTunnel_Text_DiggerDefeat
+	msgbox RusturfTunnel_Text_DiggerAfter, MSGBOX_AUTOCLOSE
+	end
+
+RusturfTunnel_Text_PeekoFlewHome:
+	.string "Peeko flew back to Mr. Briney!$"
+
+RusturfTunnel_Text_DiggerIntro:
+	.string "Tabitha lost? I don't care! This\n"
+	.string "digging crew never stops!$"
+
+RusturfTunnel_Text_DiggerDefeat:
+	.string "Our tunnel caved in!$"
+
+RusturfTunnel_Text_DiggerAfter:
+	.string "Two boulders were too much for us.\n"
+	.string "ROCK SMASH would break them.$"

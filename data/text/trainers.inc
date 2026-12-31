@@ -1,15 +1,13 @@
 Route102_Text_CalvinIntro:
-	.string "If you have POKéMON with you, then\n"
-	.string "you're an official POKéMON TRAINER!\l"
-	.string "You can't say no to my challenge!$"
+	.string "Breakfast is the best meal!\n"
+	.string "Nuts, olives and cream, coming up!$"
 
 Route102_Text_CalvinDefeated:
-	.string "Arrgh, I lost…\n"
-	.string "I should have trained mine more…$"
+	.string "I'm full…$"
 
 Route102_Text_CalvinPostBattle:
-	.string "Listen, you. If you're strong,\n"
-	.string "you should have told me before!$"
+	.string "Don't let my POKéMON eat their\n"
+	.string "berries. They heal a lot!$"
 
 Route102_Text_CalvinRegister:
 	.string "I've been working hard at this since\n"
@@ -35,39 +33,37 @@ Route102_Text_CalvinRematchPostBattle:
 	.string "I'll get stronger, too.$"
 
 Route102_Text_AllenIntro:
-	.string "Did you just become a TRAINER?\n"
-	.string "We're both beginners!$"
+	.string "Go ahead, hit me!\n"
+	.string "I dare you!$"
 
 Route102_Text_AllenDefeated:
-	.string "I called you because I thought\n"
-	.string "I could beat you…$"
+	.string "You hit me…$"
 
 Route102_Text_AllenPostBattle:
-	.string "I haven't won once yet…\n"
-	.string "I wish I would win soon…$"
+	.string "COUNTER gives back twice the damage.\n"
+	.string "MIRROR COAT does it for specials.$"
 
 Route102_Text_RickIntro:
-	.string "Hahah! Our eyes met!\n"
-	.string "I'll take you on with my BUG POKéMON!$"
+	.string "That's no tree! That's no POKé BALL!\n"
+	.string "Can you find my POKéMON?$"
 
 Route102_Text_RickDefeated:
-	.string "Ow! Down and out!$"
+	.string "You found all of them!$"
 
 Route102_Text_RickPostBattle:
-	.string "If you lock eyes with a TRAINER,\n"
-	.string "you have to challenge! It's a rule!$"
+	.string "BONSLY looks like a tree, but\n"
+	.string "it's a rock. Water works great!$"
 
 Route102_Text_TianaIntro:
-	.string "I'm going to keep winning and aim\n"
-	.string "to be the best TRAINER.\p"
-	.string "Help me further my career!$"
+	.string "One, two, three, four!\n"
+	.string "You're our first audience!$"
 
 Route102_Text_TianaDefeated:
-	.string "I ended up furthering your career…$"
+	.string "The crowd is booing…$"
 
 Route102_Text_TianaPostBattle:
-	.string "To keep winning my way up, I see that\n"
-	.string "I have to catch more POKéMON.$"
+	.string "ECHOED VOICE gets louder each turn.\n"
+	.string "PETALBURG CITY is just ahead!$"
 
 Route103_Text_DaisyIntro:
 	.string "Did you feel the tug of our\n"
@@ -222,28 +218,28 @@ Route103_Text_IsabellePostBattle:
 	.string "Sorry for almost crashing into you.$"
 
 Route103_Text_RhettIntro:
-	.string "Whoa!\n"
-	.string "How'd you get into a space this small?$"
+	.string "Timber! …Oh, a person.\n"
+	.string "Then I'll chop you down instead!$"
 
 Route103_Text_RhettDefeated:
-	.string "Whoa!\n"
-	.string "The kid can rock!$"
+	.string "I'm the one who fell over!$"
 
 Route103_Text_RhettPostBattle:
-	.string "Do you like cramped quarters\n"
-	.string "like this?$"
+	.string "One of the stumps got up and followed\n"
+	.string "me home. It's a good POKéMON, though.\p"
+	.string "The two at the end of this maze are\n"
+	.string "much tougher than me.$"
 
 Route103_Text_MarcosIntro:
-	.string "Did my guitar's wailing draw you in?$"
+	.string "I play deep in the trees so nobody\n"
+	.string "complains about the noise!$"
 
 Route103_Text_MarcosDefeated:
-	.string "My one-man show is ruined…$"
+	.string "You pulled the plug on me!$"
 
 Route103_Text_MarcosPostBattle:
-	.string "I was playing my guitar where few\n"
-	.string "people were around, but a lot of fans\l"
-	.string "have gathered.\p"
-	.string "Heh, maybe I should turn pro.$"
+	.string "There used to be trees in the way.\n"
+	.string "RHETT chopped them all down.$"
 
 Route104_Text_GinaIntro:
 	.string "Gina: Okay, let's battle with our\n"
@@ -295,17 +291,15 @@ Route104_Text_IvanPostBattle:
 	.string "I forgot I had to raise my POKéMON…$"
 
 Route104_Text_BillyIntro:
-	.string "Leaving footprints in the sand is\n"
-	.string "so fun!$"
+	.string "Welcome to my beach picnic!\n"
+	.string "Watch out, that bird steals snacks!$"
 
 Route104_Text_BillyDefeat:
-	.string "Waah! I got sand in my runners!\n"
-	.string "They're all gritty!$"
+	.string "Sand in my sandwich…$"
 
 Route104_Text_BillyPostBattle:
-	.string "I want to leave my footprints in\n"
-	.string "the sand everywhere, but they\l"
-	.string "disappear quickly…$"
+	.string "I packed a towel, some fruit and a\n"
+	.string "shovel. The shovel has claws.$"
 
 Route104_Text_HaleyIntro:
 	.string "Should I…\n"
@@ -416,16 +410,15 @@ Route104_Text_CindyPostRematch:
 	.string "I hope we meet again.$"
 
 Route104_Text_DarianIntro:
-	.string "I fished up a tough-looking POKéMON!\p"
-	.string "It has this magical quality to it!\n"
-	.string "It surely looks tough, yes it does!$"
+	.string "The best days are rainy days!\n"
+	.string "Let me call some clouds!$"
 
 Route104_Text_DarianDefeat:
-	.string "What the…$"
+	.string "The clouds cleared up…$"
 
 Route104_Text_DarianPostBattle:
-	.string "Hey, MAGIKARP, you sure don't live up\n"
-	.string "to your name, do you?$"
+	.string "SWIFT SWIM doubles SPEED in rain,\n"
+	.string "and HYDRATION cures any status.$"
 
 Route105_Text_FosterIntro:
 	.string "There's supposed to be a mystical\n"
@@ -1093,16 +1086,15 @@ Route110_Text_JasminePostBattle:
 	.string "No wonder you're so strong!$"
 
 Route110_Text_EdwardIntro:
-	.string "I have foreseen your intentions!\n"
-	.string "I cannot possibly lose!$"
+	.string "Behold! A rabbit, a dove and\n"
+	.string "a little hypnosis!$"
 
 Route110_Text_EdwardDefeated:
-	.string "I failed to prophesize my own demise!$"
+	.string "And now my chances disappear…$"
 
 Route110_Text_EdwardPostBattle:
-	.string "I see your future…\p"
-	.string "Hmm…\n"
-	.string "I see a shining light…$"
+	.string "A good magician never reveals\n"
+	.string "how a trick went wrong.$"
 
 Route110_Text_JaclynIntro:
 	.string "Ahahahaha!\n"
@@ -1187,39 +1179,38 @@ Route110_Text_IsabelRematchPostBattle:
 	.string "But I like to battle, too!$"
 
 Route110_Text_TimmyIntro:
-	.string "I found some cool POKéMON in the grass\n"
-	.string "around here!$"
+	.string "I deliver newspapers along this\n"
+	.string "road, and I'm always being chased!$"
 
 Route110_Text_TimmyDefeated:
-	.string "Being cool isn't enough to win…$"
+	.string "Special edition: I lost!$"
 
 Route110_Text_TimmyPostBattle:
-	.string "It's hard to battle with POKéMON you\n"
-	.string "just caught.$"
+	.string "The birds bring the papers.\n"
+	.string "The dogs bring the trouble.$"
 
 Route110_Text_AlyssaIntro:
-	.string "I fell off CYCLING ROAD…\p"
-	.string "I'll get over my embarrassment by\n"
-	.string "battling with you!$"
+	.string "Swim, bike, run! My team does a\n"
+	.string "triathlon every morning!$"
 
 Route110_Text_AlyssaDefeated:
-	.string "Oops!\n"
-	.string "I ended up losing!$"
+	.string "I ran out of breath!$"
 
 Route110_Text_AlyssaPostBattle:
-	.string "Falling… Losing…\n"
-	.string "This is so humiliating for me!$"
+	.string "TEAM AQUA is blocking the road\n"
+	.string "ahead. There goes my best time!$"
 
 Route110_Text_JosephIntro:
-	.string "Okay! Full-throttle time! If you can't\n"
-	.string "groove, you get left behind!$"
+	.string "Clay, bronze, porcelain… All my\n"
+	.string "treasures are truly ancient!$"
 
 Route110_Text_JosephDefeated:
-	.string "You got into the groove all right…$"
+	.string "Careful! Those are antiques!$"
 
 Route110_Text_JosephPostBattle:
-	.string "This isn't going to bring me down!\n"
-	.string "Losing has made me a better man!$"
+	.string "Someone in a blue bandanna asked\n"
+	.string "the price of my battering ram.\p"
+	.string "Up ahead, near MAUVILLE. Odd, no?$"
 
 Route110_Text_KalebIntro:
 	.string "When cute POKéMON help each other…\n"

@@ -16,7 +16,13 @@ Route104_OnTransition:
 	call Common_EventScript_SetupRivalGfxId
 	call Route104_EventScript_TrySetRivalPos
 	call Route104_EventScript_ShowOrHideWhiteHerbFlorist
+	call_if_defeated TRAINER_FERN_ROUTE_104, Route104_EventScript_MoveFernAside
 	end
+
+@ Fern blocks the only way to the Rare Candy until she is beaten
+Route104_EventScript_MoveFernAside::
+	setobjectxyperm LOCALID_ROUTE104_FERN, 25, 43
+	return
 
 Route104_EventScript_ShowOrHideWhiteHerbFlorist::
 	goto_if_unset FLAG_MET_PRETTY_PETAL_SHOP_OWNER, Route104_EventScript_HideWhiteHerbFlorist
@@ -1166,3 +1172,193 @@ Route104_Text_BrendanPostBattle:
 	.string "making POKéMON battle.\p"
 	.string "Like Mr. Briney, it's important to\n"
 	.string "become friends with your POKéMON.$"
+
+Route104_EventScript_Luna::
+	trainerbattle_single TRAINER_LUNA_ROUTE_104, Route104_Text_LunaIntro, Route104_Text_LunaDefeat
+	msgbox Route104_Text_LunaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route104_Text_LunaIntro:
+	.string "It's always midnight where I stand…\n"
+	.string "Who blew out my candle?$"
+
+Route104_Text_LunaDefeat:
+	.string "The sun is coming up…$"
+
+Route104_Text_LunaPostBattle:
+	.string "TINTED LENS lets HOOTHOOT hit hard\n"
+	.string "even when you resist it.$"
+
+Route104_EventScript_Ned::
+	trainerbattle_single TRAINER_NED_ROUTE_104, Route104_Text_NedIntro, Route104_Text_NedDefeat
+	msgbox Route104_Text_NedPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route104_Text_NedIntro:
+	.string "I came here for a GOLDEEN.\n"
+	.string "This is what I hooked instead!$"
+
+Route104_Text_NedDefeat:
+	.string "Threw them all back…$"
+
+Route104_Text_NedPostBattle:
+	.string "Stat drops make INKAY stronger!\n"
+	.string "That's what CONTRARY does.$"
+
+Route104_EventScript_Fern::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_TM_BULLET_SEED, Route104_EventScript_FernAfter
+	goto_if_defeated TRAINER_FERN_ROUTE_104, Route104_EventScript_FernGiveTM
+	msgbox Route104_Text_FernAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route104_EventScript_FernDeclined
+	closemessage
+	playbgm MUS_ENCOUNTER_FEMALE, FALSE
+	trainerbattle_no_intro TRAINER_FERN_ROUTE_104, Route104_Text_FernDefeat
+Route104_EventScript_FernGiveTM::
+	msgbox Route104_Text_FernGiveTM, MSGBOX_DEFAULT
+	giveitem ITEM_TM_BULLET_SEED
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_TM_BULLET_SEED
+	msgbox Route104_Text_FernStepAside, MSGBOX_DEFAULT
+	closemessage
+	getplayerxy VAR_0x8004, VAR_0x8005
+	getobjectxy LOCALID_ROUTE104_FERN, FALSE, VAR_0x8006, VAR_0x8007
+	goto_if_ne VAR_0x8007, 42, Route104_EventScript_FernDone
+	call_if_eq VAR_0x8004, 25, Route104_EventScript_FernStepLeft
+	call_if_ne VAR_0x8004, 25, Route104_EventScript_FernStepDown
+	call Route104_EventScript_MoveFernAside
+Route104_EventScript_FernDone::
+	release
+	end
+
+@ The player stands below her
+Route104_EventScript_FernStepLeft::
+	applymovement LOCALID_ROUTE104_FERN, Route104_Movement_FernStepLeft
+	waitmovement 0
+	return
+
+@ The player stands to her left
+Route104_EventScript_FernStepDown::
+	applymovement LOCALID_ROUTE104_FERN, Route104_Movement_FernStepDown
+	waitmovement 0
+	return
+
+Route104_Movement_FernStepLeft:
+	walk_left
+	walk_down
+	walk_in_place_faster_right
+	step_end
+
+Route104_Movement_FernStepDown:
+	walk_down
+	walk_in_place_faster_up
+	step_end
+
+Route104_EventScript_FernAfter::
+	msgbox Route104_Text_FernAfter, MSGBOX_DEFAULT
+	release
+	end
+
+Route104_EventScript_FernDeclined::
+	msgbox Route104_Text_FernDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+@ The two grunts stand in the only gap into Petalburg Woods until the Route 103 bridge boss is beaten
+Route104_EventScript_MagmaTrigger::
+	lockall
+	goto Route104_EventScript_MagmaBattle
+	end
+
+Route104_EventScript_MagmaGrunt1::
+Route104_EventScript_MagmaGrunt2::
+	lockall
+	goto_if_eq VAR_ROUTE104_MAGMA_STATE, 1, Route104_EventScript_MagmaBeaten
+Route104_EventScript_MagmaBattle::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	playbgm MUS_ENCOUNTER_MAGMA, FALSE
+	msgbox Route104_Text_MagmaIntro, MSGBOX_DEFAULT
+	special HasEnoughMonsForDoubleBattle
+	goto_if_ne VAR_RESULT, PLAYER_HAS_TWO_USABLE_MONS, Route104_EventScript_MagmaNeedTwoMons
+	closemessage
+	trainerbattle_two_trainers TRAINER_GRUNT_ROUTE_104_1, Route104_Text_Magma1Defeat, TRAINER_GRUNT_ROUTE_104_2, Route104_Text_Magma2Defeat
+	setvar VAR_ROUTE104_MAGMA_STATE, 1
+	setflag FLAG_BEAT_ROUTE_104_MAGMA_DUO
+	msgbox Route104_Text_MagmaAfterBattle, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+Route104_EventScript_MagmaNeedTwoMons::
+	msgbox Route104_Text_MagmaNeedTwoMons, MSGBOX_DEFAULT
+	closemessage
+	fadedefaultbgm
+	applymovement LOCALID_PLAYER, Route104_Movement_MagmaPushBack
+	waitmovement 0
+	releaseall
+	end
+
+Route104_EventScript_MagmaBeaten::
+	msgbox Route104_Text_MagmaBeaten, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+Route104_Movement_MagmaPushBack:
+	walk_down
+	step_end
+
+Route104_Text_FernAsk:
+	.string "See that RARE CANDY behind me?\n"
+	.string "I'm guarding it.\p"
+	.string "All five of my POKéMON love the sun.\n"
+	.string "Beat them and it's yours. Battle?$"
+
+Route104_Text_FernDeclined:
+	.string "That's fine. We'll be right here,\n"
+	.string "soaking up the sun.$"
+
+Route104_Text_FernDefeat:
+	.string "We wilted…$"
+
+Route104_Text_FernGiveTM:
+	.string "What a lovely battle!\n"
+	.string "Take this, too.$"
+
+Route104_Text_FernStepAside:
+	.string "The RARE CANDY is all yours. It can\n"
+	.string "take a POKéMON 1 level past the cap!$"
+
+Route104_Text_FernAfter:
+	.string "That TM teaches BULLET SEED.\n"
+	.string "It hits two to five times in a row!$"
+
+Route104_Text_MagmaIntro:
+	.string "GRUNT: Hold it! TEAM MAGMA has\n"
+	.string "business in PETALBURG WOODS.\p"
+	.string "GRUNT: Our smoke already chased off\n"
+	.string "those LOTAD. You're next!$"
+
+Route104_Text_Magma1Defeat:
+	.string "My half burned out!$"
+
+Route104_Text_Magma2Defeat:
+	.string "You put out our fire!$"
+
+Route104_Text_MagmaNeedTwoMons:
+	.string "GRUNT: Only one POKéMON? Ha!\n"
+	.string "Come back when you have two.$"
+
+Route104_Text_MagmaAfterBattle:
+	.string "GRUNT: Fine, you're strong. But you\n"
+	.string "still can't enter these woods!\p"
+	.string "GRUNT: Go bother the LOTAD. They're\n"
+	.string "all leaving that ROUTE 103 bridge.$"
+
+Route104_Text_MagmaBeaten:
+	.string "GRUNT: The woods are closed!\n"
+	.string "TEAM MAGMA's orders!\p"
+	.string "GRUNT: That bridge on ROUTE 103 is\n"
+	.string "clear now. Go play over there.$"

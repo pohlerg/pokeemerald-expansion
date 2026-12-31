@@ -1,0 +1,847 @@
+﻿ID (do not change),Name,Type,Category,Power,PP
+MOVE_POUND,Pound,Normal,Physical,40,35
+MOVE_KARATE_CHOP,Karate Chop,Fighting,Physical,50,25
+MOVE_DOUBLE_SLAP,Double Slap,Normal,Physical,15,10
+MOVE_COMET_PUNCH,Comet Punch,Normal,Physical,18,15
+MOVE_MEGA_PUNCH,Mega Punch,Normal,Physical,80,20
+MOVE_PAY_DAY,Pay Day,Normal,Physical,40,20
+MOVE_FIRE_PUNCH,Fire Punch,Fire,Physical,75,15
+MOVE_ICE_PUNCH,Ice Punch,Ice,Physical,75,15
+MOVE_THUNDER_PUNCH,Thunder Punch,Electric,Physical,75,15
+MOVE_SCRATCH,Scratch,Normal,Physical,40,35
+MOVE_VISE_GRIP,Vise Grip,Normal,Physical,55,30
+MOVE_GUILLOTINE,Guillotine,Normal,Physical,1,5
+MOVE_RAZOR_WIND,Razor Wind,Normal,Special,80,10
+MOVE_SWORDS_DANCE,Swords Dance,Normal,Status,0,20
+MOVE_CUT,Cut,Steel,Physical,75,25
+MOVE_GUST,Gust,Flying,Special,40,35
+MOVE_WING_ATTACK,Wing Attack,Flying,Physical,60,35
+MOVE_WHIRLWIND,Whirlwind,Normal,Status,0,5
+MOVE_FLY,Fly,Flying,Physical,90,15
+MOVE_BIND,Bind,Normal,Physical,15,20
+MOVE_SLAM,Slam,Normal,Physical,80,20
+MOVE_VINE_WHIP,Vine Whip,Grass,Physical,45,25
+MOVE_STOMP,Stomp,Normal,Physical,65,20
+MOVE_DOUBLE_KICK,Double Kick,Fighting,Physical,30,30
+MOVE_MEGA_KICK,Mega Kick,Normal,Physical,120,5
+MOVE_JUMP_KICK,Jump Kick,Fighting,Physical,100,10
+MOVE_ROLLING_KICK,Rolling Kick,Fighting,Physical,60,15
+MOVE_SAND_ATTACK,Sand Attack,Ground,Status,0,15
+MOVE_HEADBUTT,Headbutt,Normal,Physical,70,15
+MOVE_HORN_ATTACK,Horn Attack,Normal,Physical,65,25
+MOVE_FURY_ATTACK,Fury Attack,Normal,Physical,20,20
+MOVE_HORN_DRILL,Horn Drill,Normal,Physical,1,5
+MOVE_TACKLE,Tackle,Normal,Physical,40,35
+MOVE_BODY_SLAM,Body Slam,Normal,Physical,85,15
+MOVE_WRAP,Wrap,Normal,Physical,15,20
+MOVE_TAKE_DOWN,Take Down,Normal,Physical,90,20
+MOVE_THRASH,Thrash,Normal,Physical,120,10
+MOVE_DOUBLE_EDGE,Double-Edge,Normal,Physical,120,15
+MOVE_TAIL_WHIP,Tail Whip,Normal,Status,0,30
+MOVE_POISON_STING,Poison Sting,Poison,Physical,15,35
+MOVE_TWINEEDLE,Twineedle,Bug,Physical,25,20
+MOVE_PIN_MISSILE,Pin Missile,Bug,Physical,25,20
+MOVE_LEER,Leer,Normal,Status,0,30
+MOVE_BITE,Bite,Dark,Physical,60,25
+MOVE_GROWL,Growl,Normal,Status,0,15
+MOVE_ROAR,Roar,Normal,Status,0,5
+MOVE_SING,Sing,Normal,Status,0,15
+MOVE_SUPERSONIC,Supersonic,Normal,Status,0,20
+MOVE_SONIC_BOOM,Sonic Boom,Normal,Special,1,20
+MOVE_DISABLE,Disable,Normal,Status,0,20
+MOVE_ACID,Acid,Poison,Special,40,30
+MOVE_EMBER,Ember,Fire,Special,40,25
+MOVE_FLAMETHROWER,Flamethrower,Fire,Special,90,15
+MOVE_MIST,Mist,Ice,Status,0,30
+MOVE_WATER_GUN,Water Gun,Water,Special,40,25
+MOVE_HYDRO_PUMP,Hydro Pump,Water,Special,110,5
+MOVE_SURF,Surf,Water,Special,90,15
+MOVE_ICE_BEAM,Ice Beam,Ice,Special,90,10
+MOVE_BLIZZARD,Blizzard,Ice,Special,110,5
+MOVE_PSYBEAM,Psybeam,Psychic,Special,65,20
+MOVE_BUBBLE_BEAM,Bubble Beam,Water,Special,65,20
+MOVE_AURORA_BEAM,Aurora Beam,Ice,Special,65,20
+MOVE_HYPER_BEAM,Hyper Beam,Normal,Special,150,5
+MOVE_PECK,Peck,Flying,Physical,35,35
+MOVE_DRILL_PECK,Drill Peck,Flying,Physical,80,20
+MOVE_SUBMISSION,Submission,Fighting,Physical,80,20
+MOVE_LOW_KICK,Low Kick,Fighting,Physical,1,20
+MOVE_COUNTER,Counter,Fighting,Physical,1,20
+MOVE_SEISMIC_TOSS,Seismic Toss,Fighting,Physical,1,20
+MOVE_STRENGTH,Strength,Normal,Physical,80,15
+MOVE_ABSORB,Absorb,Grass,Special,25,25
+MOVE_MEGA_DRAIN,Mega Drain,Grass,Special,60,15
+MOVE_LEECH_SEED,Leech Seed,Grass,Status,0,10
+MOVE_GROWTH,Growth,Normal,Status,0,20
+MOVE_RAZOR_LEAF,Razor Leaf,Grass,Physical,55,25
+MOVE_SOLAR_BEAM,Solar Beam,Grass,Special,120,10
+MOVE_POISON_POWDER,Poison Powder,Poison,Status,0,35
+MOVE_STUN_SPORE,Stun Spore,Grass,Status,0,30
+MOVE_SLEEP_POWDER,Sleep Powder,Grass,Status,0,15
+MOVE_PETAL_DANCE,Petal Dance,Grass,Special,120,10
+MOVE_STRING_SHOT,String Shot,Bug,Status,0,40
+MOVE_DRAGON_RAGE,Dragon Rage,Dragon,Special,1,10
+MOVE_FIRE_SPIN,Fire Spin,Fire,Special,35,15
+MOVE_THUNDER_SHOCK,Thunder Shock,Electric,Special,40,30
+MOVE_THUNDERBOLT,Thunderbolt,Electric,Special,90,15
+MOVE_THUNDER_WAVE,Thunder Wave,Electric,Status,0,20
+MOVE_THUNDER,Thunder,Electric,Special,110,10
+MOVE_ROCK_THROW,Rock Throw,Rock,Physical,50,15
+MOVE_EARTHQUAKE,Earthquake,Ground,Physical,100,10
+MOVE_FISSURE,Fissure,Ground,Physical,1,5
+MOVE_DIG,Dig,Ground,Physical,80,10
+MOVE_TOXIC,Toxic,Poison,Status,0,10
+MOVE_CONFUSION,Confusion,Psychic,Special,50,25
+MOVE_PSYCHIC,Psychic,Psychic,Special,90,10
+MOVE_HYPNOSIS,Hypnosis,Psychic,Status,0,20
+MOVE_MEDITATE,Meditate,Psychic,Status,0,40
+MOVE_AGILITY,Agility,Psychic,Status,0,30
+MOVE_QUICK_ATTACK,Quick Attack,Normal,Physical,40,30
+MOVE_RAGE,Rage,Normal,Physical,20,20
+MOVE_TELEPORT,Teleport,Psychic,Status,0,20
+MOVE_NIGHT_SHADE,Night Shade,Ghost,Special,1,15
+MOVE_MIMIC,Mimic,Normal,Status,0,10
+MOVE_SCREECH,Screech,Normal,Status,0,40
+MOVE_DOUBLE_TEAM,Double Team,Normal,Status,0,15
+MOVE_RECOVER,Recover,Normal,Status,0,5
+MOVE_HARDEN,Harden,Normal,Status,0,30
+MOVE_MINIMIZE,Minimize,Normal,Status,0,10
+MOVE_SMOKESCREEN,Smokescreen,Normal,Status,0,10
+MOVE_CONFUSE_RAY,Confuse Ray,Ghost,Status,0,10
+MOVE_WITHDRAW,Withdraw,Water,Status,0,40
+MOVE_DEFENSE_CURL,Defense Curl,Normal,Status,0,40
+MOVE_BARRIER,Barrier,Psychic,Status,0,20
+MOVE_LIGHT_SCREEN,Light Screen,Psychic,Status,0,30
+MOVE_HAZE,Haze,Ice,Status,0,5
+MOVE_REFLECT,Reflect,Psychic,Status,0,20
+MOVE_FOCUS_ENERGY,Focus Energy,Normal,Status,0,30
+MOVE_BIDE,Bide,Normal,Physical,1,10
+MOVE_METRONOME,Metronome,Normal,Status,0,30
+MOVE_MIRROR_MOVE,Mirror Move,Flying,Status,0,20
+MOVE_SELF_DESTRUCT,Self-Destruct,Normal,Physical,100,5
+MOVE_EGG_BOMB,Egg Bomb,Normal,Physical,100,10
+MOVE_LICK,Lick,Ghost,Physical,30,30
+MOVE_SMOG,Smog,Poison,Special,30,20
+MOVE_SLUDGE,Sludge,Poison,Special,65,20
+MOVE_BONE_CLUB,Bone Club,Ground,Physical,65,20
+MOVE_FIRE_BLAST,Fire Blast,Fire,Special,110,5
+MOVE_WATERFALL,Waterfall,Water,Physical,80,15
+MOVE_CLAMP,Clamp,Water,Physical,35,15
+MOVE_SWIFT,Swift,Normal,Special,60,20
+MOVE_SKULL_BASH,Skull Bash,Normal,Physical,130,10
+MOVE_SPIKE_CANNON,Spike Cannon,Normal,Physical,20,15
+MOVE_CONSTRICT,Constrict,Normal,Physical,10,35
+MOVE_AMNESIA,Amnesia,Psychic,Status,0,20
+MOVE_KINESIS,Kinesis,Psychic,Status,0,15
+MOVE_SOFT_BOILED,Soft-Boiled,Normal,Status,0,5
+MOVE_HIGH_JUMP_KICK,High Jump Kick,Fighting,Physical,130,10
+MOVE_GLARE,Glare,Normal,Status,0,30
+MOVE_DREAM_EATER,Dream Eater,Psychic,Special,100,15
+MOVE_POISON_GAS,Poison Gas,Poison,Status,0,40
+MOVE_BARRAGE,Barrage,Normal,Physical,15,20
+MOVE_LEECH_LIFE,Leech Life,Bug,Physical,80,15
+MOVE_LOVELY_KISS,Lovely Kiss,Normal,Status,0,10
+MOVE_SKY_ATTACK,Sky Attack,Flying,Physical,140,5
+MOVE_TRANSFORM,Transform,Normal,Status,0,10
+MOVE_BUBBLE,Bubble,Water,Special,40,30
+MOVE_DIZZY_PUNCH,Dizzy Punch,Normal,Physical,70,10
+MOVE_SPORE,Spore,Grass,Status,0,15
+MOVE_FLASH,Flash,Normal,Status,0,20
+MOVE_PSYWAVE,Psywave,Psychic,Special,1,15
+MOVE_SPLASH,Splash,Normal,Status,0,40
+MOVE_ACID_ARMOR,Acid Armor,Poison,Status,0,20
+MOVE_CRABHAMMER,Crabhammer,Water,Physical,100,10
+MOVE_EXPLOSION,Explosion,Normal,Physical,150,5
+MOVE_FURY_SWIPES,Fury Swipes,Normal,Physical,18,15
+MOVE_BONEMERANG,Bonemerang,Ground,Physical,50,10
+MOVE_REST,Rest,Psychic,Status,0,5
+MOVE_ROCK_SLIDE,Rock Slide,Rock,Physical,75,10
+MOVE_HYPER_FANG,Hyper Fang,Normal,Physical,80,15
+MOVE_SHARPEN,Sharpen,Normal,Status,0,30
+MOVE_CONVERSION,Conversion,Normal,Status,0,30
+MOVE_TRI_ATTACK,Tri Attack,Normal,Special,90,10
+MOVE_SUPER_FANG,Super Fang,Normal,Physical,1,10
+MOVE_SLASH,Slash,Normal,Physical,70,20
+MOVE_SUBSTITUTE,Substitute,Normal,Status,0,10
+MOVE_SKETCH,Sketch,Normal,Status,0,1
+MOVE_TRIPLE_KICK,Triple Kick,Fighting,Physical,20,10
+MOVE_THIEF,Thief,Dark,Physical,60,25
+MOVE_SPIDER_WEB,Spider Web,Bug,Status,0,10
+MOVE_MIND_READER,Mind Reader,Normal,Status,0,5
+MOVE_NIGHTMARE,Nightmare,Ghost,Status,0,15
+MOVE_FLAME_WHEEL,Flame Wheel,Fire,Physical,60,25
+MOVE_SNORE,Snore,Normal,Special,50,15
+MOVE_CURSE,Curse,Ghost,Status,0,10
+MOVE_FLAIL,Flail,Normal,Physical,1,15
+MOVE_CONVERSION_2,Conversion 2,Normal,Status,0,30
+MOVE_AEROBLAST,Aeroblast,Flying,Special,100,5
+MOVE_COTTON_SPORE,Cotton Spore,Grass,Status,0,40
+MOVE_REVERSAL,Reversal,Fighting,Physical,1,15
+MOVE_SPITE,Spite,Ghost,Status,0,10
+MOVE_POWDER_SNOW,Powder Snow,Ice,Special,40,25
+MOVE_PROTECT,Protect,Normal,Status,0,10
+MOVE_MACH_PUNCH,Mach Punch,Fighting,Physical,40,30
+MOVE_SCARY_FACE,Scary Face,Normal,Status,0,10
+MOVE_FEINT_ATTACK,Feint Attack,Dark,Physical,60,20
+MOVE_SWEET_KISS,Sweet Kiss,Fairy,Status,0,10
+MOVE_BELLY_DRUM,Belly Drum,Normal,Status,0,10
+MOVE_SLUDGE_BOMB,Sludge Bomb,Poison,Special,90,10
+MOVE_MUD_SLAP,Mud-Slap,Ground,Special,40,10
+MOVE_OCTAZOOKA,Octazooka,Water,Special,80,10
+MOVE_SPIKES,Spikes,Ground,Status,0,20
+MOVE_ZAP_CANNON,Zap Cannon,Electric,Special,120,5
+MOVE_FORESIGHT,Foresight,Normal,Status,0,40
+MOVE_DESTINY_BOND,Destiny Bond,Ghost,Status,0,5
+MOVE_PERISH_SONG,Perish Song,Normal,Status,0,5
+MOVE_ICY_WIND,Icy Wind,Ice,Special,55,15
+MOVE_DETECT,Detect,Fighting,Status,0,5
+MOVE_BONE_RUSH,Bone Rush,Ground,Physical,25,10
+MOVE_LOCK_ON,Lock-On,Normal,Status,0,5
+MOVE_OUTRAGE,Outrage,Dragon,Physical,120,10
+MOVE_SANDSTORM,Sandstorm,Rock,Status,0,10
+MOVE_GIGA_DRAIN,Giga Drain,Grass,Special,75,10
+MOVE_ENDURE,Endure,Normal,Status,0,10
+MOVE_CHARM,Charm,Fairy,Status,0,5
+MOVE_ROLLOUT,Rollout,Rock,Physical,30,20
+MOVE_FALSE_SWIPE,False Swipe,Normal,Physical,40,40
+MOVE_SWAGGER,Swagger,Normal,Status,0,15
+MOVE_MILK_DRINK,Milk Drink,Normal,Status,0,5
+MOVE_SPARK,Spark,Electric,Physical,65,20
+MOVE_FURY_CUTTER,Fury Cutter,Bug,Physical,40,20
+MOVE_STEEL_WING,Steel Wing,Steel,Physical,70,25
+MOVE_MEAN_LOOK,Mean Look,Normal,Status,0,5
+MOVE_ATTRACT,Attract,Normal,Status,0,15
+MOVE_SLEEP_TALK,Sleep Talk,Normal,Status,0,10
+MOVE_HEAL_BELL,Heal Bell,Normal,Status,0,5
+MOVE_RETURN,Return,Normal,Physical,1,20
+MOVE_PRESENT,Present,Normal,Physical,1,15
+MOVE_FRUSTRATION,Frustration,Normal,Physical,1,20
+MOVE_SAFEGUARD,Safeguard,Normal,Status,0,25
+MOVE_PAIN_SPLIT,Pain Split,Normal,Status,0,20
+MOVE_SACRED_FIRE,Sacred Fire,Fire,Physical,100,5
+MOVE_MAGNITUDE,Magnitude,Ground,Physical,1,30
+MOVE_DYNAMIC_PUNCH,Dynamic Punch,Fighting,Physical,100,5
+MOVE_MEGAHORN,Megahorn,Bug,Physical,120,10
+MOVE_DRAGON_BREATH,Dragon Breath,Dragon,Special,60,20
+MOVE_BATON_PASS,Baton Pass,Normal,Status,0,40
+MOVE_ENCORE,Encore,Normal,Status,0,5
+MOVE_PURSUIT,Pursuit,Dark,Physical,40,20
+MOVE_RAPID_SPIN,Rapid Spin,Normal,Physical,50,40
+MOVE_SWEET_SCENT,Sweet Scent,Normal,Status,0,20
+MOVE_IRON_TAIL,Iron Tail,Steel,Physical,100,15
+MOVE_METAL_CLAW,Metal Claw,Steel,Physical,50,35
+MOVE_VITAL_THROW,Vital Throw,Fighting,Physical,70,10
+MOVE_MORNING_SUN,Morning Sun,Normal,Status,0,5
+MOVE_SYNTHESIS,Synthesis,Grass,Status,0,5
+MOVE_MOONLIGHT,Moonlight,Fairy,Status,0,5
+MOVE_HIDDEN_POWER,Hidden Power,Normal,Special,60,15
+MOVE_CROSS_CHOP,Cross Chop,Fighting,Physical,100,5
+MOVE_TWISTER,Twister,Dragon,Special,40,20
+MOVE_RAIN_DANCE,Rain Dance,Water,Status,0,5
+MOVE_SUNNY_DAY,Sunny Day,Fire,Status,0,5
+MOVE_CRUNCH,Crunch,Dark,Physical,80,15
+MOVE_MIRROR_COAT,Mirror Coat,Psychic,Special,1,20
+MOVE_PSYCH_UP,Psych Up,Normal,Status,0,10
+MOVE_EXTREME_SPEED,Extreme Speed,Normal,Physical,80,5
+MOVE_ANCIENT_POWER,Ancient Power,Rock,Special,60,5
+MOVE_SHADOW_BALL,Shadow Ball,Ghost,Special,80,15
+MOVE_FUTURE_SIGHT,Future Sight,Psychic,Special,120,10
+MOVE_ROCK_SMASH,Rock Smash,Fighting,Physical,60,15
+MOVE_WHIRLPOOL,Whirlpool,Water,Special,35,15
+MOVE_BEAT_UP,Beat Up,Dark,Physical,1,10
+MOVE_FAKE_OUT,Fake Out,Normal,Physical,40,5
+MOVE_UPROAR,Uproar,Normal,Special,90,10
+MOVE_STOCKPILE,Stockpile,Normal,Status,0,20
+MOVE_SPIT_UP,Spit Up,Normal,Special,1,10
+MOVE_SWALLOW,Swallow,Normal,Status,0,10
+MOVE_HEAT_WAVE,Heat Wave,Fire,Special,95,10
+MOVE_HAIL,Hail,Ice,Status,0,10
+MOVE_TORMENT,Torment,Dark,Status,0,15
+MOVE_FLATTER,Flatter,Dark,Status,0,15
+MOVE_WILL_O_WISP,Will-O-Wisp,Fire,Status,0,15
+MOVE_MEMENTO,Memento,Dark,Status,0,10
+MOVE_FACADE,Facade,Normal,Physical,70,20
+MOVE_FOCUS_PUNCH,Focus Punch,Fighting,Physical,150,20
+MOVE_SMELLING_SALTS,Smelling Salts,Fighting,Physical,70,10
+MOVE_FOLLOW_ME,Follow Me,Normal,Status,0,20
+MOVE_NATURE_POWER,Nature Power,Normal,Status,1,20
+MOVE_CHARGE,Charge,Electric,Status,0,20
+MOVE_TAUNT,Taunt,Dark,Status,0,20
+MOVE_HELPING_HAND,Helping Hand,Normal,Status,0,20
+MOVE_TRICK,Trick,Psychic,Status,0,10
+MOVE_ROLE_PLAY,Role Play,Psychic,Status,0,10
+MOVE_WISH,Wish,Normal,Status,0,10
+MOVE_ASSIST,Assist,Normal,Status,0,20
+MOVE_INGRAIN,Ingrain,Grass,Status,0,20
+MOVE_SUPERPOWER,Superpower,Fighting,Physical,120,5
+MOVE_MAGIC_COAT,Magic Coat,Psychic,Status,0,15
+MOVE_RECYCLE,Recycle,Normal,Status,0,10
+MOVE_REVENGE,Revenge,Fighting,Physical,60,10
+MOVE_BRICK_BREAK,Brick Break,Fighting,Physical,75,15
+MOVE_YAWN,Yawn,Normal,Status,0,10
+MOVE_KNOCK_OFF,Knock Off,Dark,Physical,65,20
+MOVE_ENDEAVOR,Endeavor,Normal,Physical,1,5
+MOVE_ERUPTION,Eruption,Fire,Special,150,5
+MOVE_SKILL_SWAP,Skill Swap,Psychic,Status,0,10
+MOVE_IMPRISON,Imprison,Psychic,Status,0,10
+MOVE_REFRESH,Refresh,Normal,Status,0,20
+MOVE_GRUDGE,Grudge,Ghost,Status,0,5
+MOVE_SNATCH,Snatch,Dark,Status,0,10
+MOVE_SECRET_POWER,Secret Power,Normal,Physical,70,20
+MOVE_DIVE,Dive,Water,Physical,80,10
+MOVE_ARM_THRUST,Arm Thrust,Fighting,Physical,25,20
+MOVE_CAMOUFLAGE,Camouflage,Normal,Status,0,20
+MOVE_TAIL_GLOW,Tail Glow,Bug,Status,0,20
+MOVE_LUSTER_PURGE,Luster Purge,Psychic,Special,95,10
+MOVE_MIST_BALL,Mist Ball,Psychic,Special,95,10
+MOVE_FEATHER_DANCE,Feather Dance,Flying,Status,0,5
+MOVE_TEETER_DANCE,Teeter Dance,Normal,Status,0,20
+MOVE_BLAZE_KICK,Blaze Kick,Fire,Physical,85,10
+MOVE_MUD_SPORT,Mud Sport,Ground,Status,0,15
+MOVE_ICE_BALL,Ice Ball,Ice,Physical,30,20
+MOVE_NEEDLE_ARM,Needle Arm,Grass,Physical,95,15
+MOVE_SLACK_OFF,Slack Off,Normal,Status,0,5
+MOVE_HYPER_VOICE,Hyper Voice,Normal,Special,90,10
+MOVE_POISON_FANG,Poison Fang,Poison,Physical,75,15
+MOVE_CRUSH_CLAW,Crush Claw,Normal,Physical,75,10
+MOVE_BLAST_BURN,Blast Burn,Fire,Special,160,4
+MOVE_HYDRO_CANNON,Hydro Cannon,Water,Special,160,4
+MOVE_METEOR_MASH,Meteor Mash,Steel,Physical,90,10
+MOVE_ASTONISH,Astonish,Ghost,Physical,30,15
+MOVE_WEATHER_BALL,Weather Ball,Normal,Special,50,10
+MOVE_AROMATHERAPY,Aromatherapy,Grass,Status,0,5
+MOVE_FAKE_TEARS,Fake Tears,Dark,Status,0,20
+MOVE_AIR_CUTTER,Air Cutter,Flying,Special,60,25
+MOVE_OVERHEAT,Overheat,Fire,Special,130,5
+MOVE_ODOR_SLEUTH,Odor Sleuth,Normal,Status,0,40
+MOVE_ROCK_TOMB,Rock Tomb,Rock,Physical,60,15
+MOVE_SILVER_WIND,Silver Wind,Bug,Special,60,5
+MOVE_METAL_SOUND,Metal Sound,Steel,Status,0,40
+MOVE_GRASS_WHISTLE,Grass Whistle,Grass,Status,0,15
+MOVE_TICKLE,Tickle,Normal,Status,0,20
+MOVE_COSMIC_POWER,Cosmic Power,Psychic,Status,0,20
+MOVE_WATER_SPOUT,Water Spout,Water,Special,150,5
+MOVE_SIGNAL_BEAM,Signal Beam,Bug,Special,75,15
+MOVE_SHADOW_PUNCH,Shadow Punch,Ghost,Physical,80,20
+MOVE_EXTRASENSORY,Extrasensory,Psychic,Special,80,20
+MOVE_SKY_UPPERCUT,Sky Uppercut,Fighting,Physical,85,15
+MOVE_SAND_TOMB,Sand Tomb,Ground,Physical,35,15
+MOVE_SHEER_COLD,Sheer Cold,Ice,Special,1,5
+MOVE_MUDDY_WATER,Muddy Water,Water,Special,95,10
+MOVE_BULLET_SEED,Bullet Seed,Grass,Physical,25,30
+MOVE_AERIAL_ACE,Aerial Ace,Flying,Physical,60,20
+MOVE_ICICLE_SPEAR,Icicle Spear,Ice,Physical,25,30
+MOVE_IRON_DEFENSE,Iron Defense,Steel,Status,0,15
+MOVE_BLOCK,Block,Normal,Status,0,5
+MOVE_HOWL,Howl,Normal,Status,0,40
+MOVE_DRAGON_CLAW,Dragon Claw,Dragon,Physical,80,15
+MOVE_FRENZY_PLANT,Frenzy Plant,Grass,Special,160,4
+MOVE_BULK_UP,Bulk Up,Fighting,Status,0,20
+MOVE_BOUNCE,Bounce,Flying,Physical,85,5
+MOVE_MUD_SHOT,Mud Shot,Ground,Special,55,15
+MOVE_POISON_TAIL,Poison Tail,Poison,Physical,60,25
+MOVE_COVET,Covet,Fairy,Physical,60,25
+MOVE_VOLT_TACKLE,Volt Tackle,Electric,Physical,120,15
+MOVE_MAGICAL_LEAF,Magical Leaf,Grass,Special,60,20
+MOVE_WATER_SPORT,Water Sport,Water,Status,0,15
+MOVE_CALM_MIND,Calm Mind,Psychic,Status,0,20
+MOVE_LEAF_BLADE,Leaf Blade,Grass,Physical,90,15
+MOVE_DRAGON_DANCE,Dragon Dance,Dragon,Status,0,20
+MOVE_ROCK_BLAST,Rock Blast,Rock,Physical,25,10
+MOVE_SHOCK_WAVE,Shock Wave,Electric,Special,60,20
+MOVE_WATER_PULSE,Water Pulse,Water,Special,60,20
+MOVE_DOOM_DESIRE,Doom Desire,Steel,Special,140,5
+MOVE_PSYCHO_BOOST,Psycho Boost,Psychic,Special,140,5
+MOVE_ROOST,Roost,Flying,Status,0,5
+MOVE_GRAVITY,Gravity,Psychic,Status,0,5
+MOVE_MIRACLE_EYE,Miracle Eye,Psychic,Status,0,40
+MOVE_WAKE_UP_SLAP,Wake-Up Slap,Fighting,Physical,70,10
+MOVE_HAMMER_ARM,Hammer Arm,Fighting,Physical,100,10
+MOVE_GYRO_BALL,Gyro Ball,Steel,Physical,1,5
+MOVE_HEALING_WISH,Healing Wish,Psychic,Status,0,10
+MOVE_BRINE,Brine,Water,Special,65,10
+MOVE_NATURAL_GIFT,Natural Gift,Normal,Physical,1,15
+MOVE_FEINT,Feint,Normal,Physical,30,10
+MOVE_PLUCK,Pluck,Flying,Physical,60,20
+MOVE_TAILWIND,Tailwind,Flying,Status,0,15
+MOVE_ACUPRESSURE,Acupressure,Normal,Status,0,30
+MOVE_METAL_BURST,Metal Burst,Steel,Physical,1,10
+MOVE_U_TURN,U-turn,Bug,Physical,70,20
+MOVE_CLOSE_COMBAT,Close Combat,Fighting,Physical,120,5
+MOVE_PAYBACK,Payback,Dark,Physical,50,10
+MOVE_ASSURANCE,Assurance,Dark,Physical,60,10
+MOVE_EMBARGO,Embargo,Dark,Status,0,15
+MOVE_FLING,Fling,Dark,Physical,1,10
+MOVE_PSYCHO_SHIFT,Psycho Shift,Psychic,Status,0,10
+MOVE_TRUMP_CARD,Trump Card,Normal,Special,1,5
+MOVE_HEAL_BLOCK,Heal Block,Psychic,Status,0,15
+MOVE_WRING_OUT,Wring Out,Normal,Special,120,5
+MOVE_POWER_TRICK,Power Trick,Psychic,Status,0,10
+MOVE_GASTRO_ACID,Gastro Acid,Poison,Status,0,10
+MOVE_LUCKY_CHANT,Lucky Chant,Normal,Status,0,30
+MOVE_ME_FIRST,Me First,Normal,Status,0,20
+MOVE_COPYCAT,Copycat,Normal,Status,0,20
+MOVE_POWER_SWAP,Power Swap,Psychic,Status,0,10
+MOVE_GUARD_SWAP,Guard Swap,Psychic,Status,0,10
+MOVE_PUNISHMENT,Punishment,Dark,Physical,60,5
+MOVE_LAST_RESORT,Last Resort,Normal,Physical,140,5
+MOVE_WORRY_SEED,Worry Seed,Grass,Status,0,10
+MOVE_SUCKER_PUNCH,Sucker Punch,Dark,Physical,70,5
+MOVE_TOXIC_SPIKES,Toxic Spikes,Poison,Status,0,20
+MOVE_HEART_SWAP,Heart Swap,Psychic,Status,0,10
+MOVE_AQUA_RING,Aqua Ring,Water,Status,0,20
+MOVE_MAGNET_RISE,Magnet Rise,Electric,Status,0,10
+MOVE_FLARE_BLITZ,Flare Blitz,Fire,Physical,120,15
+MOVE_FORCE_PALM,Force Palm,Fighting,Physical,60,10
+MOVE_AURA_SPHERE,Aura Sphere,Fighting,Special,80,20
+MOVE_ROCK_POLISH,Rock Polish,Rock,Status,0,20
+MOVE_POISON_JAB,Poison Jab,Poison,Physical,80,20
+MOVE_DARK_PULSE,Dark Pulse,Dark,Special,80,15
+MOVE_NIGHT_SLASH,Night Slash,Dark,Physical,70,15
+MOVE_AQUA_TAIL,Aqua Tail,Water,Physical,90,10
+MOVE_SEED_BOMB,Seed Bomb,Grass,Physical,80,15
+MOVE_AIR_SLASH,Air Slash,Flying,Special,75,15
+MOVE_X_SCISSOR,X-Scissor,Bug,Physical,80,15
+MOVE_BUG_BUZZ,Bug Buzz,Bug,Special,90,10
+MOVE_DRAGON_PULSE,Dragon Pulse,Dragon,Special,85,10
+MOVE_DRAGON_RUSH,Dragon Rush,Dragon,Physical,100,10
+MOVE_POWER_GEM,Power Gem,Rock,Special,80,20
+MOVE_DRAIN_PUNCH,Drain Punch,Fighting,Physical,75,10
+MOVE_VACUUM_WAVE,Vacuum Wave,Fighting,Special,40,30
+MOVE_FOCUS_BLAST,Focus Blast,Fighting,Special,120,5
+MOVE_ENERGY_BALL,Energy Ball,Grass,Special,90,10
+MOVE_BRAVE_BIRD,Brave Bird,Flying,Physical,120,15
+MOVE_EARTH_POWER,Earth Power,Ground,Special,90,10
+MOVE_SWITCHEROO,Switcheroo,Dark,Status,0,10
+MOVE_GIGA_IMPACT,Giga Impact,Normal,Physical,150,5
+MOVE_NASTY_PLOT,Nasty Plot,Dark,Status,0,20
+MOVE_BULLET_PUNCH,Bullet Punch,Steel,Physical,40,30
+MOVE_AVALANCHE,Avalanche,Ice,Physical,60,10
+MOVE_ICE_SHARD,Ice Shard,Ice,Physical,40,30
+MOVE_SHADOW_CLAW,Shadow Claw,Ghost,Physical,80,15
+MOVE_THUNDER_FANG,Thunder Fang,Electric,Physical,65,15
+MOVE_ICE_FANG,Ice Fang,Ice,Physical,65,15
+MOVE_FIRE_FANG,Fire Fang,Fire,Physical,65,15
+MOVE_SHADOW_SNEAK,Shadow Sneak,Ghost,Physical,40,30
+MOVE_MUD_BOMB,Mud Bomb,Ground,Special,65,10
+MOVE_PSYCHO_CUT,Psycho Cut,Psychic,Physical,70,20
+MOVE_ZEN_HEADBUTT,Zen Headbutt,Psychic,Physical,80,15
+MOVE_MIRROR_SHOT,Mirror Shot,Steel,Special,65,10
+MOVE_FLASH_CANNON,Flash Cannon,Steel,Special,80,10
+MOVE_ROCK_CLIMB,Rock Climb,Normal,Physical,90,20
+MOVE_DEFOG,Defog,Flying,Status,0,15
+MOVE_TRICK_ROOM,Trick Room,Psychic,Status,0,5
+MOVE_DRACO_METEOR,Draco Meteor,Dragon,Special,130,5
+MOVE_DISCHARGE,Discharge,Electric,Special,80,15
+MOVE_LAVA_PLUME,Lava Plume,Fire,Special,80,15
+MOVE_LEAF_STORM,Leaf Storm,Grass,Special,130,5
+MOVE_POWER_WHIP,Power Whip,Grass,Physical,120,10
+MOVE_ROCK_WRECKER,Rock Wrecker,Rock,Physical,150,5
+MOVE_CROSS_POISON,Cross Poison,Poison,Physical,70,20
+MOVE_GUNK_SHOT,Gunk Shot,Poison,Physical,120,5
+MOVE_IRON_HEAD,Iron Head,Steel,Physical,80,15
+MOVE_MAGNET_BOMB,Magnet Bomb,Steel,Physical,60,20
+MOVE_STONE_EDGE,Stone Edge,Rock,Physical,100,5
+MOVE_CAPTIVATE,Captivate,Normal,Status,0,20
+MOVE_STEALTH_ROCK,Stealth Rock,Rock,Status,0,20
+MOVE_GRASS_KNOT,Grass Knot,Grass,Special,1,20
+MOVE_CHATTER,Chatter,Flying,Special,80,20
+MOVE_JUDGMENT,Judgment,Normal,Special,100,5
+MOVE_BUG_BITE,Bug Bite,Bug,Physical,60,20
+MOVE_CHARGE_BEAM,Charge Beam,Electric,Special,50,10
+MOVE_WOOD_HAMMER,Wood Hammer,Grass,Physical,120,15
+MOVE_AQUA_JET,Aqua Jet,Water,Physical,40,20
+MOVE_ATTACK_ORDER,Attack Order,Bug,Physical,120,15
+MOVE_DEFEND_ORDER,Defend Order,Bug,Status,0,10
+MOVE_HEAL_ORDER,Heal Order,Bug,Status,0,5
+MOVE_HEAD_SMASH,Head Smash,Rock,Physical,150,5
+MOVE_DOUBLE_HIT,Double Hit,Normal,Physical,35,10
+MOVE_ROAR_OF_TIME,Roar of Time,Dragon,Special,150,5
+MOVE_SPACIAL_REND,Spacial Rend,Dragon,Special,100,5
+MOVE_LUNAR_DANCE,Lunar Dance,Psychic,Status,0,10
+MOVE_CRUSH_GRIP,Crush Grip,Normal,Physical,120,5
+MOVE_MAGMA_STORM,Magma Storm,Fire,Special,100,5
+MOVE_DARK_VOID,Dark Void,Dark,Status,0,10
+MOVE_SEED_FLARE,Seed Flare,Grass,Special,120,5
+MOVE_OMINOUS_WIND,Ominous Wind,Ghost,Special,60,5
+MOVE_SHADOW_FORCE,Shadow Force,Ghost,Physical,120,5
+MOVE_HONE_CLAWS,Hone Claws,Dark,Status,0,15
+MOVE_WIDE_GUARD,Wide Guard,Rock,Status,0,10
+MOVE_GUARD_SPLIT,Guard Split,Psychic,Status,0,10
+MOVE_POWER_SPLIT,Power Split,Psychic,Status,0,10
+MOVE_WONDER_ROOM,Wonder Room,Psychic,Status,0,10
+MOVE_PSYSHOCK,Psyshock,Psychic,Special,80,10
+MOVE_VENOSHOCK,Venoshock,Poison,Special,65,10
+MOVE_AUTOTOMIZE,Autotomize,Steel,Status,0,15
+MOVE_RAGE_POWDER,Rage Powder,Bug,Status,0,20
+MOVE_TELEKINESIS,Telekinesis,Psychic,Status,0,15
+MOVE_MAGIC_ROOM,Magic Room,Psychic,Status,0,10
+MOVE_SMACK_DOWN,Smack Down,Rock,Physical,50,15
+MOVE_STORM_THROW,Storm Throw,Fighting,Physical,60,10
+MOVE_FLAME_BURST,Flame Burst,Fire,Special,70,15
+MOVE_SLUDGE_WAVE,Sludge Wave,Poison,Special,95,10
+MOVE_QUIVER_DANCE,Quiver Dance,Bug,Status,0,20
+MOVE_HEAVY_SLAM,Heavy Slam,Steel,Physical,1,10
+MOVE_SYNCHRONOISE,Synchronoise,Psychic,Special,120,10
+MOVE_ELECTRO_BALL,Electro Ball,Electric,Special,1,10
+MOVE_SOAK,Soak,Water,Status,0,20
+MOVE_FLAME_CHARGE,Flame Charge,Fire,Physical,50,20
+MOVE_COIL,Coil,Poison,Status,0,20
+MOVE_LOW_SWEEP,Low Sweep,Fighting,Physical,60,20
+MOVE_ACID_SPRAY,Acid Spray,Poison,Special,40,20
+MOVE_FOUL_PLAY,Foul Play,Dark,Physical,95,15
+MOVE_SIMPLE_BEAM,Simple Beam,Normal,Status,0,15
+MOVE_ENTRAINMENT,Entrainment,Normal,Status,0,15
+MOVE_AFTER_YOU,After You,Normal,Status,0,15
+MOVE_ROUND,Round,Normal,Special,60,15
+MOVE_ECHOED_VOICE,Echoed Voice,Normal,Special,40,15
+MOVE_CHIP_AWAY,Chip Away,Normal,Physical,70,20
+MOVE_CLEAR_SMOG,Clear Smog,Poison,Special,50,15
+MOVE_STORED_POWER,Stored Power,Psychic,Special,20,10
+MOVE_QUICK_GUARD,Quick Guard,Fighting,Status,0,15
+MOVE_ALLY_SWITCH,Ally Switch,Psychic,Status,0,15
+MOVE_SCALD,Scald,Water,Special,80,15
+MOVE_SHELL_SMASH,Shell Smash,Normal,Status,0,15
+MOVE_HEAL_PULSE,Heal Pulse,Psychic,Status,0,10
+MOVE_HEX,Hex,Ghost,Special,65,10
+MOVE_SKY_DROP,Sky Drop,Flying,Physical,60,10
+MOVE_SHIFT_GEAR,Shift Gear,Steel,Status,0,10
+MOVE_CIRCLE_THROW,Circle Throw,Fighting,Physical,60,5
+MOVE_INCINERATE,Incinerate,Fire,Special,60,15
+MOVE_QUASH,Quash,Dark,Status,0,15
+MOVE_ACROBATICS,Acrobatics,Flying,Physical,55,15
+MOVE_REFLECT_TYPE,Reflect Type,Normal,Status,0,15
+MOVE_RETALIATE,Retaliate,Normal,Physical,70,5
+MOVE_FINAL_GAMBIT,Final Gambit,Fighting,Special,1,5
+MOVE_BESTOW,Bestow,Normal,Status,0,15
+MOVE_INFERNO,Inferno,Fire,Special,120,5
+MOVE_WATER_PLEDGE,Water Pledge,Water,Special,80,10
+MOVE_FIRE_PLEDGE,Fire Pledge,Fire,Special,80,10
+MOVE_GRASS_PLEDGE,Grass Pledge,Grass,Special,80,10
+MOVE_VOLT_SWITCH,Volt Switch,Electric,Special,70,20
+MOVE_STRUGGLE_BUG,Struggle Bug,Bug,Special,50,20
+MOVE_BULLDOZE,Bulldoze,Ground,Physical,60,20
+MOVE_FROST_BREATH,Frost Breath,Ice,Special,60,10
+MOVE_DRAGON_TAIL,Dragon Tail,Dragon,Physical,60,10
+MOVE_WORK_UP,Work Up,Normal,Status,0,30
+MOVE_ELECTROWEB,Electroweb,Electric,Special,55,15
+MOVE_WILD_CHARGE,Wild Charge,Electric,Physical,90,15
+MOVE_DRILL_RUN,Drill Run,Ground,Physical,80,10
+MOVE_DUAL_CHOP,Dual Chop,Dragon,Physical,40,15
+MOVE_HEART_STAMP,Heart Stamp,Psychic,Physical,60,25
+MOVE_HORN_LEECH,Horn Leech,Grass,Physical,75,10
+MOVE_SACRED_SWORD,Sacred Sword,Fighting,Physical,90,15
+MOVE_RAZOR_SHELL,Razor Shell,Water,Physical,75,10
+MOVE_HEAT_CRASH,Heat Crash,Fire,Physical,1,10
+MOVE_LEAF_TORNADO,Leaf Tornado,Grass,Special,65,10
+MOVE_STEAMROLLER,Steamroller,Bug,Physical,65,20
+MOVE_COTTON_GUARD,Cotton Guard,Grass,Status,0,10
+MOVE_NIGHT_DAZE,Night Daze,Dark,Special,95,10
+MOVE_PSYSTRIKE,Psystrike,Psychic,Special,100,10
+MOVE_TAIL_SLAP,Tail Slap,Normal,Physical,25,10
+MOVE_HURRICANE,Hurricane,Flying,Special,110,10
+MOVE_HEAD_CHARGE,Head Charge,Normal,Physical,120,15
+MOVE_GEAR_GRIND,Gear Grind,Steel,Physical,50,15
+MOVE_SEARING_SHOT,Searing Shot,Fire,Special,100,5
+MOVE_TECHNO_BLAST,Techno Blast,Normal,Special,120,5
+MOVE_RELIC_SONG,Relic Song,Normal,Special,75,10
+MOVE_SECRET_SWORD,Secret Sword,Fighting,Special,85,10
+MOVE_GLACIATE,Glaciate,Ice,Special,65,10
+MOVE_BOLT_STRIKE,Bolt Strike,Electric,Physical,130,5
+MOVE_BLUE_FLARE,Blue Flare,Fire,Special,130,5
+MOVE_FIERY_DANCE,Fiery Dance,Fire,Special,80,10
+MOVE_FREEZE_SHOCK,Freeze Shock,Ice,Physical,140,5
+MOVE_ICE_BURN,Ice Burn,Ice,Special,140,5
+MOVE_SNARL,Snarl,Dark,Special,55,15
+MOVE_ICICLE_CRASH,Icicle Crash,Ice,Physical,85,10
+MOVE_V_CREATE,V-create,Fire,Physical,180,5
+MOVE_FUSION_FLARE,Fusion Flare,Fire,Special,100,5
+MOVE_FUSION_BOLT,Fusion Bolt,Electric,Physical,100,5
+MOVE_FLYING_PRESS,Flying Press,Fighting,Physical,100,10
+MOVE_MAT_BLOCK,Mat Block,Fighting,Status,0,10
+MOVE_BELCH,Belch,Poison,Special,120,10
+MOVE_ROTOTILLER,Rototiller,Ground,Status,0,10
+MOVE_STICKY_WEB,Sticky Web,Bug,Status,0,20
+MOVE_FELL_STINGER,Fell Stinger,Bug,Physical,50,25
+MOVE_PHANTOM_FORCE,Phantom Force,Ghost,Physical,90,10
+MOVE_TRICK_OR_TREAT,Trick-or-Treat,Ghost,Status,0,20
+MOVE_NOBLE_ROAR,Noble Roar,Normal,Status,0,30
+MOVE_ION_DELUGE,Ion Deluge,Electric,Status,0,25
+MOVE_PARABOLIC_CHARGE,Parabolic Charge,Electric,Special,75,20
+MOVE_FORESTS_CURSE,Forest's Curse,Grass,Status,0,20
+MOVE_PETAL_BLIZZARD,Petal Blizzard,Grass,Physical,90,15
+MOVE_FREEZE_DRY,Freeze-Dry,Ice,Special,70,20
+MOVE_DISARMING_VOICE,Disarming Voice,Fairy,Special,40,15
+MOVE_PARTING_SHOT,Parting Shot,Dark,Status,0,20
+MOVE_TOPSY_TURVY,Topsy-Turvy,Dark,Status,0,20
+MOVE_DRAINING_KISS,Draining Kiss,Fairy,Special,50,10
+MOVE_CRAFTY_SHIELD,Crafty Shield,Fairy,Status,0,10
+MOVE_FLOWER_SHIELD,Flower Shield,Fairy,Status,0,10
+MOVE_GRASSY_TERRAIN,Grassy Terrain,Grass,Status,0,10
+MOVE_MISTY_TERRAIN,Misty Terrain,Fairy,Status,0,10
+MOVE_ELECTRIFY,Electrify,Electric,Status,0,20
+MOVE_PLAY_ROUGH,Play Rough,Fairy,Physical,90,10
+MOVE_FAIRY_WIND,Fairy Wind,Fairy,Special,40,30
+MOVE_MOONBLAST,Moonblast,Fairy,Special,95,15
+MOVE_BOOMBURST,Boomburst,Normal,Special,140,10
+MOVE_FAIRY_LOCK,Fairy Lock,Fairy,Status,0,10
+MOVE_KINGS_SHIELD,King's Shield,Steel,Status,0,5
+MOVE_PLAY_NICE,Play Nice,Normal,Status,0,10
+MOVE_CONFIDE,Confide,Normal,Status,0,20
+MOVE_DIAMOND_STORM,Diamond Storm,Rock,Physical,100,5
+MOVE_STEAM_ERUPTION,Steam Eruption,Water,Special,120,5
+MOVE_HYPERSPACE_HOLE,Hyperspace Hole,Psychic,Special,80,5
+MOVE_WATER_SHURIKEN,Water Shuriken,Water,Special,15,20
+MOVE_MYSTICAL_FIRE,Mystical Fire,Fire,Special,75,10
+MOVE_SPIKY_SHIELD,Spiky Shield,Grass,Status,0,5
+MOVE_AROMATIC_MIST,Aromatic Mist,Fairy,Status,0,20
+MOVE_EERIE_IMPULSE,Eerie Impulse,Electric,Status,0,15
+MOVE_VENOM_DRENCH,Venom Drench,Poison,Status,0,20
+MOVE_POWDER,Powder,Bug,Status,0,20
+MOVE_GEOMANCY,Geomancy,Fairy,Status,0,10
+MOVE_MAGNETIC_FLUX,Magnetic Flux,Electric,Status,0,20
+MOVE_HAPPY_HOUR,Happy Hour,Normal,Status,0,30
+MOVE_ELECTRIC_TERRAIN,Electric Terrain,Electric,Status,0,10
+MOVE_DAZZLING_GLEAM,Dazzling Gleam,Fairy,Special,80,10
+MOVE_CELEBRATE,Celebrate,Normal,Status,0,40
+MOVE_HOLD_HANDS,Hold Hands,Normal,Status,0,40
+MOVE_BABY_DOLL_EYES,Baby-Doll Eyes,Fairy,Status,0,10
+MOVE_NUZZLE,Nuzzle,Electric,Physical,20,20
+MOVE_HOLD_BACK,Hold Back,Normal,Physical,40,40
+MOVE_INFESTATION,Infestation,Bug,Special,20,20
+MOVE_POWER_UP_PUNCH,Power-Up Punch,Fighting,Physical,40,20
+MOVE_OBLIVION_WING,Oblivion Wing,Flying,Special,80,10
+MOVE_THOUSAND_ARROWS,Thousand Arrows,Ground,Physical,90,10
+MOVE_THOUSAND_WAVES,Thousand Waves,Ground,Physical,90,10
+MOVE_LANDS_WRATH,Land's Wrath,Ground,Physical,90,10
+MOVE_LIGHT_OF_RUIN,Light Of Ruin,Fairy,Special,140,5
+MOVE_ORIGIN_PULSE,Origin Pulse,Water,Special,110,10
+MOVE_PRECIPICE_BLADES,Precipice Blades,Ground,Physical,120,10
+MOVE_DRAGON_ASCENT,Dragon Ascent,Flying,Physical,120,5
+MOVE_HYPERSPACE_FURY,Hyperspace Fury,Dark,Physical,100,5
+MOVE_SHORE_UP,Shore Up,Ground,Status,0,5
+MOVE_FIRST_IMPRESSION,First Impression,Bug,Physical,90,10
+MOVE_BANEFUL_BUNKER,Baneful Bunker,Poison,Status,0,5
+MOVE_SPIRIT_SHACKLE,Spirit Shackle,Ghost,Physical,80,10
+MOVE_DARKEST_LARIAT,Darkest Lariat,Dark,Physical,85,10
+MOVE_SPARKLING_ARIA,Sparkling Aria,Water,Special,90,10
+MOVE_ICE_HAMMER,Ice Hammer,Ice,Physical,100,10
+MOVE_FLORAL_HEALING,Floral Healing,Fairy,Status,0,10
+MOVE_HIGH_HORSEPOWER,High Horsepower,Ground,Physical,95,10
+MOVE_STRENGTH_SAP,Strength Sap,Grass,Status,0,5
+MOVE_SOLAR_BLADE,Solar Blade,Grass,Physical,125,10
+MOVE_LEAFAGE,Leafage,Grass,Physical,40,40
+MOVE_SPOTLIGHT,Spotlight,Normal,Status,0,15
+MOVE_TOXIC_THREAD,Toxic Thread,Poison,Status,0,20
+MOVE_LASER_FOCUS,Laser Focus,Normal,Status,0,30
+MOVE_GEAR_UP,Gear Up,Steel,Status,0,20
+MOVE_THROAT_CHOP,Throat Chop,Dark,Physical,80,15
+MOVE_POLLEN_PUFF,Pollen Puff,Bug,Special,90,15
+MOVE_ANCHOR_SHOT,Anchor Shot,Steel,Physical,80,20
+MOVE_PSYCHIC_TERRAIN,Psychic Terrain,Psychic,Status,0,10
+MOVE_LUNGE,Lunge,Bug,Physical,80,10
+MOVE_FIRE_LASH,Fire Lash,Fire,Physical,80,15
+MOVE_POWER_TRIP,Power Trip,Dark,Physical,20,10
+MOVE_BURN_UP,Burn Up,Fire,Special,130,5
+MOVE_SPEED_SWAP,Speed Swap,Psychic,Status,0,10
+MOVE_SMART_STRIKE,Smart Strike,Steel,Physical,70,10
+MOVE_PURIFY,Purify,Poison,Status,0,20
+MOVE_REVELATION_DANCE,Revelation Dance,Normal,Special,100,15
+MOVE_CORE_ENFORCER,Core Enforcer,Dragon,Special,100,10
+MOVE_TROP_KICK,Trop Kick,Grass,Physical,70,10
+MOVE_INSTRUCT,Instruct,Psychic,Status,0,15
+MOVE_BEAK_BLAST,Beak Blast,Flying,Physical,100,15
+MOVE_CLANGING_SCALES,Clanging Scales,Dragon,Special,110,5
+MOVE_DRAGON_HAMMER,Dragon Hammer,Dragon,Physical,100,15
+MOVE_BRUTAL_SWING,Brutal Swing,Dark,Physical,60,20
+MOVE_AURORA_VEIL,Aurora Veil,Ice,Status,0,20
+MOVE_SHELL_TRAP,Shell Trap,Fire,Special,150,5
+MOVE_FLEUR_CANNON,Fleur Cannon,Fairy,Special,130,5
+MOVE_PSYCHIC_FANGS,Psychic Fangs,Psychic,Physical,85,10
+MOVE_STOMPING_TANTRUM,Stomping Tantrum,Ground,Physical,75,10
+MOVE_SHADOW_BONE,Shadow Bone,Ghost,Physical,85,10
+MOVE_ACCELEROCK,Accelerock,Rock,Physical,40,20
+MOVE_LIQUIDATION,Liquidation,Water,Physical,85,10
+MOVE_PRISMATIC_LASER,Prismatic Laser,Psychic,Special,160,10
+MOVE_SPECTRAL_THIEF,Spectral Thief,Ghost,Physical,90,10
+MOVE_SUNSTEEL_STRIKE,Sunsteel Strike,Steel,Physical,100,5
+MOVE_MOONGEIST_BEAM,Moongeist Beam,Ghost,Special,100,5
+MOVE_TEARFUL_LOOK,Tearful Look,Normal,Status,0,20
+MOVE_ZING_ZAP,Zing Zap,Electric,Physical,80,10
+MOVE_NATURES_MADNESS,Nature's Madness,Fairy,Special,1,10
+MOVE_MULTI_ATTACK,Multi-Attack,Normal,Physical,120,10
+MOVE_MIND_BLOWN,Mind Blown,Fire,Special,150,5
+MOVE_PLASMA_FISTS,Plasma Fists,Electric,Physical,100,15
+MOVE_PHOTON_GEYSER,Photon Geyser,Psychic,Special,100,5
+MOVE_ZIPPY_ZAP,Zippy Zap,Electric,Physical,50,5
+MOVE_SPLISHY_SPLASH,Splishy Splash,Water,Special,90,15
+MOVE_FLOATY_FALL,Floaty Fall,Flying,Physical,90,15
+MOVE_PIKA_PAPOW,Pika Papow,Electric,Special,1,20
+MOVE_BOUNCY_BUBBLE,Bouncy Bubble,Water,Special,90,5
+MOVE_BUZZY_BUZZ,Buzzy Buzz,Electric,Special,60,20
+MOVE_SIZZLY_SLIDE,Sizzly Slide,Fire,Physical,60,20
+MOVE_GLITZY_GLOW,Glitzy Glow,Psychic,Special,80,15
+MOVE_BADDY_BAD,Baddy Bad,Dark,Special,80,15
+MOVE_SAPPY_SEED,Sappy Seed,Grass,Physical,95,5
+MOVE_FREEZY_FROST,Freezy Frost,Ice,Special,95,5
+MOVE_SPARKLY_SWIRL,Sparkly Swirl,Fairy,Special,95,5
+MOVE_VEEVEE_VOLLEY,Veevee Volley,Normal,Physical,1,20
+MOVE_DOUBLE_IRON_BASH,Double Iron Bash,Steel,Physical,60,5
+MOVE_DYNAMAX_CANNON,Dynamax Cannon,Dragon,Special,100,5
+MOVE_SNIPE_SHOT,Snipe Shot,Water,Special,70,15
+MOVE_JAW_LOCK,Jaw Lock,Fighting,Physical,90,10
+MOVE_STUFF_CHEEKS,Stuff Cheeks,Normal,Status,0,10
+MOVE_NO_RETREAT,No Retreat,Fighting,Status,0,5
+MOVE_TAR_SHOT,Tar Shot,Rock,Status,0,15
+MOVE_MAGIC_POWDER,Magic Powder,Psychic,Status,0,20
+MOVE_DRAGON_DARTS,Dragon Darts,Dragon,Physical,50,10
+MOVE_TEATIME,Teatime,Normal,Status,0,10
+MOVE_OCTOLOCK,Octolock,Fighting,Status,0,15
+MOVE_BOLT_BEAK,Bolt Beak,Electric,Physical,85,10
+MOVE_FISHIOUS_REND,Fishious Rend,Water,Physical,85,5
+MOVE_COURT_CHANGE,Court Change,Normal,Status,0,10
+MOVE_CLANGOROUS_SOUL,Clangorous Soul,Dragon,Status,0,5
+MOVE_BODY_PRESS,Body Press,Fighting,Physical,80,10
+MOVE_DECORATE,Decorate,Fairy,Status,0,15
+MOVE_DRUM_BEATING,Drum Beating,Grass,Physical,80,10
+MOVE_SNAP_TRAP,Snap Trap,Steel,Physical,100,5
+MOVE_PYRO_BALL,Pyro Ball,Fire,Physical,120,5
+MOVE_BEHEMOTH_BLADE,Behemoth Blade,Steel,Physical,100,5
+MOVE_BEHEMOTH_BASH,Behemoth Bash,Steel,Physical,100,5
+MOVE_AURA_WHEEL,Aura Wheel,Electric,Physical,110,10
+MOVE_BREAKING_SWIPE,Breaking Swipe,Dragon,Physical,60,10
+MOVE_BRANCH_POKE,Branch Poke,Grass,Physical,40,40
+MOVE_OVERDRIVE,Overdrive,Electric,Special,80,10
+MOVE_APPLE_ACID,Apple Acid,Grass,Special,80,10
+MOVE_GRAV_APPLE,Grav Apple,Grass,Physical,80,10
+MOVE_SPIRIT_BREAK,Spirit Break,Fairy,Physical,75,15
+MOVE_STRANGE_STEAM,Strange Steam,Fairy,Special,90,10
+MOVE_LIFE_DEW,Life Dew,Water,Status,0,10
+MOVE_OBSTRUCT,Obstruct,Dark,Status,0,5
+MOVE_FALSE_SURRENDER,False Surrender,Dark,Physical,80,10
+MOVE_METEOR_ASSAULT,Meteor Assault,Fighting,Physical,160,4
+MOVE_ETERNABEAM,Eternabeam,Dragon,Special,160,5
+MOVE_STEEL_BEAM,Steel Beam,Steel,Special,140,5
+MOVE_EXPANDING_FORCE,Expanding Force,Psychic,Special,80,20
+MOVE_STEEL_ROLLER,Steel Roller,Steel,Physical,130,5
+MOVE_SCALE_SHOT,Scale Shot,Dragon,Physical,25,25
+MOVE_METEOR_BEAM,Meteor Beam,Rock,Special,120,10
+MOVE_SHELL_SIDE_ARM,Shell Side Arm,Poison,Special,100,10
+MOVE_MISTY_EXPLOSION,Misty Explosion,Fairy,Special,100,5
+MOVE_GRASSY_GLIDE,Grassy Glide,Grass,Physical,55,20
+MOVE_RISING_VOLTAGE,Rising Voltage,Electric,Special,70,20
+MOVE_TERRAIN_PULSE,Terrain Pulse,Normal,Special,50,10
+MOVE_SKITTER_SMACK,Skitter Smack,Bug,Physical,70,10
+MOVE_BURNING_JEALOUSY,Burning Jealousy,Fire,Special,70,5
+MOVE_LASH_OUT,Lash Out,Dark,Physical,75,5
+MOVE_POLTERGEIST,Poltergeist,Ghost,Physical,110,5
+MOVE_CORROSIVE_GAS,Corrosive Gas,Poison,Status,0,40
+MOVE_COACHING,Coaching,Fighting,Status,0,10
+MOVE_FLIP_TURN,Flip Turn,Water,Physical,60,20
+MOVE_TRIPLE_AXEL,Triple Axel,Ice,Physical,20,10
+MOVE_DUAL_WINGBEAT,Dual Wingbeat,Flying,Physical,40,10
+MOVE_SCORCHING_SANDS,Scorching Sands,Ground,Special,70,10
+MOVE_JUNGLE_HEALING,Jungle Healing,Grass,Status,0,5
+MOVE_WICKED_BLOW,Wicked Blow,Dark,Physical,75,5
+MOVE_SURGING_STRIKES,Surging Strikes,Water,Physical,25,5
+MOVE_THUNDER_CAGE,Thunder Cage,Electric,Special,80,15
+MOVE_DRAGON_ENERGY,Dragon Energy,Dragon,Special,150,5
+MOVE_FREEZING_GLARE,Freezing Glare,Psychic,Special,90,10
+MOVE_FIERY_WRATH,Fiery Wrath,Dark,Special,90,10
+MOVE_THUNDEROUS_KICK,Thunderous Kick,Fighting,Physical,90,10
+MOVE_GLACIAL_LANCE,Glacial Lance,Ice,Physical,120,5
+MOVE_ASTRAL_BARRAGE,Astral Barrage,Ghost,Special,120,5
+MOVE_EERIE_SPELL,Eerie Spell,Psychic,Special,80,5
+MOVE_DIRE_CLAW,Dire Claw,Poison,Physical,80,15
+MOVE_PSYSHIELD_BASH,Psyshield Bash,Psychic,Physical,70,10
+MOVE_POWER_SHIFT,Power Shift,Normal,Status,0,10
+MOVE_STONE_AXE,Stone Axe,Rock,Physical,65,15
+MOVE_SPRINGTIDE_STORM,Springtide Storm,Fairy,Special,100,10
+MOVE_MYSTICAL_POWER,Mystical Power,Psychic,Special,70,10
+MOVE_RAGING_FURY,Raging Fury,Fire,Physical,120,10
+MOVE_WAVE_CRASH,Wave Crash,Water,Physical,120,15
+MOVE_CHLOROBLAST,Chloroblast,Grass,Special,120,15
+MOVE_MOUNTAIN_GALE,Mountain Gale,Ice,Physical,120,5
+MOVE_VICTORY_DANCE,Victory Dance,Fighting,Status,0,20
+MOVE_HEADLONG_RUSH,Headlong Rush,Ground,Physical,120,5
+MOVE_BARB_BARRAGE,Barb Barrage,Poison,Physical,60,15
+MOVE_ESPER_WING,Esper Wing,Psychic,Special,80,10
+MOVE_BITTER_MALICE,Bitter Malice,Ghost,Special,60,15
+MOVE_SHELTER,Shelter,Steel,Status,0,10
+MOVE_TRIPLE_ARROWS,Triple Arrows,Fighting,Physical,90,15
+MOVE_INFERNAL_PARADE,Infernal Parade,Ghost,Special,60,15
+MOVE_CEASELESS_EDGE,Ceaseless Edge,Dark,Physical,65,15
+MOVE_BLEAKWIND_STORM,Bleakwind Storm,Flying,Special,100,10
+MOVE_WILDBOLT_STORM,Wildbolt Storm,Electric,Special,100,10
+MOVE_SANDSEAR_STORM,Sandsear Storm,Ground,Special,100,10
+MOVE_LUNAR_BLESSING,Lunar Blessing,Psychic,Status,0,5
+MOVE_TAKE_HEART,Take Heart,Fairy,Status,0,5
+MOVE_TERA_BLAST,Tera Blast,Normal,Special,80,10
+MOVE_SILK_TRAP,Silk Trap,Bug,Status,0,5
+MOVE_AXE_KICK,Axe Kick,Fighting,Physical,120,10
+MOVE_LAST_RESPECTS,Last Respects,Ghost,Physical,50,10
+MOVE_LUMINA_CRASH,Lumina Crash,Psychic,Special,80,10
+MOVE_ORDER_UP,Order Up,Dragon,Physical,80,10
+MOVE_JET_PUNCH,Jet Punch,Water,Physical,60,15
+MOVE_SPICY_EXTRACT,Spicy Extract,Grass,Status,0,15
+MOVE_SPIN_OUT,Spin Out,Steel,Physical,110,5
+MOVE_POPULATION_BOMB,Population Bomb,Normal,Physical,20,10
+MOVE_ICE_SPINNER,Ice Spinner,Ice,Physical,80,15
+MOVE_GLAIVE_RUSH,Glaive Rush,Dragon,Physical,120,10
+MOVE_REVIVAL_BLESSING,Revival Blessing,Normal,Status,0,1
+MOVE_SALT_CURE,Salt Cure,Rock,Physical,40,15
+MOVE_TRIPLE_DIVE,Triple Dive,Water,Physical,40,10
+MOVE_MORTAL_SPIN,Mortal Spin,Poison,Physical,30,15
+MOVE_DOODLE,Doodle,Normal,Status,0,10
+MOVE_FILLET_AWAY,Fillet Away,Normal,Status,0,10
+MOVE_KOWTOW_CLEAVE,Kowtow Cleave,Dark,Physical,85,10
+MOVE_FLOWER_TRICK,Flower Trick,Grass,Physical,70,10
+MOVE_TORCH_SONG,Torch Song,Fire,Special,80,10
+MOVE_AQUA_STEP,Aqua Step,Water,Physical,80,10
+MOVE_RAGING_BULL,Raging Bull,Normal,Physical,90,10
+MOVE_MAKE_IT_RAIN,Make It Rain,Steel,Special,120,5
+MOVE_RUINATION,Ruination,Dark,Special,1,10
+MOVE_COLLISION_COURSE,Collision Course,Fighting,Physical,100,5
+MOVE_ELECTRO_DRIFT,Electro Drift,Electric,Special,100,5
+MOVE_SHED_TAIL,Shed Tail,Normal,Status,0,10
+MOVE_CHILLY_RECEPTION,Chilly Reception,Ice,Status,0,10
+MOVE_TIDY_UP,Tidy Up,Normal,Status,0,10
+MOVE_SNOWSCAPE,Snowscape,Ice,Status,0,10
+MOVE_POUNCE,Pounce,Bug,Physical,60,10
+MOVE_TRAILBLAZE,Trailblaze,Grass,Physical,50,20
+MOVE_CHILLING_WATER,Chilling Water,Water,Special,50,20
+MOVE_HYPER_DRILL,Hyper Drill,Normal,Physical,100,10
+MOVE_TWIN_BEAM,Twin Beam,Psychic,Special,50,10
+MOVE_RAGE_FIST,Rage Fist,Ghost,Physical,50,10
+MOVE_ARMOR_CANNON,Armor Cannon,Fire,Special,120,5
+MOVE_BITTER_BLADE,Bitter Blade,Fire,Physical,90,10
+MOVE_DOUBLE_SHOCK,Double Shock,Electric,Physical,120,5
+MOVE_GIGATON_HAMMER,Gigaton Hammer,Steel,Physical,160,5
+MOVE_COMEUPPANCE,Comeuppance,Dark,Physical,1,10
+MOVE_AQUA_CUTTER,Aqua Cutter,Water,Physical,70,10
+MOVE_BLAZING_TORQUE,Blazing Torque,Fire,Physical,80,10
+MOVE_WICKED_TORQUE,Wicked Torque,Dark,Physical,80,10
+MOVE_NOXIOUS_TORQUE,Noxious Torque,Poison,Physical,100,10
+MOVE_COMBAT_TORQUE,Combat Torque,Fighting,Physical,100,10
+MOVE_MAGICAL_TORQUE,Magical Torque,Fairy,Physical,100,10
+MOVE_PSYBLADE,Psyblade,Psychic,Physical,80,15
+MOVE_HYDRO_STEAM,Hydro Steam,Water,Special,80,15
+MOVE_BLOOD_MOON,Blood Moon,Normal,Special,140,5
+MOVE_MATCHA_GOTCHA,Matcha Gotcha,Grass,Special,80,5
+MOVE_SYRUP_BOMB,Syrup Bomb,Grass,Special,60,10
+MOVE_IVY_CUDGEL,Ivy Cudgel,Grass,Physical,100,10
+MOVE_ELECTRO_SHOT,Electro Shot,Electric,Special,130,10
+MOVE_TERA_STARSTORM,Tera Starstorm,Normal,Special,120,5
+MOVE_FICKLE_BEAM,Fickle Beam,Dragon,Special,80,10
+MOVE_BURNING_BULWARK,Burning Bulwark,Fire,Status,0,10
+MOVE_THUNDERCLAP,Thunderclap,Electric,Special,70,5
+MOVE_MIGHTY_CLEAVE,Mighty Cleave,Rock,Physical,95,10
+MOVE_TACHYON_CUTTER,Tachyon Cutter,Steel,Special,50,10
+MOVE_HARD_PRESS,Hard Press,Steel,Physical,100,10
+MOVE_DRAGON_CHEER,Dragon Cheer,Dragon,Status,0,10
+MOVE_ALLURING_VOICE,Alluring Voice,Fairy,Special,80,10
+MOVE_TEMPER_FLARE,Temper Flare,Fire,Physical,75,10
+MOVE_SUPERCELL_SLAM,Supercell Slam,Electric,Physical,100,15
+MOVE_PSYCHIC_NOISE,Psychic Noise,Psychic,Special,75,10
+MOVE_UPPER_HAND,Upper Hand,Fighting,Physical,65,10
+MOVE_MALIGNANT_CHAIN,Malignant Chain,Poison,Special,100,15

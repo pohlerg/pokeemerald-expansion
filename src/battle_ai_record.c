@@ -34,6 +34,16 @@ void RecordKnownMove(enum BattlerId battler, enum Move move)
     }
 }
 
+// The AI remembers moves by slot, so this keeps it correct when the player rearranges moves in battle.
+void SwapRecordedMoves(enum BattlerId battler, u32 slot1, u32 slot2)
+{
+    struct AiPartyMon *aiMon = GetRecordedPartyMonData(battler);
+    u32 temp;
+
+    SWAP(gBattleHistory->usedMoves[battler][slot1], gBattleHistory->usedMoves[battler][slot2], temp);
+    SWAP(aiMon->moves[slot1], aiMon->moves[slot2], temp);
+}
+
 void RecordAllMoves(enum BattlerId battler)
 {
     memcpy(GetRecordedPartyMonData(battler)->moves, gBattleMons[battler].moves, MAX_MON_MOVES * sizeof(u16));

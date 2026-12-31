@@ -1,0 +1,19 @@
+Gold (player character) sprites
+===============================
+
+Source: Emerald Rogue by Pokabbie, github.com/Pokabbie/pokeemerald-rogue
+Branch "vanilla", commit 5ccb74cf1ef2c0349dfa5d70883b030bbc9ff803
+There the character is called "ethan".
+
+No licence or terms of use are stated in that project, and it does not say who
+drew the sprites. Ask before releasing this hack publicly.
+
+Taken from there: walking, running, mach_bike, surfing, and the battle pictures
+graphics/trainers/front_pics/gold.png and graphics/trainers/back_pics/gold.png.
+
+Changed for this project, by putting Gold's head on another character's pose:
+- fishing, field_move: poses of Red (as found in Emerald Rogue)
+- acro_bike (tricks), watering, decorating: recolored poses of Brendan
+
+Made for this project from Gold's head:
+- graphics/pokenav/region_map/gold_icon.png

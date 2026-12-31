@@ -298,3 +298,12 @@ Route118_Text_RouteSign119:
 	.string "ROUTE 118\n"
 	.string "{UP_ARROW} ROUTE 119$"
 
+Route118_EventScript_LockdownGuard::
+	msgbox Route118_Text_Lockdown, MSGBOX_NPC
+	end
+
+Route118_Text_Lockdown:
+	.string "The east road is shut. TEAM AQUA's\n"
+	.string "boats were seen in the bay.\p"
+	.string "We open it when a TRAINER beats\n"
+	.string "both Wattson and Roxanne.$"

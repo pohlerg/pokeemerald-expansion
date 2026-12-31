@@ -1,6 +1,5 @@
 Route103_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, Route103_OnTransition
-	map_script MAP_SCRIPT_ON_LOAD, Route103_OnLoad
 	.byte 0
 
 Route103_OnTransition:
@@ -9,194 +8,19 @@ Route103_OnTransition:
 	call Route103_EventScript_UpdateBridgeRival
 	end
 
-@ The boss rival only waits on the bridge between the first rival battle and being beaten
+@ The boss rival waits on the bridge from the visit to Birch's lab until being beaten
 Route103_EventScript_UpdateBridgeRival::
 	setflag FLAG_HIDE_ROUTE_103_BRIDGE_RIVAL
 	goto_if_unset FLAG_DEFEATED_RIVAL_ROUTE103, Common_EventScript_NopReturn
-	goto_if_eq VAR_ROUTE103_BRIDGE_STATE, 2, Common_EventScript_NopReturn
+	goto_if_eq VAR_ROUTE103_BRIDGE_STATE, 2, Route103_EventScript_BridgeRivalAlreadyBeaten
 	setvar VAR_ROUTE103_BRIDGE_STATE, 1
 	clearflag FLAG_HIDE_ROUTE_103_BRIDGE_RIVAL
 	return
 
-Route103_OnLoad:
-	call_if_set FLAG_SYS_GAME_CLEAR, Route103_EventScript_OpenAlteringCave
-	end
-
-Route103_EventScript_OpenAlteringCave::
-	setmetatile 45, 5, METATILE_General_CaveEntrance_Top, TRUE
-	setmetatile 45, 6, METATILE_General_CaveEntrance_Bottom, FALSE
+@ Saves from before the level cap existed can have the boss beaten without the flag
+Route103_EventScript_BridgeRivalAlreadyBeaten::
+	setflag FLAG_BEAT_ROUTE_103_BRIDGE_RIVAL
 	return
-
-Route103_EventScript_Rival::
-	lockall
-	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, Route103_EventScript_RivalMay
-	goto_if_eq VAR_RESULT, FEMALE, Route103_EventScript_RivalBrendan
-	end
-
-Route103_EventScript_RivalMay::
-	msgbox Route103_Text_MayRoute103Pokemon, MSGBOX_DEFAULT
-	closemessage
-	playbgm MUS_ENCOUNTER_MAY, TRUE
-	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_FacePlayer
-	waitmovement 0
-	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_ExclamationMark
-	waitmovement 0
-	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_Delay48
-	waitmovement 0
-	msgbox Route103_Text_MayLetsBattle, MSGBOX_DEFAULT
-	switch VAR_STARTER_MON
-	case 0, Route103_EventScript_StartMayBattleTreecko
-	case 1, Route103_EventScript_StartMayBattleTorchic
-	case 2, Route103_EventScript_StartMayBattleMudkip
-	end
-
-Route103_EventScript_RivalBrendan::
-	msgbox Route103_Text_BrendanRoute103Pokemon, MSGBOX_DEFAULT
-	closemessage
-	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
-	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_FacePlayer
-	waitmovement 0
-	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_ExclamationMark
-	waitmovement 0
-	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_Delay48
-	waitmovement 0
-	msgbox Route103_Text_BrendanLetsBattle, MSGBOX_DEFAULT
-	switch VAR_STARTER_MON
-	case 0, Route103_EventScript_StartBrendanBattleTreecko
-	case 1, Route103_EventScript_StartBrendanBattleTorchic
-	case 2, Route103_EventScript_StartBrendanBattleMudkip
-	end
-
-Route103_EventScript_StartMayBattleTreecko::
-	trainerbattle_no_intro TRAINER_MAY_ROUTE_103_TREECKO, Route103_Text_MayDefeated
-	goto Route103_EventScript_AfterMayBattle
-	end
-
-Route103_EventScript_StartMayBattleTorchic::
-	trainerbattle_no_intro TRAINER_MAY_ROUTE_103_TORCHIC, Route103_Text_MayDefeated
-	goto Route103_EventScript_AfterMayBattle
-	end
-
-Route103_EventScript_StartMayBattleMudkip::
-	trainerbattle_no_intro TRAINER_MAY_ROUTE_103_MUDKIP, Route103_Text_MayDefeated
-	goto Route103_EventScript_AfterMayBattle
-	end
-
-Route103_EventScript_StartBrendanBattleTreecko::
-	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_103_TREECKO, Route103_Text_BrendanDefeated
-	goto Route103_EventScript_AfterBrendanBattle
-	end
-
-Route103_EventScript_StartBrendanBattleTorchic::
-	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_103_TORCHIC, Route103_Text_BrendanDefeated
-	goto Route103_EventScript_AfterBrendanBattle
-	end
-
-Route103_EventScript_StartBrendanBattleMudkip::
-	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_103_MUDKIP, Route103_Text_BrendanDefeated
-	goto Route103_EventScript_AfterBrendanBattle
-	end
-
-Route103_EventScript_AfterMayBattle::
-	msgbox Route103_Text_MayTimeToHeadBack, MSGBOX_DEFAULT
-	goto Route103_EventScript_RivalExit
-	end
-
-Route103_EventScript_AfterBrendanBattle::
-	msgbox Route103_Text_BrendanTimeToHeadBack, MSGBOX_DEFAULT
-	goto Route103_EventScript_RivalExit
-	end
-
-Route103_EventScript_RivalExit::
-	closemessage
-	switch VAR_FACING
-	case DIR_SOUTH, Route103_EventScript_RivalExitFacingSouth
-	case DIR_NORTH, Route103_EventScript_RivalExitFacingNorth
-	case DIR_WEST, Route103_EventScript_RivalExitFacingEastOrWest
-	case DIR_EAST, Route103_EventScript_RivalExitFacingEastOrWest
-	end
-
-Route103_EventScript_RivalExitFacingNorth::
-	applymovement LOCALID_PLAYER, Route103_Movement_WatchRivalExitFacingNorth
-	applymovement LOCALID_ROUTE103_RIVAL, Route103_Movement_RivalExitFacingNorth1
-	waitmovement 0
-	playse SE_LEDGE
-	applymovement LOCALID_ROUTE103_RIVAL, Route103_Movement_RivalExitFacingNorth2
-	waitmovement 0
-	goto Route103_EventScript_RivalEnd
-	end
-
-Route103_EventScript_RivalExitFacingEastOrWest::
-	applymovement LOCALID_PLAYER, Route103_Movement_WatchRivalExitFacingEastOrWest
-	applymovement LOCALID_ROUTE103_RIVAL, Route103_Movement_RivalExit1
-	waitmovement 0
-	playse SE_LEDGE
-	applymovement LOCALID_ROUTE103_RIVAL, Route103_Movement_RivalExit2
-	waitmovement 0
-	goto Route103_EventScript_RivalEnd
-	end
-
-Route103_EventScript_RivalExitFacingSouth::
-	applymovement LOCALID_ROUTE103_RIVAL, Route103_Movement_RivalExit1
-	waitmovement 0
-	playse SE_LEDGE
-	applymovement LOCALID_ROUTE103_RIVAL, Route103_Movement_RivalExit2
-	waitmovement 0
-	goto Route103_EventScript_RivalEnd
-	end
-
-Route103_EventScript_RivalEnd::
-	removeobject LOCALID_ROUTE103_RIVAL
-	setvar VAR_BIRCH_LAB_STATE, 4
-	clearflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL
-	setflag FLAG_DEFEATED_RIVAL_ROUTE103
-	call Route103_EventScript_UpdateBridgeRival
-	setvar VAR_OLDALE_RIVAL_STATE, 1
-	clearflag FLAG_HIDE_OLDALE_TOWN_RIVAL
-	savebgm MUS_DUMMY
-	fadedefaultbgm
-	releaseall
-	end
-
-Route103_Movement_RivalExitFacingNorth1:
-	walk_left
-	walk_down
-	step_end
-
-Route103_Movement_RivalExitFacingNorth2:
-	jump_2_down
-	delay_16
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	step_end
-
-Route103_Movement_WatchRivalExitFacingNorth:
-	delay_16
-	delay_4
-	walk_in_place_faster_left
-	delay_16
-	walk_in_place_faster_down
-	step_end
-
-Route103_Movement_RivalExit1:
-	walk_down
-	step_end
-
-Route103_Movement_RivalExit2:
-	jump_2_down
-	delay_16
-	walk_down
-	walk_down
-	walk_down
-	step_end
-
-Route103_Movement_WatchRivalExitFacingEastOrWest:
-	delay_16
-	walk_in_place_faster_down
-	step_end
 
 @ Boss battle on the bridge
 Route103_EventScript_BridgeRivalTriggerTop::
@@ -313,11 +137,24 @@ Route103_EventScript_BridgeRivalBrendanAfter::
 	end
 
 Route103_EventScript_BridgeRivalExit::
+	msgbox Route103_Text_CarePackageIntro, MSGBOX_DEFAULT
+	callnative GiveCarePackage
+	playfanfare MUS_OBTAIN_ITEM
+	message Route103_Text_ReceivedCarePackage
+	waitmessage
+	waitfanfare
+	waitbuttonpress
+	msgbox Route103_Text_CarePackageContents, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_ROUTE103_BRIDGE_RIVAL, Route103_Movement_BridgeRivalExit
 	waitmovement 0
 	removeobject LOCALID_ROUTE103_BRIDGE_RIVAL
 	setvar VAR_ROUTE103_BRIDGE_STATE, 2
+	setflag FLAG_BEAT_ROUTE_103_BRIDGE_RIVAL
+	playfanfare MUS_LEVEL_UP
+	msgbox Route103_Text_LevelCapRaised, MSGBOX_DEFAULT
+	waitfanfare
+	closemessage
 	savebgm MUS_DUMMY
 	fadedefaultbgm
 	releaseall
@@ -458,58 +295,6 @@ Route103_EventScript_Isabelle::
 	msgbox Route103_Text_IsabellePostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route103_Text_MayRoute103Pokemon:
-	.string "May: Let's see… The POKéMON found\n"
-	.string "on ROUTE 103 include…$"
-
-Route103_Text_MayLetsBattle:
-	.string "Oh, hi, {PLAYER}{KUN}!\p"
-	.string "…Oh, I see, my dad gave you\n"
-	.string "a POKéMON as a gift.\p"
-	.string "Since we're here, let's have a quick\n"
-	.string "battle!\p"
-	.string "I'll give you a taste of what being\n"
-	.string "a TRAINER is like.$"
-
-Route103_Text_MayDefeated:
-	.string "Wow! That's great!\n"
-	.string "{PLAYER}{KUN}, you're pretty good!$"
-
-Route103_Text_MayTimeToHeadBack:
-	.string "May: I think I know why my dad has\n"
-	.string "an eye out for you now.\p"
-	.string "I mean, you just got that POKéMON,\n"
-	.string "but it already likes you.\p"
-	.string "You might be able to befriend any\n"
-	.string "kind of POKéMON easily.\p"
-	.string "Well, it's time to head back to\n"
-	.string "the LAB.$"
-
-Route103_Text_BrendanRoute103Pokemon:
-	.string "Brendan: Okay, so it's this one and\n"
-	.string "that one that live on ROUTE 103…$"
-
-Route103_Text_BrendanLetsBattle:
-	.string "Hey, it's {PLAYER}!\p"
-	.string "…Oh, yeah, Dad gave you a POKéMON.\p"
-	.string "Since we're here, how about a little\n"
-	.string "battle?\p"
-	.string "I'll teach you what being a TRAINER's\n"
-	.string "about!$"
-
-Route103_Text_BrendanDefeated:
-	.string "Huh, {PLAYER}, you're not too shabby.$"
-
-Route103_Text_BrendanTimeToHeadBack:
-	.string "Brendan: I think I get it.\n"
-	.string "I think I know why my dad has his eye\l"
-	.string "out for you now.\p"
-	.string "Look, your POKéMON already likes you,\n"
-	.string "even though you just got it.\p"
-	.string "{PLAYER}, I get the feeling that you\n"
-	.string "could befriend any POKéMON with ease.\p"
-	.string "We should head back to the LAB.$"
-
 Route103_Text_ShouldHaveBroughtPotion:
 	.string "My POKéMON is staggeringly tired…\n"
 	.string "I should have brought a POTION…$"
@@ -533,8 +318,7 @@ Route103_Text_BridgeMayIntro:
 Route103_Text_BridgeMayAfter:
 	.string "May: Okay, you win.\p"
 	.string "The road ahead gets tougher,\n"
-	.string "so keep training.\p"
-	.string "See you out there!$"
+	.string "so keep training.$"
 
 Route103_Text_BridgeBrendanIntro:
 	.string "Brendan: There you are, {PLAYER}!\p"
@@ -546,9 +330,194 @@ Route103_Text_BridgeBrendanIntro:
 Route103_Text_BridgeBrendanAfter:
 	.string "Brendan: Okay, you win.\p"
 	.string "The road ahead gets tougher,\n"
-	.string "so keep training.\p"
-	.string "See you out there!$"
+	.string "so keep training.$"
 
 Route103_Text_BridgeRivalDefeated:
 	.string "No way…\n"
 	.string "You've gotten even stronger!$"
+
+Route103_EventScript_Finch::
+	trainerbattle_single TRAINER_FINCH_ROUTE_103, Route103_Text_FinchIntro, Route103_Text_FinchDefeat
+	msgbox Route103_Text_FinchPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route103_Text_FinchIntro:
+	.string "The early bird gets the worm!\n"
+	.string "Mine found one in an apple.$"
+
+Route103_Text_FinchDefeat:
+	.string "Up too early…$"
+
+Route103_Text_FinchPostBattle:
+	.string "That apple is a DRAGON, you know.\n"
+	.string "Look closely before you bite!$"
+
+Route103_EventScript_Mike::
+	trainerbattle_single TRAINER_MIKE_ROUTE_103, Route103_Text_MikeIntro, Route103_Text_MikeDefeat
+	msgbox Route103_Text_MikePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route103_Text_MikeIntro:
+	.string "Fuel, gears, engine!\n"
+	.string "I'm building a car out of POKéMON!$"
+
+Route103_Text_MikeDefeat:
+	.string "It broke down…$"
+
+Route103_Text_MikePostBattle:
+	.string "Someone is waiting further along\n"
+	.string "the bridge. They look strong!$"
+
+Route103_EventScript_Kenji::
+	trainerbattle_single TRAINER_KENJI_ROUTE_103, Route103_Text_KenjiIntro, Route103_Text_KenjiDefeat
+	msgbox Route103_Text_KenjiPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route103_Text_KenjiIntro:
+	.string "You see me? Then my hiding\n"
+	.string "was only a test!$"
+
+Route103_Text_KenjiDefeat:
+	.string "Vanishing… any second now…$"
+
+Route103_Text_KenjiPostBattle:
+	.string "A true ninja strikes first.\n"
+	.string "FAKE OUT is the way!$"
+
+Route103_EventScript_BridgeLotad::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_LOTAD, CRY_MODE_NORMAL
+	msgbox Route103_Text_BridgeLotad, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Route103_EventScript_SuperRodFisherman::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_SUPER_ROD, Route103_EventScript_SuperRodFishermanAfter
+	msgbox Route103_Text_TakeSuperRod, MSGBOX_DEFAULT
+	giveitem ITEM_SUPER_ROD
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_SUPER_ROD
+Route103_EventScript_SuperRodFishermanAfter::
+	msgbox Route103_Text_SuperRodAdvice, MSGBOX_DEFAULT
+	release
+	end
+
+Route103_Text_BridgeLotad:
+	.string "LOTAD: Lo… tad…\p"
+	.string "The LOTAD are napping across the\n"
+	.string "bridge. They won't budge.\p"
+	.string "Something near PETALBURG WOODS must\n"
+	.string "have scared them here.$"
+
+Route103_Text_TakeSuperRod:
+	.string "The bridge is packed with LOTAD, so\n"
+	.string "I'm just fishing here instead.\p"
+	.string "I have a spare rod. Take it!$"
+
+Route103_Text_SuperRodAdvice:
+	.string "Face the water and use the rod.\n"
+	.string "You'll get a bite every time!\p"
+	.string "The spot just south of the bridge\n"
+	.string "is a good one.$"
+
+Route103_Text_LevelCapRaised:
+	.string "Your POKéMON can now grow\n"
+	.string "up to Lv. 12!$"
+
+Route103_Text_CarePackageIntro:
+	.string "Oh, and Dad and I packed something\n"
+	.string "for you. It's really heavy!$"
+
+Route103_Text_ReceivedCarePackage:
+	.string "{PLAYER} received\n"
+	.string "the CARE PACKAGE!$"
+
+Route103_Text_CarePackageContents:
+	.string "It's full of BERRIES, plus four items\n"
+	.string "that power up your POKéMON's moves!\p"
+	.string "See you out there!$"
+
+@ Nico and Skye wait at the end of the tree maze
+Route103_EventScript_MazePair::
+	lockall
+	applymovement VAR_LAST_TALKED, Common_Movement_FacePlayer
+	waitmovement 0
+	goto_if_set FLAG_RECEIVED_ROUTE_103_MAZE_RARE_CANDY, Route103_EventScript_MazePairAfter
+	goto_if_defeated TRAINER_NICO_ROUTE_103, Route103_EventScript_MazePairPrize
+	msgbox Route103_Text_MazePairAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route103_EventScript_MazePairDeclined
+	special HasEnoughMonsForDoubleBattle
+	goto_if_ne VAR_RESULT, PLAYER_HAS_TWO_USABLE_MONS, Route103_EventScript_MazePairNeedTwoMons
+	closemessage
+	playbgm MUS_ENCOUNTER_COOL, FALSE
+	trainerbattle_two_trainers TRAINER_NICO_ROUTE_103, Route103_Text_NicoDefeat, TRAINER_SKYE_ROUTE_103, Route103_Text_SkyeDefeat
+Route103_EventScript_MazePairPrize::
+	msgbox Route103_Text_MazePairPrize, MSGBOX_DEFAULT
+	call_if_unset FLAG_RECEIVED_TM_ICY_WIND, Route103_EventScript_MazePairGiveTM
+	goto_if_unset FLAG_RECEIVED_TM_ICY_WIND, Route103_EventScript_MazePairBagFull
+	giveitem ITEM_RARE_CANDY
+	goto_if_eq VAR_RESULT, FALSE, Route103_EventScript_MazePairBagFull
+	setflag FLAG_RECEIVED_ROUTE_103_MAZE_RARE_CANDY
+Route103_EventScript_MazePairAfter::
+	msgbox Route103_Text_MazePairAfter, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+Route103_EventScript_MazePairGiveTM::
+	giveitem ITEM_TM_ICY_WIND
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+	setflag FLAG_RECEIVED_TM_ICY_WIND
+	return
+
+Route103_EventScript_MazePairBagFull::
+	msgbox gText_TooBadBagIsFull, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+Route103_EventScript_MazePairDeclined::
+	msgbox Route103_Text_MazePairDeclined, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+Route103_EventScript_MazePairNeedTwoMons::
+	msgbox Route103_Text_MazePairNeedTwoMons, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+Route103_Text_MazePairAsk:
+	.string "Nico: You made it to the end!\p"
+	.string "Skye: Out here, every day is a\n"
+	.string "snow day. We fight side by side, and we\l"
+	.string "don't hold back.\p"
+	.string "Are you ready?$"
+
+Route103_Text_MazePairDeclined:
+	.string "Skye: Smart. Get ready first.$"
+
+Route103_Text_MazePairNeedTwoMons:
+	.string "Nico: We battle two on two. Come back\n"
+	.string "with two POKéMON that can fight.$"
+
+Route103_Text_NicoDefeat:
+	.string "Wiped out!$"
+
+Route103_Text_SkyeDefeat:
+	.string "Our snow melted…$"
+
+Route103_Text_MazePairPrize:
+	.string "Nico: Nobody has beaten us before!\n"
+	.string "These are for you.$"
+
+Route103_Text_MazePairAfter:
+	.string "Skye: ICY WIND always lowers\n"
+	.string "the foe's Speed.\p"
+	.string "Nico: It hits both foes, too!$"

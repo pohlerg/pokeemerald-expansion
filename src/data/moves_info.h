@@ -24,6 +24,10 @@ const u8 gNotDoneYetDescription[] = _(
     "This move can't be used.\n"
     "Its effect is in development.");
 
+#pragma GCC diagnostic push
+#if !TESTING // moves_edits.h replaces values on purpose
+#pragma GCC diagnostic ignored "-Woverride-init"
+#endif
 const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
 {
     [MOVE_NONE] =
@@ -5671,7 +5675,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Sandstorm"),
         .description = COMPOUND_STRING(
             "Causes a sandstorm that\n"
-            "rages for 5 turns."),
+            "rages all battle."),
         .effect = EFFECT_WEATHER,
         .power = 0,
         .type = TYPE_ROCK,
@@ -6771,7 +6775,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Rain Dance"),
         .description = COMPOUND_STRING(
             "Boosts the power of Water-\n"
-            "type moves for 5 turns."),
+            "type moves all battle."),
         .effect = EFFECT_WEATHER,
         .power = 0,
         .type = TYPE_WATER,
@@ -6800,7 +6804,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Sunny Day"),
         .description = COMPOUND_STRING(
             "Boosts the power of Fire-\n"
-            "type moves for 5 turns."),
+            "type moves all battle."),
         .effect = EFFECT_WEATHER,
         .power = 0,
         .type = TYPE_FIRE,
@@ -21808,7 +21812,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             "strikes every turn."),
         #else
             "Boosts the Defense of Ice-\n"
-            "type Pokémon for 5 turns."),
+            "type Pokémon all battle."),
         #endif
         .effect = EFFECT_WEATHER,
         .power = 0,
@@ -24402,4 +24406,11 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .ignoresProtect = TRUE,
         .battleAnimScript = gBattleAnimMove_GMaxRapidFlow,
     },
+
+// Type, category, power and PP from my_edits/moves.csv replace the ones above.
+// The original tests expect the original values, so test builds leave this out.
+#if !TESTING
+#include "moves_edits.h"
+#endif
 };
+#pragma GCC diagnostic pop

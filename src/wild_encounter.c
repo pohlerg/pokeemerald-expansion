@@ -1,5 +1,6 @@
 #include "global.h"
 #include "battle_setup.h"
+#include "caps.h"
 #include "battle_pike.h"
 #include "battle_pyramid.h"
 #include "event_data.h"
@@ -36,6 +37,7 @@
 
 extern const u8 EventScript_SprayWoreOff[];
 
+#define NUM_OLDALE_TOWN_TABLES 2
 #define MAX_ENCOUNTER_RATE 2880
 
 #define NUM_FEEBAS_SPOTS 6
@@ -371,7 +373,7 @@ static u32 ChooseWildMonIndex_Fishing(u8 rod)
     return wildMonIndex;
 }
 
-u8 ChooseWildMonLevel(const struct WildPokemon *wildPokemon, u8 wildMonIndex, enum WildPokemonArea area)
+static u8 ChooseUncappedWildMonLevel(const struct WildPokemon *wildPokemon, u8 wildMonIndex, enum WildPokemonArea area)
 {
     u8 min;
     u8 max;
@@ -420,6 +422,12 @@ u8 ChooseWildMonLevel(const struct WildPokemon *wildPokemon, u8 wildMonIndex, en
     }
 }
 
+// Wild Pokémon stay a few levels below the level cap
+u8 ChooseWildMonLevel(const struct WildPokemon *wildPokemon, u8 wildMonIndex, enum WildPokemonArea area)
+{
+    return min(ChooseUncappedWildMonLevel(wildPokemon, wildMonIndex, area), GetWildLevelCap());
+}
+
 u16 GetCurrentMapWildMonHeaderId(void)
 {
     u16 i;
@@ -441,6 +449,12 @@ u16 GetCurrentMapWildMonHeaderId(void)
                     alteringCaveId = 0;
 
                 i += alteringCaveId;
+            }
+            // Oldale Town's grass has 18 baby Pokémon but a list only fits 12, so it has two lists and picks one each time
+            else if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_OLDALE_TOWN) &&
+                     gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_OLDALE_TOWN))
+            {
+                i += Random() % NUM_OLDALE_TOWN_TABLES;
             }
 
             return i;
@@ -660,6 +674,10 @@ bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
     struct Roamer *roamer;
 
     if (sWildEncountersDisabled == TRUE)
+        return FALSE;
+
+    // Littleroot Town has grass the player can reach before choosing a starter
+    if (!FlagGet(FLAG_SYS_POKEMON_GET))
         return FALSE;
 
     headerId = GetCurrentMapWildMonHeaderId();

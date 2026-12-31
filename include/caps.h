@@ -18,7 +18,10 @@
 #error "Invalid choice for B_EV_CAP_TYPE, must be one of [EV_CAP_NONE, EV_CAP_FLAG_LIST, EV_CAP_VARIABLE, EV_CAP_NO_GAIN]"
 #endif
 
+u32 GetLevelCapFromFlags(void);
 u32 GetCurrentLevelCap(void);
+u32 GetWildLevelCap(void);
+u32 GetCandyLevelCap(u32 item, u32 levelCap);
 u32 GetSoftLevelCapExpValue(u32 level, u32 expValue);
 u32 GetCurrentEVCap(void);
 

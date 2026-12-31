@@ -25,16 +25,19 @@ VerdanturfTown_EventScript_TwinTunnelOpen::
 	end
 
 VerdanturfTown_EventScript_Man::
+	goto_if_unset FLAG_CLEARED_VERDANTURF, VerdanturfTown_EventScript_ManScared
 	msgbox VerdanturfTown_Text_AirCleanHere, MSGBOX_NPC
 	end
 
 VerdanturfTown_EventScript_Camper::
+	goto_if_unset FLAG_CLEARED_VERDANTURF, VerdanturfTown_EventScript_CamperScared
 	msgbox VerdanturfTown_Text_MakeBattleTentDebut, MSGBOX_NPC
 	end
 
 VerdanturfTown_EventScript_Boy::
 	lock
 	faceplayer
+	goto_if_unset FLAG_CLEARED_VERDANTURF, VerdanturfTown_EventScript_BoyScared
 	goto_if_set FLAG_RUSTURF_TUNNEL_OPENED, VerdanturfTown_EventScript_BoyTunnelOpen
 	msgbox VerdanturfTown_Text_GuyTryingToBustThroughCave, MSGBOX_DEFAULT
 	release
@@ -123,3 +126,120 @@ VerdanturfTown_Text_RusturfTunnelSign:
 	.string "“The tunnel project has been\n"
 	.string "canceled.”$"
 
+VerdanturfTown_EventScript_ManScared::
+	msgbox VerdanturfTown_Text_ManScared, MSGBOX_NPC
+	end
+
+VerdanturfTown_EventScript_CamperScared::
+	msgbox VerdanturfTown_Text_CamperScared, MSGBOX_NPC
+	end
+
+VerdanturfTown_EventScript_BoyScared::
+	msgbox VerdanturfTown_Text_BoyScared, MSGBOX_DEFAULT
+	release
+	end
+
+VerdanturfTown_EventScript_MagmaGrunt2::
+	msgbox VerdanturfTown_Text_MagmaGrunt2, MSGBOX_NPC
+	end
+
+VerdanturfTown_EventScript_MagmaGrunt3::
+	msgbox VerdanturfTown_Text_MagmaGrunt3, MSGBOX_NPC
+	end
+
+@ Admin Tabitha and a grunt stand in the only gap in front of Rusturf Tunnel
+VerdanturfTown_EventScript_Tabitha::
+	lockall
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	playbgm MUS_ENCOUNTER_MAGMA, FALSE
+	msgbox VerdanturfTown_Text_TabithaIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VerdanturfTown_EventScript_TabithaDeclined
+	msgbox VerdanturfTown_Text_TabithaBattle, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_TABITHA_VERDANTURF, VerdanturfTown_Text_TabithaDefeat
+	msgbox VerdanturfTown_Text_TabithaAfter, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_CLEARED_VERDANTURF
+	removeobject LOCALID_VERDANTURF_TABITHA
+	removeobject LOCALID_VERDANTURF_GRUNT_1
+	removeobject LOCALID_VERDANTURF_GRUNT_2
+	removeobject LOCALID_VERDANTURF_GRUNT_3
+	setflag FLAG_HIDE_ROUTE_116_WANDAS_BOYFRIEND
+	clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDAS_BOYFRIEND
+	clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDA
+	playse SE_EXIT
+	delay 30
+	fadescreen FADE_FROM_BLACK
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	call_if_unset FLAG_RECEIVED_HM_ROCK_SMASH, VerdanturfTown_EventScript_FindRockSmash
+	closemessage
+	releaseall
+	end
+
+VerdanturfTown_EventScript_TabithaDeclined::
+	msgbox VerdanturfTown_Text_TabithaDeclined, MSGBOX_DEFAULT
+	closemessage
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+VerdanturfTown_EventScript_FindRockSmash::
+	msgbox VerdanturfTown_Text_TabithaDroppedHM, MSGBOX_DEFAULT
+	giveitem ITEM_HM_ROCK_SMASH
+	setflag FLAG_RECEIVED_HM_ROCK_SMASH
+	setflag FLAG_HIDE_ROUTE_111_ROCK_SMASH_TIP_GUY
+	return
+
+VerdanturfTown_Text_ManScared:
+	.string "TEAM MAGMA marched in at dawn. They\n"
+	.string "chased everyone out of the tunnel!$"
+
+VerdanturfTown_Text_CamperScared:
+	.string "Only the POKéMON CENTER is safe.\n"
+	.string "Rest there before you try them.$"
+
+VerdanturfTown_Text_BoyScared:
+	.string "They want to blast that tunnel all\n"
+	.string "the way through to RUSTBORO!$"
+
+VerdanturfTown_Text_MagmaGrunt2:
+	.string "Tabitha only fights TRAINERS worth\n"
+	.string "his time. That's not you, kid.$"
+
+VerdanturfTown_Text_MagmaGrunt3:
+	.string "TEAM AQUA is after MAUVILLE. So we\n"
+	.string "grabbed the town next door first!$"
+
+VerdanturfTown_Text_TabithaIntro:
+	.string "Tabitha: So you're the one who beat\n"
+	.string "Wattson. Hehehe!\p"
+	.string "AQUA wants MAUVILLE from the sea.\n"
+	.string "We will take it from the land.\p"
+	.string "This tunnel leads straight to\n"
+	.string "RUSTBORO and DEVON's machines.\p"
+	.string "With those, no city can stop us.\n"
+	.string "Do you still want to pass?$"
+
+VerdanturfTown_Text_TabithaDeclined:
+	.string "Tabitha: Smart. Go and heal your\n"
+	.string "POKéMON. We'll keep digging.$"
+
+VerdanturfTown_Text_TabithaBattle:
+	.string "Tabitha: Then my digging crew will\n"
+	.string "bury you right here!$"
+
+VerdanturfTown_Text_TabithaDefeat:
+	.string "Hehe… My crew hit solid rock.$"
+
+VerdanturfTown_Text_TabithaAfter:
+	.string "Tabitha: Keep your little town.\n"
+	.string "We're pulling out!\p"
+	.string "The rest of our crew is still in the\n"
+	.string "tunnel. Good luck with them!$"
+
+VerdanturfTown_Text_TabithaDroppedHM:
+	.string "TEAM MAGMA left something behind.\n"
+	.string "It can break the rocks in the tunnel!$"

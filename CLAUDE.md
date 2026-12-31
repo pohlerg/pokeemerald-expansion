@@ -16,30 +16,68 @@ Pokémon Emerald ROM hack built on pokeemerald-expansion. The owner is new to co
 - HM field moves only need the HM in the Bag, with no badge or teaching (`OW_HM_FIELD_MOVES_FROM_BAG`).
 - Moves are never below 100% accuracy, except one-hit KO moves (`B_NO_INACCURATE_MOVES`).
 - Character names use normal capitalization. Place names and words like TRAINER are still in capitals.
-- The player's starters are Chespin (Battle Armor), Cyndaquil (Adaptability) and Piplup (Clear Body). The owner will rework their stats. Their evolutions still have normal abilities.
+- The player's starters are Chespin (Battle Armor), Cyndaquil (Adaptability) and Piplup (Clear Body). The owner will rework their stats. Their evolutions keep the same ability, and none of them has a second one.
+- The male player is Gold (`graphics/object_events/pics/people/gold/`, see `CREDITS.txt` there). The female player is Leaf from FireRed/LeafGreen, set up the same way (`leaf_player/`, `TRAINER_PIC_LEAF`, `player_frlg.pal`, `OBJ_EVENT_GFX_MAY_*` is the player, `OBJ_EVENT_GFX_RIVAL_MAY_*` the rival May). Dawn was tried and rejected for being too large. `OBJ_EVENT_GFX_BRENDAN_*` and `TRAINER_PIC_GOLD` are the player; `OBJ_EVENT_GFX_RIVAL_BRENDAN_*` and `TRAINER_PIC_BRENDAN` are the rival, who is still Brendan. Effects such as the surf blob keep using Brendan's and May's palettes.
+- After changing `walking.png` or `running.png` of a character, delete `build/emerald/src/event_object_movement.o` or the old picture may stay in the ROM.
 - The rival always has the Hoenn starter that beats the player's: Chespin -> Torchic, Cyndaquil -> Mudkip, Piplup -> Treecko. In trainer names the TREECKO/TORCHIC/MUDKIP suffix means the player's Grass/Fire/Water starter.
-- First boss: the rival on the Route 103 bridge (`TRAINER_*_ROUTE_103_BRIDGE_*`). The scene appears after the level 5 rival battle and runs once (`VAR_ROUTE103_BRIDGE_STATE`).
+- First rival battle and first boss: the rival on the Route 103 bridge (`TRAINER_*_ROUTE_103_BRIDGE_*`). The level 5 battle was removed. The scene appears after the visit to Birch's lab and runs once (`VAR_ROUTE103_BRIDGE_STATE`).
 - Bridge tiles painted over water in Porymap keep the water's elevation (1). Set them to 3 or the player cannot walk on them.
-- Only 3 new trainer IDs are left before `MAX_TRAINERS_COUNT_EMERALD` (864) must be raised, which takes save space.
+- Trainer IDs of removed trainers can be reused (Brandi, Aisha, Melina and the nine removed from Route 116; the ones ending in _1 also have rematches). Only 3 new trainer IDs are left before `MAX_TRAINERS_COUNT_EMERALD` (864) must be raised, which takes save space.
 - Trainers use an AI modelled on Pokemon Run & Bun 1.07 (`AI_FLAG_RUN_AND_BUN_TRAINER`, scoring in `src/battle_ai_rnb.c`, switching in `src/battle_ai_switch.c`, search "RunAndBun"). `AI_RUN_AND_BUN_TRAINERS` in `include/config/ai.h` gives it to every normal trainer and overrides the `AI:` line in `trainers.party`; set it to FALSE to choose per trainer with `AI: Run And Bun Trainer`. The Battle Frontier and wild Pokemon keep the original AI.
 - The AI rules come from Croven's "Pokemon Run and Bun (1.07) AI document" and the "Post-KO Switch-in AI" sheet (github.com/pranavmenonx/PokemonRunAndBunHelper). Rules that had to be made up are marked "Not in the document" in the code. The AI knows the player's stats, moves and abilities, but not held items it has not seen. Tests: `make check TESTS="Run and Bun AI"`.
+- Hard level cap: 8 until the Route 103 bridge boss, 12 until Aqua Admin Shelly on Route 110, 15 until Wattson, then 20 until Roxanne (`GetLevelCapFromFlags` in `src/caps.c`). No EXP or candy past the cap. Wild Pokemon stay at least 4 levels below the cap everywhere (`WILD_LEVELS_BELOW_CAP`). Caps are off in test builds.
+- Opening order: Robin (Route 101), Finch (Route 103 south), Calvin, Allen, Rick, Tiana (Route 102), Luna (Route 104), then the beach fishermen Ned, Billy, Darian. All are placed so their line of sight cannot be avoided. The ledge on Route 104 (y=57) forces the beach; it can be jumped going south.
+- Two Magma grunts block Petalburg Woods (`VAR_ROUTE104_MAGMA_STATE`). Beating them sets `FLAG_BEAT_ROUTE_104_MAGMA_DUO`, which removes the Lotad on the Route 103 bridge. They stay until `FLAG_CLEARED_VERDANTURF` is set, so Roxanne cannot be reached before Wattson.
+- Fern (Route 104 berry trees) is optional and gives TM Bullet Seed and access to a Rare Candy. A fisherman by the bridge gives the Super Rod. Fishing never fails (`I_FISHING_ALWAYS_BITES`).
+- Text speed has an INSTANT choice in the options menu, and new games start with it. Battles are always in Set mode; the option is gone from the menu.
+- Berry trees give 50 Berries (`OW_BERRY_PICK_AMOUNT`). Poke Balls cost 50.
+- Right after the rescue, Birch's lab gives the Pokédex and 30 Poké Balls. There is no trip north to the rival. `FLAG_DEFEATED_RIVAL_ROUTE103` is set in the lab and lets the rival wait on the bridge. After the bridge battle the rival gives the care package (99 each of Rawst, Chesto, Cheri, Aspear and Oran Berries, one each of Silk Scarf, Miracle Seed, Mystic Water and Charcoal, `src/care_package.c`).
+- A Rare Candy can raise a Pokemon one level past the cap (`GetCandyLevelCap` in `src/caps.c`); the Infinite Candy cannot. Rare Candies are meant to be a limited resource: one is behind Fern on Route 104, who steps aside when beaten. Keep them out of shops.
+- In battle, Select on the move list picks up a move to swap its place (`B_MOVE_REARRANGEMENT_IN_BATTLE`). The swap stays after the battle.
+- Weather from moves and Abilities lasts until the battle ends or other weather replaces it (`B_PERMANENT_WEATHER`, off in test builds unless a test turns it on; see `test/battle/baseline_weather.c`). Terrain still lasts 5 turns. The weather rocks (Damp Rock etc.) now do nothing.
+- Starters show "Prof. Birch" as the place they were met (`METLOC_PROF_BIRCH`).
+- Trainer themes should be an idea or a story (breakfast, hide and seek, a girl band), not a single type. The idea behind each team is noted in `my_edits/trainers.txt`.
+- Wild Pokemon: no species appears in two places before the bridge boss, and stronger ones are rarer. Oldale Town's grass has only baby Pokemon, all except Pichu, in two lists picked at random (`NUM_OLDALE_TOWN_TABLES`).
+- Trainer tiers C/B/A/S are described in `my_edits/tiers.txt`. Only C is defined: base stat total 300 or lower, with resist berries, Oran, Lum and small type boosters. Trainer teams for a tier must only use Pokemon and items from it.
+- Wild Pokemon before the bridge boss are listed in `my_edits/wild_pokemon.txt`; the game uses `src/data/wild_encounters.json`.
+- `my_edits/pokemon.csv` is the source of truth for types, abilities, base stats, level-up moves and evolutions, and `my_edits/moves.csv` for move type, category, power and PP. The build turns them into `src/data/pokemon/species_edits.h` and `src/data/moves_edits.h` (`tools/species_csv/`), which override `species_info/`, `level_up_learnsets/` and `moves_info.h`. Change the CSVs, not those. Test builds ignore them. The owner's guide is `my_edits/HOW_TO_EDIT_POKEMON.txt`.
+- Both sheets were filled from Pokemon Radical Red (JwowSquared/Radical-Red-Pokedex, `data.js`), except the starters' abilities. Ability 1 is the stronger normal ability, Ability 2 the hidden one: 50/50. Radical Red's custom abilities (Striker, Bone Zone, Feline Prowess, Blazing Soul, Bull/Quill Rush, Sage Power, Self Sufficient, Phoenix Down, Alchemic Power) do not exist here, so those Pokemon use their other or original ability. Its custom moves were replaced by the closest existing ones, and only move numbers were copied, not effects.
+- Wild Pokemon must not be Ghost or Fairy (for now) or belong to a line with a weather-setting Ability (never). Weather moves such as Rain Dance are allowed.
+- A helper in every Pokémon Center changes nicknames and gives a status for free, and takes Heart Scales for relearning a move (1), changing nature (2) and maxing IVs (3) (`data/scripts/center_services.inc`, `src/center_services.c`). The free move relearner on the summary screen was turned off for this. Shelly drops 3 Heart Scales; nothing else gives them early.
+- Road to Mauville (Route 110): Timmy, Edward, Joseph, Alyssa, then Admin Shelly with five Pokemon (`TRAINER_SHELLY_ROUTE_110`, `FLAG_BEAT_ROUTE_110_AQUA_ADMIN`), all unavoidable. The old rival battle there is hidden, and its Dowsing Machine with it.
+- About half of the wild Pokemon before the bridge are lines whose final form is weak (Wurmple, Ledyba). None has a base stat total above 350 (owner rule, no exceptions for rare ones).
+- Regular trainers before the bridge boss are level 6-7. The owner found Lava Plume at that point too strong.
+- Status moves have at most 4 PP for everyone and PP Ups do not raise it (`B_STATUS_MOVE_MAX_PP`, off in test builds); trainers' Pokemon have at most 3 (`B_TRAINER_STATUS_MOVE_PP`).
+- After the bridge on Route 103: Altering Cave is open from the start (small room, `gAlteringCave1`, Barboach and Tympole in the pool). The tree maze has no Cut trees and three battles, level 12 at most: Marcos, Rhett, then the double battle with Nico and Skye, who give TM51 Icy Wind and a Rare Candy.
+- Four Aqua grunts on Route 110 block the way to Slateport until the Slateport museum event (`FLAG_HIDE_ROUTE_110_TEAM_AQUA`). The way north to Mauville is open.
+- On the southern part of Route 104 the only grass is above the ledge.
+- The first Pokemon in the party that has not fainted walks behind the player (`OW_FOLLOWERS_ENABLED`). It hides while surfing or cycling, and very large Pokemon hide inside buildings. Use `hidefollower` in a script if it gets in the way of a scene.
+- Decorating maps with scattered flowers was tried and rejected as making them look worse.
+- Test builds contain no trainer data (`gTrainers`), so trainer teams cannot be checked with `make check`.
 
-## Planned: hard level caps
-Caps in order: 9, 14, 20, 26, 33, 37, 42, 45, 49, 53, 58, 65, 71 (the last may change).
-Each cap rises when a boss is beaten, not only at gyms. The owner marks bosses with `(boss)` in `my_edits/trainers.txt`. 13 caps means 12 bosses raise the cap.
-Pokémon at the cap should gain no EXP, and the Infinite Candy should not go past it (proposed, not yet confirmed by the owner). See `src/caps.c` and `include/config/caps.h`.
+- Gym order: Wattson first (Badge 3), then Roxanne (Badge 1). In both gyms the leader only battles after all trainers are beaten. Every trainer in Wattson's gym has an answer to Ground types.
+- Mauville is on lockdown: policemen close the north (Route 111) and east (Route 118) until Roxanne is beaten, and the west (Route 117) until Wattson is beaten. The opening after Roxanne is a placeholder.
+- After Wattson: Route 117 (Isaac, Lydia, Anna & Meg, two Magma grunts), Verdanturf (boss Tabitha, `TRAINER_TABITHA_VERDANTURF`), Rusturf Tunnel (Mike, a Magma digger, then rocks for Rock Smash; Tabitha drops the HM if the player has none), Route 116 (Devan), Roxanne. All unavoidable. Magma's reason: use the tunnel to reach Devon in Rustboro and take Mauville from the land. Tabitha does not raise the level cap.
+- Pokemon the player caught always obey (`B_OBEDIENCE_MECHANICS` is GEN_7).
+- Map style: the owner wants height and water (cliffs, rivers, waterfalls), not bushes and flowers. The owner liked the Route 117 sample, so Routes 101, 102, 103 (west) and 116 were redone the same way. Cliffs are stacked rectangles of General tileset tiles 104-125 with top 113, deep water is 368 with edges 384-402, waterfalls are 179/185/187/188, rock stairs are 232. Water maps need a fishing table.
+
+## Planned: later level caps
+Caps in order: 8, 12, 15, 20, 26, 33, 37, 42, 45, 49, 53, 58, 65, 71 (the last may change).
+Each cap rises when a boss is beaten, not only at gyms. The owner marks bosses with `(boss)` in `my_edits/trainers.txt`. Only the first four bosses are chosen (bridge rival, Shelly, Wattson, Roxanne), so Gym Badges temporarily stand in for the rest in `src/caps.c`.
 
 ## Planned next
-1. Level caps
-2. Pokémon types, abilities and stats, from `my_edits/pokemon.csv`
+1. Bosses for the later level caps
+2. Pokémon types, abilities, stats, moves and evolutions: the owner edits `my_edits/pokemon.csv`, the build applies it
 3. Shops and when items become available
 4. Trainer battles, one gym section at a time, from `my_edits/trainers.txt`
 5. Maps, which the owner will edit in Porymap, plus new trainers
 
-`my_edits/` holds lists the owner edits by hand. They do not change the game until applied to `src/data/trainers.party` and `src/data/pokemon/species_info/`. Compare against git history to see what the owner changed.
+`my_edits/` holds lists the owner edits by hand. Except for `pokemon.csv`, they do not change the game until applied to `src/data/trainers.party` or `src/data/wild_encounters.json`. Compare against git history to see what the owner changed.
 
 ## Open items
 - The full test suite was run on 2026-12-30: 43 upstream tests fail, with or without the Run & Bun AI. They expect normal accuracy, IVs or EVs (such as `test/battle/trainer_control.c` and `test/pokemon.c`) and need updating. Any other failure is new.
 - The Run & Bun AI has passed its tests but has not been played against yet.
 - The Route 103 bridge scene has not been played through in an emulator yet.
-- The bridge gives access to Route 110 before the first gym. The owner has not decided whether to block it.
+- The road from Wattson to Roxanne and the new Route 117 have not been played in an emulator yet.
+- Gold and Leaf have not been seen in an emulator yet. Still Brendan and May: the opening movie, the credits, the Frontier Pass head icon, the diving pose and the dowsing machine picture.
+- The opening section (trainers, Magma double battle, Lotad, fishing, instant text) has not been played in an emulator yet.

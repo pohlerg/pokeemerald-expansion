@@ -1028,6 +1028,8 @@ static void CB2_GiveStarter(void)
     *GetVarPointer(VAR_STARTER_MON) = gSpecialVar_Result;
     starterMon = GetStarterPokemon(gSpecialVar_Result);
     ScriptGiveMon(starterMon, 5, ITEM_NONE);
+    metloc_u8_t metLocation = METLOC_PROF_BIRCH;
+    SetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_MET_LOCATION, &metLocation);
     ResetTasks();
     PlayBattleBGM();
     SetMainCallback2(CB2_StartFirstBattle);
@@ -2253,6 +2255,18 @@ void BattleSetup_StartBXPYBattle(u32 battleFlags)
     ScriptContext_Stop();
 }
 
+static void LimitTrainerStatusMovePP(struct Pokemon *mon)
+{
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+    {
+        enum Move move = GetMonData(mon, MON_DATA_MOVE1 + i);
+        u8 pp = B_TRAINER_STATUS_MOVE_PP;
+
+        if (move != MOVE_NONE && GetMoveCategory(move) == DAMAGE_CATEGORY_STATUS && GetMonData(mon, MON_DATA_PP1 + i) > pp)
+            SetMonData(mon, MON_DATA_PP1 + i, &pp);
+    }
+}
+
 void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer *trainer)
 {
     s32 i;
@@ -2276,6 +2290,8 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
     {
         u32 monIndex = monIndices[i];
         GenerateMonFromTrainerMon(&party[i], &trainer->party[monIndex], trainerGen);
+        if (B_TRAINER_STATUS_MOVE_PP != 0 && party != gParties[B_TRAINER_PLAYER])
+            LimitTrainerStatusMovePP(&party[i]);
     }
     Free(trainerGen);
 }

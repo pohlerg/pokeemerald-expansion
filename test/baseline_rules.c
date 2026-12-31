@@ -1,8 +1,16 @@
 #include "global.h"
+#include "berry.h"
+#include "care_package.h"
+#include "center_services.h"
+#include "config_changes.h"
+#include "constants/berry.h"
+#include "constants/items.h"
 #include "battle.h"
+#include "caps.h"
 #include "battle_ai_main.h"
 #include "battle_setup.h"
 #include "battle_util.h"
+#include "data.h"
 #include "event_data.h"
 #include "field_move.h"
 #include "field_player_avatar.h"
@@ -11,6 +19,7 @@
 #include "move.h"
 #include "pokemon.h"
 #include "starter_choose.h"
+#include "trainer_util.h"
 #include "wild_encounter.h"
 #include "constants/battle_ai.h"
 #include "constants/item.h"
@@ -175,4 +184,105 @@ TEST("Baseline rules: Every normal trainer uses the Run & Bun AI")
     TRAINER_BATTLE_PARAM.opponentA = savedOpponent;
 
     EXPECT(allMatch);
+}
+
+TEST("Baseline rules: The level cap is 8, then 12 after the bridge boss and 15 after the Aqua Admin")
+{
+    FlagClear(FLAG_BEAT_ROUTE_103_BRIDGE_RIVAL);
+    FlagClear(FLAG_BEAT_ROUTE_110_AQUA_ADMIN);
+    EXPECT_EQ(GetLevelCapFromFlags(), 8);
+    FlagSet(FLAG_BEAT_ROUTE_103_BRIDGE_RIVAL);
+    EXPECT_EQ(GetLevelCapFromFlags(), 12);
+    FlagSet(FLAG_BEAT_ROUTE_110_AQUA_ADMIN);
+    EXPECT_EQ(GetLevelCapFromFlags(), 15);
+    FlagSet(FLAG_BADGE03_GET); // Wattson
+    EXPECT_EQ(GetLevelCapFromFlags(), 20);
+    FlagSet(FLAG_BADGE01_GET); // Roxanne
+    EXPECT_EQ(GetLevelCapFromFlags(), 26);
+}
+
+TEST("Baseline rules: Only Rare Candy goes one level past the cap")
+{
+    EXPECT_EQ(GetCandyLevelCap(ITEM_RARE_CANDY, 9), 10);
+    EXPECT_EQ(GetCandyLevelCap(ITEM_INFINITE_CANDY, 9), 9);
+    EXPECT_EQ(GetCandyLevelCap(ITEM_EXP_CANDY_XL, 9), 9);
+    EXPECT_EQ(GetCandyLevelCap(ITEM_RARE_CANDY, MAX_LEVEL), MAX_LEVEL);
+}
+
+TEST("Baseline rules: The care package gives 99 of five Berries and one of each battle item")
+{
+    ClearBag();
+    GiveCarePackage();
+    EXPECT(CheckBagHasItem(ITEM_CHERI_BERRY, 99));
+    EXPECT(CheckBagHasItem(ITEM_ORAN_BERRY, 99));
+    EXPECT(!CheckBagHasItem(ITEM_LUM_BERRY, 1));
+    EXPECT(CheckBagHasItem(ITEM_SILK_SCARF, 1));
+    EXPECT(CheckBagHasItem(ITEM_CHARCOAL, 1));
+    EXPECT(!CheckBagHasItem(ITEM_CHARCOAL, 2));
+    ClearBag();
+}
+
+TEST("Baseline rules: Picking a Berry tree gives 50 Berries")
+{
+    ClearBag();
+    gSelectedObjectEvent = 0;
+    gObjectEvents[0].trainerRange_berryTreeId = BERRY_TREE_ROUTE_102_ORAN;
+    gSaveBlock1Ptr->berryTrees[BERRY_TREE_ROUTE_102_ORAN].berry = ItemIdToBerryType(ITEM_ORAN_BERRY);
+    gSaveBlock1Ptr->berryTrees[BERRY_TREE_ROUTE_102_ORAN].stage = BERRY_STAGE_BERRIES;
+    gSaveBlock1Ptr->berryTrees[BERRY_TREE_ROUTE_102_ORAN].berryYield = 2;
+    ObjectEventInteractionPickBerryTree();
+    EXPECT(CheckBagHasItem(ITEM_ORAN_BERRY, 50));
+    EXPECT(!CheckBagHasItem(ITEM_ORAN_BERRY, 51));
+    ClearBag();
+}
+
+TEST("Baseline rules: Poke Balls cost 50")
+{
+    EXPECT_EQ(GetItemPrice(ITEM_POKE_BALL), 50);
+}
+
+TEST("Baseline rules: Status moves of trainers' Pokémon have at most B_TRAINER_STATUS_MOVE_PP PP")
+{
+    struct Pokemon *party = Alloc(PARTY_SIZE * sizeof(struct Pokemon));
+
+    CreateNPCTrainerPartyFromTrainer(party, GetTrainerStructFromId(3));
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_MOVE1), MOVE_AIR_SLASH);
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_PP1), GetMovePP(MOVE_AIR_SLASH));
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_MOVE2), MOVE_BARRIER);
+    EXPECT_EQ(GetMonData(&party[0], MON_DATA_PP2), 3);
+    Free(party);
+}
+
+TEST("Baseline rules: Status moves have at most 4 PP, even with PP Ups")
+{
+    SetConfig(CONFIG_B_STATUS_MOVE_MAX_PP, 4);
+    EXPECT_EQ(GetMovePP(MOVE_GROWL), 4);
+    EXPECT_EQ(CalculatePPWithBonus(MOVE_GROWL, 0xFF, 0), 4);
+    EXPECT_EQ(GetMovePP(MOVE_TACKLE), 35);
+    EXPECT_EQ(CalculatePPWithBonus(MOVE_TACKLE, 0xFF, 0), 56);
+}
+
+TEST("Baseline rules: The Pokémon Center helper changes natures and maximizes IVs")
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    u32 attack;
+
+    CreateMon(mon, SPECIES_WOBBUFFET, 50, 0, OTID_STRUCT_PLAYER_ID);
+    gSpecialVar_0x8004 = 0;
+    CenterServiceMaxIVs();
+    CenterServiceCheckMon();
+    EXPECT_EQ(gSpecialVar_Result, CENTER_SERVICE_MON_PERFECT_IVS);
+    for (u32 i = 0; i < NUM_STATS; i++)
+        EXPECT_EQ(GetMonData(mon, MON_DATA_HP_IV + i), 31);
+
+    gSpecialVar_Result = NATURE_HARDY;
+    CenterServiceSetNature();
+    attack = GetMonData(mon, MON_DATA_ATK);
+    gSpecialVar_Result = NATURE_ADAMANT;
+    CenterServiceSetNature();
+    EXPECT_EQ(gSpecialVar_Result, TRUE);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_ATK), attack * 110 / 100);
+    gSpecialVar_Result = NATURE_ADAMANT;
+    CenterServiceSetNature();
+    EXPECT_EQ(gSpecialVar_Result, FALSE);
 }

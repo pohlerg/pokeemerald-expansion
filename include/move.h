@@ -333,7 +333,12 @@ static inline enum MoveTarget GetMoveTarget(enum Move moveId)
 
 static inline u32 GetMovePP(enum Move moveId)
 {
-    return gMovesInfo[SanitizeMoveId(moveId)].pp;
+    u32 pp = gMovesInfo[SanitizeMoveId(moveId)].pp;
+    u32 maxStatusPP = GetConfig(B_STATUS_MOVE_MAX_PP);
+
+    if (maxStatusPP != 0 && pp > maxStatusPP && gMovesInfo[SanitizeMoveId(moveId)].category == DAMAGE_CATEGORY_STATUS)
+        return maxStatusPP;
+    return pp;
 }
 
 static inline enum ZEffect GetMoveZEffect(enum Move moveId)

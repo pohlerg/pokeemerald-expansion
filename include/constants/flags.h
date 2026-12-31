@@ -53,14 +53,14 @@
 
 #define FLAG_INFINITE_REPEL  0x20 // Set while the Infinite Repel is switched on
 #define FLAG_HIDE_ROUTE_103_BRIDGE_RIVAL    0x21
-#define FLAG_UNUSED_0x022    0x22 // Unused Flag
-#define FLAG_UNUSED_0x023    0x23 // Unused Flag
-#define FLAG_UNUSED_0x024    0x24 // Unused Flag
-#define FLAG_UNUSED_0x025    0x25 // Unused Flag
-#define FLAG_UNUSED_0x026    0x26 // Unused Flag
-#define FLAG_UNUSED_0x027    0x27 // Unused Flag
-#define FLAG_UNUSED_0x028    0x28 // Unused Flag
-#define FLAG_UNUSED_0x029    0x29 // Unused Flag
+#define FLAG_BEAT_ROUTE_103_BRIDGE_RIVAL    0x22 // First boss. Raises the level cap to 14 and moves the Magma grunts away from the woods
+#define FLAG_BEAT_ROUTE_104_MAGMA_DUO       0x23 // Removes the Lotad blocking the Route 103 bridge
+#define FLAG_ITEM_ROUTE_104_RARE_CANDY    0x24 // Guarded by Fern
+#define FLAG_RECEIVED_TM_ICY_WIND    0x25
+#define FLAG_RECEIVED_ROUTE_103_MAZE_RARE_CANDY    0x26
+#define FLAG_BEAT_ROUTE_110_AQUA_ADMIN    0x27 // Raises the level cap, removes Shelly and her Grunts
+#define FLAG_BEAT_ROUTE_117_MAGMA_DUO    0x28
+#define FLAG_CLEARED_VERDANTURF    0x29 // Tabitha is beaten. Removes Team Magma from Verdanturf and from Petalburg Woods
 #define FLAG_UNUSED_0x02A    0x2A // Unused Flag
 #define FLAG_UNUSED_0x02B    0x2B // Unused Flag
 #define FLAG_UNUSED_0x02C    0x2C // Unused Flag

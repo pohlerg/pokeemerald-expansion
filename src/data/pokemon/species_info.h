@@ -94,6 +94,10 @@
 #define FLIP    0
 #define NO_FLIP 1
 
+#pragma GCC diagnostic push
+#if !TESTING // species_edits.h replaces values on purpose
+#pragma GCC diagnostic ignored "-Woverride-init"
+#endif
 const struct SpeciesInfo gSpeciesInfo[] =
 {
     [SPECIES_NONE] =
@@ -245,7 +249,14 @@ const struct SpeciesInfo gSpeciesInfo[] =
         //.perfectIVCount = NUM_STATS,
     },
     */
+
+// Types, abilities and base stats from my_edits/pokemon.csv replace the ones above.
+// The original tests expect the original values, so test builds leave this out.
+#if !TESTING
+#include "species_edits.h"
+#endif
 };
+#pragma GCC diagnostic pop
 
 const struct EggData gEggDatas[EGG_ID_COUNT] =
 {

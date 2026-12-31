@@ -2176,21 +2176,30 @@ Numel
 Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CINDY_2 ===
-Name: Cindy
-Class: Lady
-Pic: Lady
+=== TRAINER_GRUNT_ROUTE_104_2 ===
+Name: Grunt
+Class: Team Magma
+Pic: Magma Grunt F
 Gender: Female
-Music: Female
-Items: Full Restore
+Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Zigzagoon @ Nugget
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Tail Whip
+Slugma @ Charcoal
+Level: 7
+Ability: Flame Body
+Modest Nature
+- Ember
+- Smog
+- Rock Throw
+
+Trapinch @ Oran Berry
+Level: 7
+Ability: Sheer Force
+Adamant Nature
+- Mud Shot
+- Bite
+- Quick Attack
 
 === TRAINER_BRIANNA ===
 Name: Brianna
@@ -3066,26 +3075,30 @@ Gyarados
 Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_DUDLEY ===
-Name: Dudley
-Class: Swimmer M
-Pic: Swimmer M
+=== TRAINER_FINCH_ROUTE_103 ===
+Name: Finch
+Class: Bird Keeper
+Pic: Bird Keeper
 Gender: Male
-Music: Swimmer
+Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Tentacool
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rookidee @ Sharp Beak
+Level: 6
+Ability: Unnerve
+Adamant Nature
+- Peck
+- Hone Claws
+- Leer
 
-Wingull
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Tentacruel
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Applin @ Oran Berry
+Level: 6
+Ability: Gluttony
+Adamant Nature
+- Astonish
+- Rollout
+- Defense Curl
 
 === TRAINER_CHAD ===
 Name: Chad
@@ -3363,22 +3376,34 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Electrike
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Quick Attack
-- Thunder Wave
+Toxel @ Shuca Berry
+Level: 13
+Ability: Static
+Modest Nature
+- Nuzzle
+- Acid
+- Thunder Shock
+- Growl
+
+Whismur @ Oran Berry
+Level: 13
+Ability: Scrappy
+Modest Nature
+- Echoed Voice
+- Water Pulse
+- Supersonic
+- Astonish
+
+Shinx @ Magnet
+Level: 14
+Ability: Guts
+Adamant Nature
 - Spark
+- Bite
+- Ice Fang
 - Leer
-
-Voltorb
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Charge
-- Shock Wave
-- Screech
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_7 ===
 Name: Grunt
@@ -3417,15 +3442,34 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Voltorb
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Klink @ Shuca Berry
+Level: 13
+Ability: Clear Body
+Adamant Nature
+- Gear Grind
+- Thunder Shock
+- Vise Grip
+- Charge
 
-Magnemite
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Magnemite @ Air Balloon
+Level: 13
+Ability: Sturdy
+Modest Nature
+- Shock Wave
+- Magnet Bomb
+- Thunder Wave
+- Supersonic
+
+Voltorb @ Oran Berry
+Level: 14
+Ability: Static
+Timid Nature
+- Shock Wave
+- Rollout
+- Screech
+- Swift
 
 === TRAINER_FERNANDO_1 ===
 Name: Fernando
@@ -3987,22 +4031,41 @@ Surskit
 Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_DEREK ===
-Name: Derek
-Class: Bug Maniac
-Pic: Bug Maniac
+=== TRAINER_GRUNT_RUSTURF_TUNNEL_MAGMA ===
+Name: Grunt
+Class: Team Magma
+Pic: Magma Grunt M
 Gender: Male
-Music: Suspicious
+Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Dustox
-Level: 16
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Diglett @ Focus Band
+Level: 18
+Ability: Sand Force
+Jolly Nature
+- Bulldoze
+- Rock Blast
+- Sucker Punch
+- Scratch
 
-Beautifly
-Level: 16
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Woobat @ Charti Berry
+Level: 18
+Ability: Simple
+Timid Nature
+- Confusion
+- Air Cutter
+- Assurance
+- Imprison
+
+Onix @ Rindo Berry
+Level: 18
+Ability: Sturdy
+Impish Nature
+- Rock Tomb
+- Bulldoze
+- Bind
+- Stealth Rock
 
 === TRAINER_JEFFREY_2 ===
 Name: Jeffrey
@@ -4107,12 +4170,32 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Abra
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Hidden Power
+Bunnelby @ Chople Berry
+Level: 10
+Ability: Huge Power
+Jolly Nature
+- Quick Attack
+- Mud-Slap
+- Double Slap
+
+Pidove @ Sharp Beak
+Level: 10
+Ability: Super Luck
+Adamant Nature
+- Wing Attack
+- Quick Attack
+- Leer
+
+Inkay @ Lum Berry
+Level: 11
+Ability: Contrary
+Careful Nature
+- Foul Play
+- Psybeam
+- Hypnosis
+- Peck
 
 === TRAINER_PRESTON ===
 Name: Preston
@@ -4796,33 +4879,62 @@ Class: Leader
 Pic: Leader Roxanne
 Gender: Female
 Music: Female
-Items: Potion / Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Run And Bun Trainer
 
-Geodude
-Level: 12
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
-- Defense Curl
-- Rock Throw
-- Rock Tomb
+Lileep @ Hard Stone
+Level: 18
+Ability: Storm Drain
+Modest Nature
+- Mega Drain
+- Ancient Power
+- Acid
+- Confuse Ray
 
-Geodude
-Level: 12
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
-- Defense Curl
-- Rock Throw
-- Rock Tomb
+Omanyte @ Rindo Berry
+Level: 18
+Ability: Shell Armor
+Modest Nature
+- Water Pulse
+- Ancient Power
+- Bite
+- Icy Wind
 
-Nosepass @ Oran Berry
-Level: 15
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Block
-- Harden
-- Tackle
+Anorith @ Oran Berry
+Level: 18
+Ability: Swift Swim
+Jolly Nature
+- Fury Cutter
 - Rock Tomb
+- Aqua Jet
+- Metal Claw
+
+Tyrunt @ Yache Berry
+Level: 19
+Ability: Strong Jaw
+Adamant Nature
+- Bite
+- Rock Tomb
+- Bulldoze
+- Dragon Tail
+
+Cranidos @ Chople Berry
+Level: 19
+Ability: Mold Breaker
+Jolly Nature
+- Rock Tomb
+- Zen Headbutt
+- Take Down
+- Pursuit
+
+Nosepass @ Sitrus Berry
+Level: 20
+Ability: Sturdy
+Relaxed Nature
+- Rock Tomb
+- Discharge
+- Bulldoze
+- Thunder Wave
 
 === TRAINER_BRAWLY_1 ===
 Name: Brawly
@@ -4864,41 +4976,62 @@ Class: Leader
 Pic: Leader Wattson
 Gender: Male
 Music: Male
-Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Run And Bun Trainer
 
-Voltorb
-Level: 20
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Voltorb @ Oran Berry
+Level: 14
+Ability: Galvanize
+Timid Nature
+- Swift
 - Rollout
+- Screech
+- Eerie Impulse
+
+Wattrel @ Sharp Beak
+Level: 14
+Ability: Volt Absorb
+Jolly Nature
+- Pluck
 - Spark
-- Self Destruct
-- Shock Wave
-
-Electrike
-Level: 20
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Shock Wave
-- Leer
 - Quick Attack
-- Howl
+- Air Cutter
 
-Magneton
-Level: 22
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+Magnemite @ Air Balloon
+Level: 14
+Ability: Sturdy
+Modest Nature
+- Shock Wave
+- Magnet Bomb
+- Thunder Wave
 - Supersonic
-- Shock Wave
-- Thunder Wave
-- Sonic Boom
 
-Manectric @ Sitrus Berry
-Level: 24
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Quick Attack
-- Thunder Wave
+Chinchou @ Rindo Berry
+Level: 14
+Ability: Water Absorb
+Modest Nature
+- Bubble Beam
 - Shock Wave
-- Howl
+- Icy Wind
+- Confuse Ray
+
+Flaaffy @ Shuca Berry
+Level: 15
+Ability: Static
+Modest Nature
+- Shock Wave
+- Power Gem
+- Trailblaze
+- Cotton Spore
+
+Luxio @ Sitrus Berry
+Level: 15
+Ability: Intimidate
+Adamant Nature
+- Spark
+- Bite
+- Ice Fang
+- Quick Attack
 
 === TRAINER_FLANNERY_1 ===
 Name: Flannery
@@ -5375,22 +5508,43 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Zigzagoon
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Growl
-- Tail Whip
-- Headbutt
-- Odor Sleuth
+Lillipup @ Oran Berry
+Level: 16
+Ability: Vital Spirit
+Jolly Nature
+- Helping Hand
+- Bite
+- Take Down
+- Yawn
 
-Makuhita
+Nidorina @ Sitrus Berry
 Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Focus Energy
-- Arm Thrust
+Ability: Rivalry
+Adamant Nature
+- Double Kick
+- Poison Fang
+- Bite
+- Fury Swipes
+
+Pidove @ Sharp Beak
+Level: 16
+Ability: Super Luck
+Jolly Nature
+- Wing Attack
+- Quick Attack
+- Leer
+- Roost
+
+Herdier @ Silk Scarf
+Level: 17
+Ability: Intimidate
+Adamant Nature
+- Take Down
+- Bite
+- Rock Smash
+- Work Up
 
 === TRAINER_ANNA_AND_MEG_2 ===
 Name: Anna & Meg
@@ -5949,28 +6103,64 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Poochyena
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Skwovet @ Oran Berry
+Level: 6
+Ability: Cheek Pouch
+Adamant Nature
+- Tackle
+- Bite
+- Tail Whip
+
+Smoliv @ Miracle Seed
+Level: 6
+Ability: Harvest
+Modest Nature
+- Absorb
+- Tackle
+- Growth
+
+Milcery @ Fairy Feather
+Level: 6
+Ability: Sweet Veil
+Bold Nature
+- Draining Kiss
+- Acid Armor
+- Tackle
 
 === TRAINER_BILLY ===
 Name: Billy
-Class: Youngster
-Pic: Youngster
+Class: Fisherman
+Pic: Fisherman
 Gender: Male
-Music: Male
+Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Zigzagoon
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Seedot
+Wingull @ Sharp Beak
 Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: Hydration
+Modest Nature
+- Water Gun
+- Gust
+- Quick Attack
+
+Sandshrew @ Oran Berry
+Level: 7
+Ability: Sand Veil
+Adamant Nature
+- Rapid Spin
+- Mud Shot
+- Rollout
+
+Bounsweet @ Miracle Seed
+Level: 7
+Ability: Sweet Veil
+Modest Nature
+- Magical Leaf
+- Rapid Spin
+- Charm
 
 === TRAINER_JOSH ===
 Name: Josh
@@ -5979,12 +6169,25 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Geodude
-Level: 10
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
+Shieldon @ Chople Berry
+Level: 17
+Ability: Sturdy
+Calm Nature
+- Ancient Power
+- Metal Sound
+- Take Down
+- Protect
+
+Kabuto @ Rindo Berry
+Level: 18
+Ability: Battle Armor
+Adamant Nature
+- Aqua Jet
+- Rock Tomb
+- Mud Shot
+- Absorb
 
 === TRAINER_TOMMY ===
 Name: Tommy
@@ -5993,15 +6196,34 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Geodude
-Level: 8
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Bonsly @ Passho Berry
+Level: 17
+Ability: Sturdy
+Adamant Nature
+- Rock Tomb
+- Low Kick
+- Feint Attack
+- Copycat
 
-Geodude
-Level: 8
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Roggenrola @ Oran Berry
+Level: 17
+Ability: Sturdy
+Adamant Nature
+- Rock Blast
+- Headbutt
+- Bulldoze
+- Iron Defense
+
+Rockruff @ Silk Scarf
+Level: 18
+Ability: Vital Spirit
+Jolly Nature
+- Rock Tomb
+- Bite
+- Howl
+- Fire Fang
 
 === TRAINER_JOEY ===
 Name: Joey
@@ -6023,23 +6245,34 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Zigzagoon
-Level: 17
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Headbutt
-- Sand Attack
-- Growl
-- Thunderbolt
+Joltik @ Oran Berry
+Level: 13
+Ability: Swarm
+Timid Nature
+- Electroweb
+- Struggle Bug
+- Mega Drain
+- String Shot
 
-Gulpin
-Level: 17
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Amnesia
-- Sludge
-- Yawn
-- Pound
+Tynamo @ Magnet
+Level: 13
+Ability: Levitate
+Adamant Nature
+- Spark
+- Tackle
+- Thunder Wave
+- Charge Beam
+
+Yamper @ Sitrus Berry
+Level: 14
+Ability: Competitive
+Adamant Nature
+- Spark
+- Bite
+- Play Rough
+- Nuzzle
 
 === TRAINER_QUINCY ===
 Name: Quincy
@@ -6215,15 +6448,23 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Zigzagoon
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wynaut @ Oran Berry
+Level: 6
+Ability: Shadow Tag
+Bold Nature
+- Counter
+- Mirror Coat
+- Encore
 
-Taillow
-Level: 3
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Riolu @ Black Belt
+Level: 6
+Ability: Inner Focus
+Jolly Nature
+- Quick Attack
+- Counter
+- Rock Smash
 
 === TRAINER_TIMMY ===
 Name: Timmy
@@ -6232,15 +6473,31 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Aron
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Fletchling @ Yache Berry
+Level: 9
+Ability: Gale Wings
+Jolly Nature
+- Peck
+- Quick Attack
+- Growl
 
-Electrike
-Level: 13
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lillipup @ Silk Scarf
+Level: 9
+Ability: Vital Spirit
+Adamant Nature
+- Bite
+- Tackle
+- Baby-Doll Eyes
+
+Yamper @ Oran Berry
+Level: 10
+Ability: Competitive
+Jolly Nature
+- Nuzzle
+- Bite
+- Tackle
 
 === TRAINER_WALLACE ===
 Name: Wallace
@@ -8414,22 +8671,30 @@ Seadra
 Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_KAYLEE ===
-Name: Kaylee
-Class: Swimmer F
-Pic: Swimmer F
+=== TRAINER_ROBIN_ROUTE_101 ===
+Name: Robin
+Class: Lass
+Pic: Lass
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Lanturn
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wooloo @ Oran Berry
+Level: 6
+Ability: Bulletproof
+Impish Nature
+- Tackle
+- Growl
+- Defense Curl
 
-Pelipper
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mareep @ Magnet
+Level: 6
+Ability: Static
+Modest Nature
+- Thunder Shock
+- Tackle
+- Growl
 
 === TRAINER_LAUREL ===
 Name: Laurel
@@ -8833,43 +9098,87 @@ Dustox
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_AMY_AND_LIV_3 ===
-Name: Amy & Liv
-Class: Twins
-Pic: Twins
+=== TRAINER_FERN_ROUTE_104 ===
+Name: Fern
+Class: Aroma Lady
+Pic: Aroma Lady
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Run And Bun Trainer
+
+Vulpix @ Charcoal
+Level: 7
+Ability: Drought
+Timid Nature
+- Ember
+- Quick Attack
+- Will-O-Wisp
+
+Helioptile @ Oran Berry
+Level: 7
+Ability: Dry Skin
+Timid Nature
+- Thunder Shock
+- Quick Attack
+- Mud-Slap
+
+Bellsprout @ Poison Barb
+Level: 7
+Ability: Chlorophyll
+Modest Nature
+- Vine Whip
+- Acid
+- Growth
+
+Charcadet @ Passho Berry
+Level: 7
+Ability: Flash Fire
+Modest Nature
+- Ember
+- Clear Smog
+- Astonish
+
+Seedot @ Miracle Seed
+Level: 7
+Ability: Infiltrator
+Adamant Nature
+- Bullet Seed
+- Quick Attack
+- Payback
+
+=== TRAINER_KENJI_ROUTE_103 ===
+Name: Kenji
+Class: Ninja Boy
+Pic: Ninja Boy
 Gender: Male
-Music: Twins
-Double Battle: Yes
-AI: Check Bad Move
+Music: Suspicious
+Double Battle: No
+AI: Run And Bun Trainer
 
-Plusle
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nincada @ Silver Powder
+Level: 7
+Ability: Compound Eyes
+Adamant Nature
+- Bug Bite
+- Mud-Slap
+- Scratch
 
-Minun
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Croagunk @ Black Belt
+Level: 7
+Ability: Poison Touch
+Adamant Nature
+- Fake Out
+- Rock Smash
+- Poison Sting
 
-=== TRAINER_GINA_AND_MIA_2 ===
-Name: Gina & Mia
-Class: Twins
-Pic: Twins
-Gender: Male
-Music: Twins
-Double Battle: Yes
-AI: Check Bad Move
-
-Duskull
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Night Shade
-- Disable
-
-Shroomish
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Absorb
-- Leech Seed
+Shuppet @ Spell Tag
+Level: 7
+Ability: Frisk
+Adamant Nature
+- Shadow Sneak
+- Screech
+- Knock Off
 
 === TRAINER_AMY_AND_LIV_4 ===
 Name: Amy & Liv
@@ -9504,19 +9813,6 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Psychic
 - Future Sight
 
-=== TRAINER_BRENDAN_ROUTE_103_MUDKIP ===
-Name: Brendan
-Class: Rival
-Pic: Brendan
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-
-Treecko
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
 === TRAINER_BRENDAN_ROUTE_110_MUDKIP ===
 Name: Brendan
 Class: Rival
@@ -9558,19 +9854,6 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Grovyle
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-
-=== TRAINER_BRENDAN_ROUTE_103_TREECKO ===
-Name: Brendan
-Class: Rival
-Pic: Brendan
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
-
-Torchic
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDAN_ROUTE_110_TREECKO ===
 Name: Brendan
@@ -9614,19 +9897,6 @@ Combusken
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-=== TRAINER_BRENDAN_ROUTE_103_TORCHIC ===
-Name: Brendan
-Class: Rival
-Pic: Brendan
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-
-Mudkip
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
 === TRAINER_BRENDAN_ROUTE_110_TORCHIC ===
 Name: Brendan
 Class: Rival
@@ -9668,19 +9938,6 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Marshtomp
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-
-=== TRAINER_MAY_ROUTE_103_MUDKIP ===
-Name: May
-Class: Rival
-Pic: May
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Basic Trainer
-
-Treecko
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAY_ROUTE_110_MUDKIP ===
 Name: May
@@ -9724,19 +9981,6 @@ Grovyle
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-=== TRAINER_MAY_ROUTE_103_TREECKO ===
-Name: May
-Class: Rival
-Pic: May
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Basic Trainer
-
-Torchic
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
 === TRAINER_MAY_ROUTE_110_TREECKO ===
 Name: May
 Class: Rival
@@ -9778,19 +10022,6 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Combusken
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-
-=== TRAINER_MAY_ROUTE_103_TORCHIC ===
-Name: May
-Class: Rival
-Pic: May
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Basic Trainer
-
-Mudkip
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAY_ROUTE_110_TORCHIC ===
 Name: May
@@ -9841,31 +10072,43 @@ Pic: Pokemon Breeder M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Whismur
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tyrogue @ Focus Band
+Level: 16
+Ability: Guts
+Adamant Nature
+- Fake Out
+- Mach Punch
+- Rock Tomb
+- Bullet Punch
 
-Zigzagoon
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Smoochum @ Oran Berry
+Level: 16
+Ability: Hydration
+Timid Nature
+- Icy Wind
+- Confusion
+- Sing
+- Lick
 
-Aron
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Elekid @ Shuca Berry
+Level: 17
+Ability: Vital Spirit
+Timid Nature
+- Shock Wave
+- Ice Punch
+- Low Kick
+- Quick Attack
 
-Poochyena
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Taillow
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Makuhita
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Magby @ Passho Berry
+Level: 17
+Ability: Flame Body
+Modest Nature
+- Flame Burst
+- Clear Smog
+- Feint Attack
+- Smog
 
 === TRAINER_DAVIS ===
 Name: Davis
@@ -10044,31 +10287,43 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Wingull
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ducklett @ Wacan Berry
+Level: 16
+Ability: Hydration
+Modest Nature
+- Bubble Beam
+- Air Cutter
+- Water Pulse
+- Roost
 
-Shroomish
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Buizel @ Oran Berry
+Level: 16
+Ability: Technician
+Jolly Nature
+- Aqua Jet
+- Quick Attack
+- Pursuit
+- Water Gun
 
-Marill
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Goldeen @ Rindo Berry
+Level: 17
+Ability: Lightning Rod
+Adamant Nature
+- Aqua Jet
+- Horn Attack
+- Peck
+- Supersonic
 
-Roselia
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Skitty
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Goldeen
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lombre @ Sitrus Berry
+Level: 17
+Ability: Rain Dish
+Modest Nature
+- Mega Drain
+- Bubble Beam
+- Aurora Beam
+- Fake Out
 
 === TRAINER_HALLE ===
 Name: Halle
@@ -10503,22 +10758,30 @@ Golbat
 Level: 35
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
-=== TRAINER_GRUNT_UNUSED ===
+=== TRAINER_GRUNT_ROUTE_104_1 ===
 Name: Grunt
 Class: Team Magma
-Pic: Aqua Grunt F
-Gender: Female
-Music: Aqua
+Pic: Magma Grunt M
+Gender: Male
+Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Wailmer
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Charcadet @ Spell Tag
+Level: 7
+Ability: Flash Fire
+Modest Nature
+- Ember
+- Astonish
+- Clear Smog
 
-Zubat
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Purrloin @ Black Glasses
+Level: 7
+Ability: Prankster
+Timid Nature
+- Fake Out
+- Fake Tears
+- Snarl
 
 === TRAINER_GRUNT_MT_PYRE_4 ===
 Name: Grunt
@@ -10561,15 +10824,34 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Geodude
-Level: 8
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Nacli @ Rindo Berry
+Level: 17
+Ability: Purifying Salt
+Impish Nature
+- Rock Blast
+- Headbutt
+- Iron Defense
+- Smack Down
 
-Geodude
-Level: 8
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Dwebble @ Oran Berry
+Level: 18
+Ability: Sturdy
+Adamant Nature
+- Rock Blast
+- Bug Bite
+- Bulldoze
+- Withdraw
+
+Onix @ Passho Berry
+Level: 18
+Ability: Rock Head
+Impish Nature
+- Rock Tomb
+- Bind
+- Gyro Ball
+- Stealth Rock
 
 === TRAINER_BRENDEN ===
 Name: Brenden
@@ -10698,18 +10980,38 @@ Sharpedo
 Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_TERRY ===
-Name: Terry
-Class: Psychic
-Pic: Psychic F
+=== TRAINER_LUNA_ROUTE_104 ===
+Name: Luna
+Class: Hex Maniac
+Pic: Hex Maniac
 Gender: Female
-Music: Intense
+Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Girafarig
-Level: 37
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Hoothoot @ Sharp Beak
+Level: 7
+Ability: Tinted Lens
+Modest Nature
+- Peck
+- Confusion
+- Growl
+
+Litwick @ Spell Tag
+Level: 7
+Ability: Flame Body
+Modest Nature
+- Ember
+- Hex
+- Will-O-Wisp
+
+Impidimp @ Oran Berry
+Level: 7
+Ability: Prankster
+Adamant Nature
+- Fake Out
+- Bite
+- Torment
 
 === TRAINER_NATE ===
 Name: Nate
@@ -11054,15 +11356,31 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Zigzagoon
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kricketot @ Silver Powder
+Level: 6
+Ability: Technician
+Modest Nature
+- Struggle Bug
+- Tackle
+- Growl
 
-Shroomish
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Chingling @ Twisted Spoon
+Level: 6
+Ability: Levitate
+Modest Nature
+- Confusion
+- Echoed Voice
+- Growl
+
+Jigglypuff @ Oran Berry
+Level: 7
+Ability: Cute Charm
+Modest Nature
+- Disarming Voice
+- Echoed Voice
+- Disable
 
 === TRAINER_HALEY_1 ===
 Name: Haley
@@ -11258,15 +11576,31 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Wurmple
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Bonsly @ Rindo Berry
+Level: 6
+Ability: Sturdy
+Impish Nature
+- Rock Throw
+- Flail
+- Fake Tears
 
-Wurmple
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Foongus @ Oran Berry
+Level: 6
+Ability: Effect Spore
+Calm Nature
+- Mega Drain
+- Astonish
+- Stun Spore
+
+Pineco @ Silver Powder
+Level: 7
+Ability: Sturdy
+Relaxed Nature
+- Bug Bite
+- Tackle
+- Protect
 
 === TRAINER_LYLE ===
 Name: Lyle
@@ -11573,41 +11907,190 @@ Baltoy
 Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_LUCAS_2 ===
-Name: Lucas
-Class: Hiker
-Pic: Hiker
+=== TRAINER_NED_ROUTE_104 ===
+Name: Ned
+Class: Fisherman
+Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Wailmer
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Splash
+Barboach @ Rindo Berry
+Level: 7
+Ability: Oblivious
+Modest Nature
+- Mud Shot
 - Water Gun
+- Rest
 
-=== TRAINER_MIKE_1 ===
-Name: Mike
-Class: Hiker
-Pic: Hiker
+Tynamo @ Magnet
+Level: 7
+Ability: Levitate
+Modest Nature
+- Charge Beam
+- Spark
+- Thunder Wave
+
+Inkay @ Oran Berry
+Level: 7
+Ability: Contrary
+Adamant Nature
+- Payback
+- Peck
+- Wrap
+
+=== TRAINER_NICO_ROUTE_103 ===
+Name: Nico
+Class: Cooltrainer
+Pic: Cooltrainer M
 Gender: Male
-Music: Hiker
+Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Pelipper
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Gust
-- Growl
+Cubchoo @ Never-Melt Ice
+Level: 11
+Ability: Slush Rush
+Adamant Nature
+- Icicle Spear
+- Fury Swipes
+- Charm
 
-Poochyena
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Spheal @ Rindo Berry
+Level: 11
+Ability: Thick Fat
+Modest Nature
+- Water Pulse
+- Powder Snow
+- Encore
+
+Swinub @ Soft Sand
+Level: 12
+Ability: Thick Fat
+Adamant Nature
+- Bulldoze
+- Ice Shard
+- Rock Tomb
+
+=== TRAINER_SKYE_ROUTE_103 ===
+Name: Skye
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Run And Bun Trainer
+
+Vulpix-Alola @ Oran Berry
+Level: 11
+Ability: Snow Warning
+Timid Nature
+- Icy Wind
+- Disarming Voice
+- Encore
+
+Snorunt @ Occa Berry
+Level: 11
+Ability: Refrigerate
+Jolly Nature
+- Ice Shard
 - Bite
-- Scary Face
+- Protect
+
+Smoochum @ Twisted Spoon
+Level: 12
+Ability: Oblivious
+Timid Nature
+- Fake Out
+- Psybeam
+- Icy Wind
+
+=== TRAINER_SHELLY_ROUTE_110 ===
+Name: Shelly
+Class: Aqua Admin
+Pic: Aqua Admin F
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Run And Bun Trainer
+
+Wingull @ Wacan Berry
+Level: 10
+Ability: Hydration
+Timid Nature
+- Wing Attack
+- Water Pulse
+- Supersonic
+- Quick Attack
+
+Koffing @ Oran Berry
+Level: 11
+Ability: Neutralizing Gas
+Bold Nature
+- Smog
+- Poison Gas
+- Assurance
+- Self-Destruct
+
+Drilbur @ Passho Berry
+Level: 11
+Ability: Mold Breaker
+Jolly Nature
+- Mud-Slap
+- Rapid Spin
+- Metal Claw
+- Fury Swipes
+
+Clauncher @ Mystic Water
+Level: 11
+Ability: Mega Launcher
+Modest Nature
+- Water Pulse
+- Vise Grip
+- Smack Down
+
+Carvanha @ Sitrus Berry
+Level: 12
+Ability: Speed Boost
+Adamant Nature
+- Aqua Jet
+- Bite
+- Poison Fang
+- Protect
+
+=== TRAINER_MIKE_ROUTE_103 ===
+Name: Mike
+Class: Youngster
+Pic: Youngster
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Run And Bun Trainer
+
+Rolycoly @ Passho Berry
+Level: 7
+Ability: Heatproof
+Impish Nature
+- Smack Down
+- Rapid Spin
+- Smokescreen
+
+Klink @ Magnet
+Level: 7
+Ability: Clear Body
+Modest Nature
+- Thunder Shock
+- Metal Sound
+- Vise Grip
+
+Varoom @ Poison Barb
+Level: 7
+Ability: Overcoat
+Adamant Nature
+- Smog
+- Lick
+- Headbutt
 
 === TRAINER_MIKE_2 ===
 Name: Mike
@@ -11616,19 +12099,34 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Makuhita @ Oran Berry
+Level: 18
+Ability: Sheer Force
+Adamant Nature
+- Force Palm
+- Fake Out
+- Knock Off
+- Whirlwind
 
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Timburr @ Sitrus Berry
+Level: 18
+Ability: Iron Fist
+Adamant Nature
+- Wake-Up Slap
+- Rock Tomb
+- Mach Punch
+- Bulk Up
 
-Machop
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Machop @ Focus Band
+Level: 18
+Ability: Guts
+Jolly Nature
+- Low Sweep
+- Rock Tomb
+- Mach Punch
+- Revenge
 
 === TRAINER_TRENT_2 ===
 Name: Trent
@@ -11887,23 +12385,34 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Meditite
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Bide
-- Detect
-- Confusion
-- Thunder Punch
+Pawmi @ Shuca Berry
+Level: 13
+Ability: Iron Fist
+Jolly Nature
+- Spark
+- Quick Attack
+- Dig
+- Nuzzle
 
-Meditite
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Thunder Punch
-- Detect
+Meditite @ Oran Berry
+Level: 13
+Ability: Telepathy
+Adamant Nature
+- Force Palm
 - Confusion
-- Meditate
+- Rock Tomb
+- Fake Out
+
+Elekid @ Magnet
+Level: 14
+Ability: Iron Fist
+Jolly Nature
+- Shock Wave
+- Power-Up Punch
+- Ice Punch
+- Quick Attack
 
 === TRAINER_DANIELLE ===
 Name: Danielle
@@ -12042,11 +12551,34 @@ Pic: Wally
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Run And Bun Trainer
 
-Ralts
-Level: 16
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Budew @ Miracle Seed
+Level: 12
+Ability: Natural Cure
+Modest Nature
+- Mega Drain
+- Acid
+- Stun Spore
+- Growth
+
+Skitty @ Silk Scarf
+Level: 12
+Ability: Cute Charm
+Jolly Nature
+- Fake Out
+- Tackle
+- Sing
+- Copycat
+
+Ralts @ Oran Berry
+Level: 13
+Ability: Trace
+Modest Nature
+- Confusion
+- Disarming Voice
+- Magical Leaf
+- Growl
 
 === TRAINER_WALLY_VR_2 ===
 Name: Wally
@@ -12977,11 +13509,31 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Magikarp
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lotad @ Coba Berry
+Level: 7
+Ability: Swift Swim
+Modest Nature
+- Rain Dance
+- Water Gun
+- Absorb
+
+Tadbulb @ Magnet
+Level: 7
+Ability: Static
+Modest Nature
+- Thunder Shock
+- Water Gun
+- Mud-Slap
+
+Goomy @ Oran Berry
+Level: 7
+Ability: Hydration
+Modest Nature
+- Dragon Breath
+- Water Gun
+- Absorb
 
 === TRAINER_HAILEY ===
 Name: Hailey
@@ -13032,20 +13584,38 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JOSEPH ===
 Name: Joseph
-Class: Guitarist
-Pic: Guitarist
+Class: Collector
+Pic: Collector
 Gender: Male
-Music: Intense
+Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Electrike
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Baltoy @ Colbur Berry
+Level: 10
+Ability: Levitate
+Bold Nature
+- Mud Shot
+- Confusion
+- Rapid Spin
+- Rock Tomb
 
-Voltorb
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sinistea @ Oran Berry
+Level: 11
+Ability: Weak Armor
+Modest Nature
+- Ominous Wind
+- Mega Drain
+- Withdraw
+
+Bronzor @ Lum Berry
+Level: 11
+Ability: Levitate
+Relaxed Nature
+- Hypnosis
+- Confusion
+- Confuse Ray
+- Tackle
 
 === TRAINER_ALYSSA ===
 Name: Alyssa
@@ -13054,11 +13624,33 @@ Pic: Cycling Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Magnemite
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Remoraid @ Wacan Berry
+Level: 10
+Ability: Sniper
+Modest Nature
+- Water Gun
+- Psybeam
+- Aurora Beam
+
+Varoom @ Shuca Berry
+Level: 10
+Ability: Filter
+Adamant Nature
+- Smog
+- Headbutt
+- Assurance
+- Taunt
+
+Blitzle @ Magnet
+Level: 11
+Ability: Sap Sipper
+Hasty Nature
+- Shock Wave
+- Quick Attack
+- Flame Charge
+- Tail Whip
 
 === TRAINER_MARCOS ===
 Name: Marcos
@@ -13067,11 +13659,31 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Voltorb
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Whismur @ Oran Berry
+Level: 11
+Ability: Scrappy
+Modest Nature
+- Echoed Voice
+- Astonish
+- Howl
+
+Toxel @ Poison Barb
+Level: 11
+Ability: Static
+Modest Nature
+- Nuzzle
+- Acid
+- Growl
+
+Voltorb @ Magnet
+Level: 12
+Ability: Static
+Timid Nature
+- Charge Beam
+- Swift
+- Rollout
 
 === TRAINER_RHETT ===
 Name: Rhett
@@ -13080,11 +13692,31 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Makuhita
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Bidoof @ Oran Berry
+Level: 11
+Ability: Simple
+Adamant Nature
+- Headbutt
+- Rollout
+- Defense Curl
+
+Phantump @ Occa Berry
+Level: 11
+Ability: Natural Cure
+Adamant Nature
+- Leafage
+- Astonish
+- Growth
+
+Timburr @ Black Belt
+Level: 12
+Ability: Iron Fist
+Adamant Nature
+- Low Kick
+- Rock Throw
+- Bulk Up
 
 === TRAINER_TYRON ===
 Name: Tyron
@@ -13861,15 +14493,34 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Run And Bun Trainer
 
-Geodude
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Shroomish @ Occa Berry
+Level: 18
+Ability: Poison Heal
+Bold Nature
+- Mega Drain
+- Headbutt
+- Stun Spore
+- Leech Seed
 
-Geodude
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Skwovet @ Sitrus Berry
+Level: 18
+Ability: Cheek Pouch
+Adamant Nature
+- Body Slam
+- Bite
+- Bullet Seed
+- Stuff Cheeks
+
+Phanpy @ Rindo Berry
+Level: 19
+Ability: Pickup
+Adamant Nature
+- Magnitude
+- Ice Shard
+- Rollout
+- Endure
 
 === TRAINER_JOHNSON ===
 Name: Johnson
@@ -15830,21 +16481,34 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Basic Trainer
+AI: Run And Bun Trainer
 
-Illumise
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Mareep @ Oran Berry
+Level: 13
+Ability: Static
+Modest Nature
 - Shock Wave
-- Quick Attack
-- Charm
+- Power Gem
+- Cotton Spore
+- Thunder Wave
 
-Volbeat
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Helioptile @ Shuca Berry
+Level: 13
+Ability: Dry Skin
+Timid Nature
+- Thunder Shock
+- Swift
+- Grass Knot
+- Mud-Slap
+
+Chinchou @ Mystic Water
+Level: 14
+Ability: Water Absorb
+Modest Nature
+- Bubble Beam
 - Shock Wave
-- Quick Attack
 - Confuse Ray
+- Icy Wind
 
 === TRAINER_DARIUS ===
 Name: Darius
@@ -16890,7 +17554,7 @@ Double Battle: No
 AI: Smart Trainer
 
 Aron @ Chople Berry
-Level: 8
+Level: 7
 Ability: Sturdy
 Impish Nature
 - Stealth Rock
@@ -16898,7 +17562,7 @@ Impish Nature
 - Metal Claw
 
 Torchic @ Oran Berry
-Level: 9
+Level: 8
 Ability: Speed Boost
 Adamant Nature
 - Ember
@@ -16906,7 +17570,7 @@ Adamant Nature
 - Protect
 
 Bagon @ Muscle Band
-Level: 8
+Level: 7
 Adamant Nature
 - Headbutt
 - Dragon Dance
@@ -16931,7 +17595,7 @@ Double Battle: No
 AI: Smart Trainer
 
 Aron @ Chople Berry
-Level: 8
+Level: 7
 Ability: Sturdy
 Impish Nature
 - Stealth Rock
@@ -16939,14 +17603,14 @@ Impish Nature
 - Metal Claw
 
 Mudkip @ Oran Berry
-Level: 9
+Level: 8
 Adamant Nature
 - Aqua Jet
 - Bulldoze
 - Growl
 
 Bagon @ Muscle Band
-Level: 8
+Level: 7
 Adamant Nature
 - Headbutt
 - Dragon Dance
@@ -16971,7 +17635,7 @@ Double Battle: No
 AI: Smart Trainer
 
 Aron @ Chople Berry
-Level: 8
+Level: 7
 Ability: Sturdy
 Impish Nature
 - Stealth Rock
@@ -16979,7 +17643,7 @@ Impish Nature
 - Metal Claw
 
 Treecko @ Oran Berry
-Level: 9
+Level: 8
 Timid Nature
 - Absorb
 - Leech Seed
@@ -16987,7 +17651,7 @@ Timid Nature
 - Aerial Ace
 
 Bagon @ Muscle Band
-Level: 8
+Level: 7
 Adamant Nature
 - Headbutt
 - Dragon Dance
@@ -17012,7 +17676,7 @@ Double Battle: No
 AI: Smart Trainer
 
 Aron @ Chople Berry
-Level: 8
+Level: 7
 Ability: Sturdy
 Impish Nature
 - Stealth Rock
@@ -17020,7 +17684,7 @@ Impish Nature
 - Metal Claw
 
 Torchic @ Oran Berry
-Level: 9
+Level: 8
 Ability: Speed Boost
 Adamant Nature
 - Ember
@@ -17028,7 +17692,7 @@ Adamant Nature
 - Protect
 
 Bagon @ Muscle Band
-Level: 8
+Level: 7
 Adamant Nature
 - Headbutt
 - Dragon Dance
@@ -17053,7 +17717,7 @@ Double Battle: No
 AI: Smart Trainer
 
 Aron @ Chople Berry
-Level: 8
+Level: 7
 Ability: Sturdy
 Impish Nature
 - Stealth Rock
@@ -17061,14 +17725,14 @@ Impish Nature
 - Metal Claw
 
 Mudkip @ Oran Berry
-Level: 9
+Level: 8
 Adamant Nature
 - Aqua Jet
 - Bulldoze
 - Growl
 
 Bagon @ Muscle Band
-Level: 8
+Level: 7
 Adamant Nature
 - Headbutt
 - Dragon Dance
@@ -17093,7 +17757,7 @@ Double Battle: No
 AI: Smart Trainer
 
 Aron @ Chople Berry
-Level: 8
+Level: 7
 Ability: Sturdy
 Impish Nature
 - Stealth Rock
@@ -17101,7 +17765,7 @@ Impish Nature
 - Metal Claw
 
 Treecko @ Oran Berry
-Level: 9
+Level: 8
 Timid Nature
 - Absorb
 - Leech Seed
@@ -17109,7 +17773,7 @@ Timid Nature
 - Aerial Ace
 
 Bagon @ Muscle Band
-Level: 8
+Level: 7
 Adamant Nature
 - Headbutt
 - Dragon Dance
@@ -17123,3 +17787,111 @@ Jolly Nature
 - Peck
 - Protect
 - Quick Attack
+
+=== TRAINER_GRUNT_ROUTE_117_1 ===
+Name: Grunt
+Class: Team Magma
+Pic: Magma Grunt M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Run And Bun Trainer
+
+Numel @ Passho Berry
+Level: 17
+Ability: Own Tempo
+Modest Nature
+- Flame Burst
+- Magnitude
+- Tackle
+- Amnesia
+
+Stunky @ Oran Berry
+Level: 17
+Ability: Aftermath
+Adamant Nature
+- Poison Tail
+- Bite
+- Screech
+- Feint
+
+=== TRAINER_GRUNT_ROUTE_117_2 ===
+Name: Grunt
+Class: Team Magma
+Pic: Magma Grunt F
+Gender: Female
+Music: Magma
+Double Battle: No
+AI: Run And Bun Trainer
+
+Salandit @ Shuca Berry
+Level: 17
+Ability: Corrosion
+Timid Nature
+- Ember
+- Smog
+- Poison Gas
+- Dragon Rage
+
+Houndour @ Oran Berry
+Level: 17
+Ability: Flash Fire
+Modest Nature
+- Incinerate
+- Snarl
+- Howl
+- Sucker Punch
+
+=== TRAINER_TABITHA_VERDANTURF ===
+Name: Tabitha
+Class: Magma Admin
+Pic: Magma Admin
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Run And Bun Trainer
+
+Drilbur @ Rindo Berry
+Level: 18
+Ability: Mold Breaker
+Jolly Nature
+- Bulldoze
+- Metal Claw
+- Rapid Spin
+- Rock Tomb
+
+Rhyhorn @ Passho Berry
+Level: 18
+Ability: Rock Head
+Adamant Nature
+- Smack Down
+- Stomp
+- Bulldoze
+- Scary Face
+
+Magby @ Charcoal
+Level: 19
+Ability: Flame Body
+Timid Nature
+- Flame Burst
+- Clear Smog
+- Feint Attack
+- Will-O-Wisp
+
+Graveler @ Oran Berry
+Level: 19
+Ability: Sturdy
+Adamant Nature
+- Magnitude
+- Rock Tomb
+- Sucker Punch
+- Self-Destruct
+
+Numel @ Sitrus Berry
+Level: 20
+Ability: Simple
+Modest Nature
+- Flame Burst
+- Mud Bomb
+- Rock Tomb
+- Amnesia

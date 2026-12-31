@@ -1,0 +1,185 @@
+WILD POKEMON - from Littleroot to Rustboro
+======================================================
+HOW TO EDIT
+- Change a Pokemon's name to swap it. The percentages are fixed slots, so keep the same number of lines.
+- Tell me when you are done and I will put your changes in the game.
+- About half are Pokemon whose final form is weak (like Beautifly or Ledian), so they can shine early.
+- No Pokemon appears in two places before the bridge. Stronger ones are the rarer ones.
+- Wild Pokemon are always at least 4 levels below the level cap (cap 8: Lv 4, cap 12: Lv 8, cap 15: Lv 11, cap 20: Lv 16).
+- Before the bridge boss no Pokemon has a stat total above 350.
+- Not allowed: Ghost and Fairy types (for now), and lines with an Ability that sets weather (never).
+- Fishing with the Super Rod always works.
+
+########## Littleroot Town ##########
+Grass (Lv 3)
+  20% Pikachu
+  20% Eevee
+  20% Squirtle
+  20% Charmander
+  20% Bulbasaur
+
+########## Route 101 ##########
+Grass (Lv 2-3)
+  20% Wurmple
+  20% Sentret
+  10% Zigzagoon
+  10% Poochyena
+  10% Kricketot
+  10% Scatterbug
+   5% Bidoof
+   5% Rookidee
+   4% Yamper
+   4% Nidoran♂
+   1% Growlithe
+   1% Zorua
+Super Rod (Lv 3-4)
+  40% Spheal
+  40% Finneon
+  15% Clauncher
+   4% Mareanie
+   1% Skrelp
+
+########## Oldale Town (babies only) ##########
+Grass (Lv 2-3)
+  15% Wynaut
+  15% Chingling
+  15% Happiny
+11.5% Smoochum
+  10% Budew
+  10% Tyrogue
+  10% Bonsly
+ 6.5% Mantyke
+   5% Toxel
+   2% Riolu
+
+########## Route 103 ##########
+Grass (Lv 3-4)
+  20% Pikipek
+  20% Taillow
+  10% Pawmi
+  10% Blitzle
+  10% Meowth
+  10% Hoppip
+   5% Pidove
+   5% Applin
+   4% Doduo
+   4% Phanpy
+   1% Noibat
+   1% Charcadet
+Super Rod (Lv 4)
+  40% Shellos (East)
+  40% Goldeen
+  16% Corphish
+   4% Arrokuda
+
+########## Route 102 ##########
+Grass (Lv 3-4)
+  20% Lotad
+  20% Seedot
+  10% Ledyba
+  10% Spinarak
+  10% Paras
+  10% Shinx
+   5% Nymble
+   5% Combee
+   4% Minccino
+   4% Gothita
+   1% Abra
+   1% Pawniard
+Super Rod (Lv 4)
+  40% Surskit
+  40% Wooper
+  15% Wiglett
+   4% Ducklett
+   1% Dewpider
+
+########## Petalburg City ##########
+Super Rod (Lv 4)
+  40% Remoraid
+  40% Psyduck
+  15% Chewtle
+   4% Buizel
+   1% Feebas
+
+########## Route 104 (south of the woods) ##########
+Grass (Lv 3-4)
+  20% Starly
+  20% Skitty
+  10% Hoothoot
+  10% Yungoos
+  10% Swinub
+  10% Sunkern
+   5% Salandit
+   5% Makuhita
+   4% Houndour
+   4% Rockruff
+   1% Axew
+   1% Stufful
+Super Rod (Lv 4)
+  40% Krabby
+  40% Wishiwashi
+  15% Horsea
+   4% Chinchou
+   1% Staryu
+
+########## Altering Cave (after the bridge, Route 103) ##########
+Cave floor (Lv 6-8)
+  20% Zubat
+  20% Geodude
+  10% Whismur
+  10% Nacli
+  10% Woobat
+  10% Diglett
+   5% Dunsparce
+   5% Nosepass
+   4% Aron
+   4% Cubone
+   1% Gible
+   1% Jangmo-o
+Super Rod (Lv 7-8)
+  40% Barboach
+  40% Tympole
+  15% Basculin
+   4% Binacle
+   1% Dratini
+
+########## Route 110 (after the bridge, not reworked yet) ##########
+Grass (Lv 6-8)
+  30% Electrike
+  20% Poochyena
+  15% Gulpin
+  15% Minun
+  10% Oddish
+   8% Wattrel
+   2% Plusle
+Super Rod (Lv 8 at most until Shelly is beaten, then 11)
+ 100% Wailmer
+
+########## Route 117 (after Wattson, levels changed only) ##########
+Lv 13-15
+  40% Oddish
+  30% Poochyena
+  19% Volbeat
+  10% Psyduck
+   1% Seedot
+Super Rod (Lv 14-16)
+ 100% Corphish
+
+########## Rusturf Tunnel (levels changed only) ##########
+Lv 13-15
+ 100% Whismur
+
+########## Route 116 (levels changed only) ##########
+Lv 13-15
+  28% Poochyena
+  20% Whismur
+  20% Nincada
+  20% Taillow
+  10% Abra
+   2% Skitty
+Super Rod (Lv 14-16)
+  40% Barboach
+  40% Tympole
+  15% Goldeen
+   4% Corphish
+   1% Chewtle

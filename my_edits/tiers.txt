@@ -1,0 +1,193 @@
+POWER TIERS ("pockets") FOR TRAINER TEAMS
+=========================================
+C is the weakest, then B, A and S.
+Ask for trainers by tier, for example: "make 3 B tier trainers".
+
+########## C tier ##########
+Pokemon: base stat total of 300 or lower
+Items:   type-resist berries, Oran Berry, Lum Berry, small type boosters (Charcoal, Miracle Seed, Fairy Feather...)
+
+########## B tier ##########
+Pokemon: (not decided yet)
+Items:   (not decided yet)
+
+########## A tier ##########
+Pokemon: (not decided yet)
+Items:   (not decided yet)
+
+########## S tier ##########
+Pokemon: (not decided yet)
+Items:   (not decided yet)
+
+
+C tier Pokemon with their totals (worked out from pokemon.csv, ask me to redo it after you change stats)
+   Applin 260
+   Arrokuda 280
+   Azurill 190
+   Bagon 300
+   Baltoy 300
+   Barboach 288
+   Beldum 300
+   Bellsprout 300
+   Bidoof 250
+   Blipbug 180
+   Blitzle 295
+   Bonsly 290
+   Bounsweet 210
+   Bramblin 275
+   Bronzor 300
+   Budew 280
+   Bunnelby 237
+   Burmy 224
+   Cascoon 205
+   Caterpie 195
+   Charcadet 255
+   Cherubi 275
+   Chewtle 284
+   Chingling 285
+   Cleffa 218
+   Combee 244
+   Cosmog 200
+   Cottonee 280
+   Croagunk 300
+   Deino 300
+   Dewpider 269
+   Diglett 265
+   Ditto 288
+   Dratini 300
+   Dreepy 270
+   Duskull 295
+   Ekans 288
+   Electrike 295
+   Feebas 200
+   Fletchling 278
+   Flittle 255
+   Fomantis 250
+   Foongus 294
+   Geodude 300
+   Gible 300
+   Gimmighoul 300
+   Goomy 300
+   Gossifleur 250
+   Gothita 290
+   Greavard 290
+   Grubbin 300
+   Happiny 220
+   Hatenna 265
+   Helioptile 289
+   Hoothoot 262
+   Hoppip 250
+   Horsea 295
+   Igglybuff 210
+   Impidimp 265
+   Inkay 288
+   Jangmo-o 300
+   Jigglypuff 270
+   Kakuna 205
+   Kirlia 278
+   Klink 300
+   Kricketot 194
+   Larvitar 300
+   Lechonk 254
+   Ledyba 265
+   Lillipup 275
+   Litwick 275
+   Lotad 220
+   Magikarp 200
+   Makuhita 237
+   Mareep 280
+   Marill 250
+   Meditite 280
+   Meltan 300
+   Meowth 290
+   Metapod 205
+   Milcery 270
+   Minccino 300
+   Morelull 285
+   Munna 292
+   Nacli 280
+   Nickit 245
+   Nidoran♀ 275
+   Nidoran♂ 273
+   Nincada 266
+   Noibat 245
+   Nymble 210
+   Paras 285
+   Patrat 255
+   Pawmi 240
+   Petilil 280
+   Pichu 205
+   Pidgey 251
+   Pidove 264
+   Pikipek 265
+   Pineco 290
+   Poliwag 300
+   Poochyena 220
+   Purrloin 281
+   Ralts 198
+   Rattata 253
+   Rellor 270
+   Remoraid 300
+   Riolu 285
+   Rockruff 280
+   Roggenrola 280
+   Rolycoly 240
+   Rookidee 245
+   Sandile 292
+   Sandshrew 300
+   Scatterbug 200
+   Seedot 220
+   Sentret 215
+   Shedinja 236
+   Shinx 263
+   Shroodle 290
+   Shroomish 295
+   Shuppet 295
+   Silcoon 205
+   Skitty 260
+   Skwovet 275
+   Slakoth 280
+   Slugma 250
+   Smeargle 250
+   Smoliv 260
+   Snom 185
+   Snorunt 300
+   Snubbull 300
+   Solosis 290
+   Spearow 262
+   Spewpa 213
+   Spheal 290
+   Spinarak 250
+   Starly 245
+   Steenee 290
+   Sunkern 180
+   Surskit 269
+   Swinub 250
+   Tadbulb 272
+   Taillow 270
+   Tarountula 210
+   Tinkatink 297
+   Togepi 245
+   Toxel 242
+   Trapinch 290
+   Tympole 294
+   Tynamo 275
+   Tyrogue 210
+   Varoom 300
+   Venipede 260
+   Vulpix 299
+   Wattrel 280
+   Weedle 195
+   Whismur 240
+   Wiglett 245
+   Wimpod 230
+   Wingull 270
+   Wishiwashi 175
+   Wooloo 270
+   Wooper 210
+   Wurmple 195
+   Wynaut 260
+   Yamper 270
+   Yungoos 253
+   Zigzagoon 240
+   Zubat 245

@@ -74,6 +74,13 @@ MauvilleCity_Gym_EventScript_DeactivatePuzzle::
 	end
 
 MauvilleCity_Gym_EventScript_Wattson::
+	goto_if_set FLAG_BADGE03_GET, MauvilleCity_Gym_EventScript_WattsonReady
+	goto_if_not_defeated TRAINER_KIRK, MauvilleCity_Gym_EventScript_WattsonNotReady
+	goto_if_not_defeated TRAINER_SHAWN, MauvilleCity_Gym_EventScript_WattsonNotReady
+	goto_if_not_defeated TRAINER_BEN, MauvilleCity_Gym_EventScript_WattsonNotReady
+	goto_if_not_defeated TRAINER_VIVIAN, MauvilleCity_Gym_EventScript_WattsonNotReady
+	goto_if_not_defeated TRAINER_ANGELO, MauvilleCity_Gym_EventScript_WattsonNotReady
+MauvilleCity_Gym_EventScript_WattsonReady::
 	trainerbattle_single TRAINER_WATTSON_1, MauvilleCity_Gym_Text_WattsonIntro, MauvilleCity_Gym_Text_WattsonDefeat, MauvilleCity_Gym_EventScript_WattsonDefeated, NO_MUSIC
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_Gym_EventScript_WattsonRematch
@@ -92,6 +99,9 @@ MauvilleCity_Gym_EventScript_WattsonDefeated::
 	clearflag FLAG_HIDE_VERDANTURF_TOWN_SCOTT
 	setflag FLAG_DEFEATED_MAUVILLE_GYM
 	setflag FLAG_BADGE03_GET
+	playfanfare MUS_LEVEL_UP
+	msgbox MauvilleCity_Gym_Text_LevelCapRaised, MSGBOX_DEFAULT
+	waitfanfare
 	addvar VAR_PETALBURG_GYM_STATE, 1
 	call_if_eq VAR_PETALBURG_GYM_STATE, 6, Common_EventScript_ReadyPetalburgGymForBattle
 	setvar VAR_0x8008, 3
@@ -259,13 +269,12 @@ MauvilleCity_Gym_EventScript_GymStatue::
 MauvilleCity_Gym_Text_GymGuideAdvice:
 	.string "Hey, how's it going, CHAMPION-\n"
 	.string "bound {PLAYER}?\p"
-	.string "Wattson, the LEADER of MAUVILLE\n"
-	.string "GYM, uses ELECTRIC-type POKéMON.\p"
-	.string "If you challenge him with WATER-type\n"
-	.string "POKéMON, he'll zap them! Bzzt!\p"
-	.string "And, he's put in switch-controlled\n"
-	.string "doors all over his GYM! Eccentric!\p"
-	.string "Hey, go for it!$"
+	.string "Wattson's GYM is all ELECTRIC types,\n"
+	.string "but don't count on GROUND types!\p"
+	.string "His TRAINERS all have an answer for\n"
+	.string "them. Bring more than one plan.\p"
+	.string "Beat all five TRAINERS and Wattson\n"
+	.string "will battle you. Go for it!$"
 
 MauvilleCity_Gym_Text_GymGuidePostVictory:
 	.string "Whoa, you're electrifying!\n"
@@ -374,8 +383,9 @@ MauvilleCity_Gym_Text_RegisteredWattson:
 	.string "in the POKéNAV.$"
 
 MauvilleCity_Gym_Text_WattsonPostBattle:
-	.string "I swell with optimism, seeing a promising\n"
-	.string "young TRAINER like you!$"
+	.string "TEAM MAGMA has taken VERDANTURF, to\n"
+	.string "the west. The road is open for you.\p"
+	.string "Go give them a shock! Wahahahah!$"
 
 MauvilleCity_Gym_Text_WattsonGoForthAndEndeavor:
 	.string "Wahahahah!\n"
@@ -419,3 +429,14 @@ MauvilleCity_Gym_Text_WattsonRematchNeedTwoMons:
 	.string "Come see me with two or more\n"
 	.string "POKéMON, all right?$"
 
+MauvilleCity_Gym_EventScript_WattsonNotReady::
+	msgbox MauvilleCity_Gym_Text_WattsonNotReady, MSGBOX_NPC
+	end
+
+MauvilleCity_Gym_Text_WattsonNotReady:
+	.string "Wahahahah! Not so fast!\n"
+	.string "Beat all five of my TRAINERS first.$"
+
+MauvilleCity_Gym_Text_LevelCapRaised:
+	.string "Your POKéMON can now grow\n"
+	.string "up to Lv. 20!$"

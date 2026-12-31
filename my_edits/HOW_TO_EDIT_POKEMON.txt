@@ -1,0 +1,71 @@
+THE POKEMON MASTER SHEET
+========================
+pokemon.csv (in this folder) holds every Pokemon's types, abilities, base stats,
+level-up moves and evolutions. The game reads it every time the ROM is built.
+
+1. Open pokemon.csv in Excel, LibreOffice or Google Sheets.
+2. Find your Pokemon (Ctrl+F) and change its row.
+3. Save it with the same name, still as a CSV file (choose "CSV UTF-8" if asked).
+4. Tell Claude "build it", or run: make -j8
+
+If something is misspelled, the build stops and tells you the line and what it
+thinks you meant. Do not change the first column or the column titles.
+Forms such as Alolan or Mega Pokemon have their own rows.
+
+WHERE THE NUMBERS COME FROM
+- Everything started as the Pokemon Radical Red values. Change whatever you like.
+- The three starters keep your own Abilities (Battle Armor, Adaptability, Clear Body).
+
+WHERE THE NUMBERS COME FROM
+- Everything started as the Pokemon Radical Red values. Change whatever you like.
+- The three starters keep your own Abilities (Battle Armor, Adaptability, Clear Body).
+
+TYPES, ABILITIES, STATS
+- Every Pokemon has a 50/50 chance of Ability 1 or Ability 2. Ability 1 is its stronger normal one,
+  Ability 2 its hidden one. The Hidden Ability column is not used in the wild, so you can leave it empty.
+- Every Pokemon has a 50/50 chance of Ability 1 or Ability 2. Ability 1 is its stronger normal one,
+  Ability 2 its hidden one. The Hidden Ability column is not used in the wild, so you can leave it empty.
+- Leave Type 2, Ability 2 or Hidden Ability empty if there is none.
+- Stats go from 1 to 255.
+
+LEVEL-UP MOVES (one cell, separated by commas)
+   1 Tackle, 1 Growl, 7 Vine Whip, 13 Razor Leaf
+- "evo" instead of a level means it is learned when evolving: evo Confusion
+- Order does not matter. TM and egg moves are not in this sheet.
+
+EVOLUTIONS (one cell; write the new Pokemon, a colon, then how)
+   Ivysaur: Level 16
+- Two or more choices are separated by a semicolon:
+   Slowbro: Level 37; Slowking: Use King's Rock
+- Leave the cell empty and the Pokemon does not evolve.
+- For a form, use its name from column 1: Raichu Alola, Typhlosion Hisui
+
+  Ways to evolve:
+   Level 16            reaches that level
+   Level up            any level-up (add a condition)
+   Use Fire Stone      any item can be used
+   Trade               (you cannot trade alone, so change these if you want them)
+
+  Extra conditions, added with a plus sign:
+   Male, Female, Friendship
+   Morning, Day, Evening, Night, Not night
+   Holding Metal Coat
+   Knows Ancient Power, Knows Fairy type move
+   With Remoraid in party, With Dark type in party
+   Attack above Defense, Attack below Defense, Attack equals Defense
+   In Hisui, Not in Hisui (the whole game is in Hoenn, so "In Hisui" never happens)
+
+  Example: Umbreon: Level 20 + Night
+
+- A few rare ones use code words such as IF_WEATHER WEATHER_RAIN or
+  EVO_SCRIPT_TRIGGER. Leave them, or replace them with something from this list.
+
+MOVES (moves.csv)
+- moves.csv works the same way: Type, Category (Physical, Special or Status), Power and PP of every move.
+- Status moves never have more than 4 PP in the game, whatever the sheet says (3 for trainers).
+- What a move does (burn chance, healing and so on) is not in the sheet. Ask Claude for that.
+
+MOVES (moves.csv)
+- moves.csv works the same way: Type, Category (Physical, Special or Status), Power and PP of every move.
+- Status moves never have more than 4 PP in the game, whatever the sheet says (3 for trainers).
+- What a move does (burn chance, healing and so on) is not in the sheet. Ask Claude for that.

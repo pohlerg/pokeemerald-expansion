@@ -1,5 +1,6 @@
 #include "global.h"
 #include "battle.h"
+#include "battle_ai_record.h"
 #include "battle_anim.h"
 #include "battle_arena.h"
 #include "battle_controllers.h"
@@ -1056,11 +1057,11 @@ void HandleMoveSwitching(enum BattlerId battler)
             moveInfo->maxPP[gMoveSelectionCursor[battler]] = moveInfo->maxPP[gMultiUsePlayerCursor];
             moveInfo->maxPP[gMultiUsePlayerCursor] = i;
 
-            if (gBattleMons[battler].volatiles.mimickedMoves & (1u << gMoveSelectionCursor[battler]))
-            {
-                gBattleMons[battler].volatiles.mimickedMoves &= ~(1u << gMoveSelectionCursor[battler]);
-                gBattleMons[battler].volatiles.mimickedMoves |= 1u << gMultiUsePlayerCursor;
-            }
+            u32 mimickedMoves = gBattleMons[battler].volatiles.mimickedMoves;
+            if (((mimickedMoves >> gMoveSelectionCursor[battler]) & 1) != ((mimickedMoves >> gMultiUsePlayerCursor) & 1))
+                gBattleMons[battler].volatiles.mimickedMoves = mimickedMoves ^ ((1u << gMoveSelectionCursor[battler]) | (1u << gMultiUsePlayerCursor));
+
+            SwapRecordedMoves(battler, gMoveSelectionCursor[battler], gMultiUsePlayerCursor);
 
             MoveSelectionDisplayMoveNames(battler);
 

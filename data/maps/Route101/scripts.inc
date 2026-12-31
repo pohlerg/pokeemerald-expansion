@@ -309,3 +309,18 @@ Route101_Text_RouteSign:
 	.string "ROUTE 101\n"
 	.string "{UP_ARROW} OLDALE TOWN$"
 
+Route101_EventScript_Robin::
+	trainerbattle_single TRAINER_ROBIN_ROUTE_101, Route101_Text_RobinIntro, Route101_Text_RobinDefeat
+	msgbox Route101_Text_RobinPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route101_Text_RobinIntro:
+	.string "I had to count sheep to sleep last\n"
+	.string "night. Two of them followed me home!$"
+
+Route101_Text_RobinDefeat:
+	.string "Yaaawn…$"
+
+Route101_Text_RobinPostBattle:
+	.string "WOOLOO is so fluffy that punches\n"
+	.string "barely hurt. Special moves do!$"

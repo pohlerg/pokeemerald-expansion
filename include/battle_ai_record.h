@@ -3,6 +3,7 @@
 
 void RecordLastUsedMoveBy(enum BattlerId battlerId, enum Move move);
 void RecordKnownMove(enum BattlerId battlerId, enum Move move);
+void SwapRecordedMoves(enum BattlerId battler, u32 slot1, u32 slot2);
 void RecordAllMoves(enum BattlerId battler);
 void RecordAbilityBattle(enum BattlerId battlerId, enum Ability abilityId);
 void RecordItemEffectBattle(enum BattlerId battlerId, enum HoldEffect itemEffect);

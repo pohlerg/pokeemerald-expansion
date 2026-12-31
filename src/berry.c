@@ -2712,6 +2712,8 @@ static u32 GetBerryTreeAge(u8 id, u8 stage)
 
 static u8 GetBerryCountByBerryTreeId(u8 id)
 {
+    if (OW_BERRY_PICK_AMOUNT != 0 && gSaveBlock1Ptr->berryTrees[id].berryYield != 0)
+        return OW_BERRY_PICK_AMOUNT;
     return gSaveBlock1Ptr->berryTrees[id].berryYield;
 }
 

@@ -253,6 +253,20 @@ ALL_TEACHING_TYPES_JSON := $(LEARNSET_HELPERS_BUILD_DIR)/all_teaching_types.json
 WILD_ENCOUNTERS_TOOL_DIR := $(TOOLS_DIR)/wild_encounters
 AUTO_GEN_TARGETS += $(DATA_SRC_SUBDIR)/wild_encounters.h
 
+# species_edits.h is generated from the owner's spreadsheet of types, abilities and base stats
+SPECIES_CSV_TOOL := $(TOOLS_DIR)/species_csv/species_csv_to_header.py
+AUTO_GEN_TARGETS += $(DATA_SRC_SUBDIR)/pokemon/species_edits.h
+
+$(DATA_SRC_SUBDIR)/pokemon/species_edits.h: my_edits/pokemon.csv $(SPECIES_CSV_TOOL) $(INCLUDE_DIRS)/constants/species.h $(INCLUDE_DIRS)/constants/abilities.h $(DATA_SRC_SUBDIR)/abilities.h
+	python3 $(SPECIES_CSV_TOOL) $< $@
+
+# moves_edits.h is generated from the owner's spreadsheet of move types, power and PP
+MOVES_CSV_TOOL := $(TOOLS_DIR)/species_csv/moves_csv_to_header.py
+AUTO_GEN_TARGETS += $(DATA_SRC_SUBDIR)/moves_edits.h
+
+$(DATA_SRC_SUBDIR)/moves_edits.h: my_edits/moves.csv $(MOVES_CSV_TOOL) $(INCLUDE_DIRS)/constants/moves.h
+	python3 $(MOVES_CSV_TOOL) $< $@
+
 MISC_TOOL_DIR := $(TOOLS_DIR)/misc
 AUTO_GEN_TARGETS +=  $(INCLUDE_DIRS)/constants/script_commands.h
 

@@ -633,3 +633,25 @@ const u16 gObjectEventPic_PidgeyOld[] = INCGFX_U16("graphics/object_events/pics/
 const u16 gObjectEventPic_ClefairyOld[] = INCGFX_U16("graphics/object_events/pics/pokemon_old/clefairy.png", ".4bpp", "-mwidth 2 -mheight 2");
 
 #endif // IS_FRLG
+
+// Gold, the male player character. Brendan's pictures are still used for the rival.
+const u32 gObjectEventPic_GoldNormalRunning[] = INCBIN_U32("graphics/object_events/pics/people/gold/walking.4bpp", "graphics/object_events/pics/people/gold/running.4bpp");
+const u16 gObjectEventPal_Gold[] = INCGFX_U16("graphics/object_events/palettes/gold.pal", ".gbapal");
+const u32 gObjectEventPic_GoldFieldMove[] = INCGFX_U32("graphics/object_events/pics/people/gold/field_move.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_GoldSurfing[] = INCGFX_U32("graphics/object_events/pics/people/gold/surfing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_GoldMachBike[] = INCGFX_U32("graphics/object_events/pics/people/gold/mach_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_GoldAcroBike[] = INCGFX_U32("graphics/object_events/pics/people/gold/acro_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_GoldFishing[] = INCGFX_U32("graphics/object_events/pics/people/gold/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_GoldWatering[] = INCGFX_U32("graphics/object_events/pics/people/gold/watering.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_GoldDecorating[] = INCGFX_U32("graphics/object_events/pics/people/gold/decorating.png", ".4bpp");
+
+// Leaf from FireRed/LeafGreen, the female player character. May's pictures are still used for the rival.
+const u32 gObjectEventPic_LeafNormalRunning[] = INCBIN_U32("graphics/object_events/pics/people/leaf_player/walking.4bpp", "graphics/object_events/pics/people/leaf_player/running.4bpp");
+const u16 gObjectEventPal_Leaf[] = INCGFX_U16("graphics/object_events/palettes/player_frlg.pal", ".gbapal");
+const u32 gObjectEventPic_LeafFieldMove[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/field_move.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_LeafSurfing[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/surfing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_LeafMachBike[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/mach_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_LeafAcroBike[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/acro_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_LeafFishing[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_LeafWatering[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/watering.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_LeafDecorating[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/decorating.png", ".4bpp");

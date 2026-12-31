@@ -6,88 +6,159 @@ HOW TO EDIT
 - Change anything on a line, delete a line to remove a Pokemon, or add a line (max 6 per trainer).
 - Write (boss) at the end of a trainer's line starting with ">>" if beating them should raise the level cap.
 - Leave the code in [brackets] alone. It tells me which trainer you mean.
+- A line starting with (idea: ...) only explains the theme. The game does not use it.
 - Trainers you don't touch stay as they are. IVs are always 31 and EVs always 0, so they aren't listed.
 - Rivals appear 3 times each for May and Brendan: MUDKIP / TREECKO / TORCHIC in the code is YOUR starter's type:
   TREECKO = Grass (Chespin), TORCHIC = Fire (Cyndaquil), MUDKIP = Water (Piplup).
 - Phone rematches are not included.
 
 
-########## Route 103 ##########
+########## NEW OPENING: starter to the bridge boss (all C tier, in order) ##########
 
->> Rival May  [TRAINER_MAY_ROUTE_103_TREECKO]
-   Torchic | Lv 5 | - | - | - | default
+--- Route 101 ---
 
->> Rival May  [TRAINER_MAY_ROUTE_103_TORCHIC]
-   Mudkip | Lv 5 | - | - | - | default
+>> Lass Robin  [TRAINER_ROBIN_ROUTE_101]
+   (idea: counting sheep)
+   Wooloo | Lv 6 | Oran Berry | Bulletproof | Impish | Tackle, Growl, Defense Curl
+   Mareep | Lv 6 | Magnet | Static | Modest | Thunder Shock, Tackle, Growl
 
->> Rival May  [TRAINER_MAY_ROUTE_103_MUDKIP]
-   Treecko | Lv 5 | - | - | - | default
+--- Route 103 (south) ---
 
->> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_TREECKO]
-   Torchic | Lv 5 | - | - | - | default
+>> Bird Keeper Finch  [TRAINER_FINCH_ROUTE_103]
+   (idea: the early bird and the worm in its apple)
+   Rookidee | Lv 6 | Sharp Beak | Unnerve | Adamant | Peck, Hone Claws, Leer
+   Applin | Lv 6 | Oran Berry | Gluttony | Adamant | Astonish, Rollout, Defense Curl
 
->> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_TORCHIC]
-   Mudkip | Lv 5 | - | - | - | default
+--- Route 102 ---
 
->> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_MUDKIP]
-   Treecko | Lv 5 | - | - | - | default
+>> Youngster Calvin  [TRAINER_CALVIN_1]
+   (idea: breakfast: nuts, olives and cream)
+   Skwovet | Lv 6 | Oran Berry | Cheek Pouch | Adamant | Tackle, Bite, Tail Whip
+   Smoliv | Lv 6 | Miracle Seed | Harvest | Modest | Absorb, Tackle, Growth
+   Milcery | Lv 6 | Fairy Feather | Sweet Veil | Bold | Draining Kiss, Acid Armor, Tackle
+
+>> Youngster Allen  [TRAINER_ALLEN]
+   (idea: go ahead, hit me)
+   Wynaut | Lv 6 | Oran Berry | Shadow Tag | Bold | Counter, Mirror Coat, Encore
+   Riolu | Lv 6 | Black Belt | Inner Focus | Jolly | Quick Attack, Counter, Rock Smash
+
+>> Bug Catcher Rick  [TRAINER_RICK]
+   (idea: hide and seek: a fake tree, a fake Poke Ball, a fake pine cone)
+   Bonsly | Lv 6 | Rindo Berry | Sturdy | Impish | Rock Throw, Flail, Fake Tears
+   Foongus | Lv 6 | Oran Berry | Effect Spore | Calm | Mega Drain, Astonish, Stun Spore
+   Pineco | Lv 7 | Silver Powder | Sturdy | Relaxed | Bug Bite, Tackle, Protect
+
+>> Lass Tiana  [TRAINER_TIANA]
+   (idea: a girl band)
+   Kricketot | Lv 6 | Silver Powder | Technician | Modest | Struggle Bug, Tackle, Growl
+   Chingling | Lv 6 | Twisted Spoon | Levitate | Modest | Confusion, Echoed Voice, Growl
+   Jigglypuff | Lv 7 | Oran Berry | Cute Charm | Modest | Disarming Voice, Echoed Voice, Disable
+
+--- Route 104 (from Petalburg) ---
+
+>> Hex Maniac Luna  [TRAINER_LUNA_ROUTE_104]
+   (idea: midnight: an owl, a candle and a sneak thief)
+   Hoothoot | Lv 7 | Sharp Beak | Tinted Lens | Modest | Peck, Confusion, Growl
+   Litwick | Lv 7 | Spell Tag | Flame Body | Modest | Ember, Hex, Will-O-Wisp
+   Impidimp | Lv 7 | Oran Berry | Prankster | Adamant | Fake Out, Bite, Torment
+
+--- Route 104 (beach) ---
+
+>> Fisherman Ned  [TRAINER_NED_ROUTE_104]
+   (idea: everything he hooked by mistake)
+   Barboach | Lv 7 | Rindo Berry | Oblivious | Modest | Mud Shot, Water Gun, Rest
+   Tynamo | Lv 7 | Magnet | Levitate | Modest | Charge Beam, Spark, Thunder Wave
+   Inkay | Lv 7 | Oran Berry | Contrary | Adamant | Payback, Peck, Wrap
+
+>> Fisherman Billy  [TRAINER_BILLY]
+   (idea: a day at the beach: snack thief, sand castle, fruit)
+   Wingull | Lv 7 | Sharp Beak | Hydration | Modest | Water Gun, Gust, Quick Attack
+   Sandshrew | Lv 7 | Oran Berry | Sand Veil | Adamant | Rapid Spin, Mud Shot, Rollout
+   Bounsweet | Lv 7 | Miracle Seed | Sweet Veil | Modest | Magical Leaf, Rapid Spin, Charm
+
+>> Fisherman Darian  [TRAINER_DARIAN]
+   (idea: they all love the rain)
+   Lotad | Lv 7 | Coba Berry | Swift Swim | Modest | Rain Dance, Water Gun, Absorb
+   Tadbulb | Lv 7 | Magnet | Static | Modest | Thunder Shock, Water Gun, Mud-Slap
+   Goomy | Lv 7 | Oran Berry | Hydration | Modest | Dragon Breath, Water Gun, Absorb
+
+--- Route 104 (optional, gives TM Bullet Seed) ---
+
+>> Aroma Lady Fern  [TRAINER_FERN_ROUTE_104]
+   (idea: sun worshippers)
+   Vulpix | Lv 7 | Charcoal | Drought | Timid | Ember, Quick Attack, Will-O-Wisp
+   Helioptile | Lv 7 | Oran Berry | Dry Skin | Timid | Thunder Shock, Quick Attack, Mud-Slap
+   Bellsprout | Lv 7 | Poison Barb | Chlorophyll | Modest | Vine Whip, Acid, Growth
+   Charcadet | Lv 7 | Passho Berry | Flash Fire | Modest | Ember, Clear Smog, Astonish
+   Seedot | Lv 7 | Miracle Seed | Infiltrator | Adamant | Bullet Seed, Quick Attack, Payback
+
+--- Route 104 (Magma double battle) ---
+
+>> Team Magma Grunt  [TRAINER_GRUNT_ROUTE_104_1]
+   (idea: a sneak attack: Purrloin's Fake Out buys time for the fire)
+   Charcadet | Lv 7 | Spell Tag | Flash Fire | Modest | Ember, Astonish, Clear Smog
+   Purrloin | Lv 7 | Black Glasses | Prankster | Timid | Fake Out, Fake Tears, Snarl
+
+>> Team Magma Grunt  [TRAINER_GRUNT_ROUTE_104_2]
+   (idea: volcano and desert)
+   Slugma | Lv 7 | Charcoal | Flame Body | Modest | Ember, Smog, Rock Throw
+   Trapinch | Lv 7 | Oran Berry | Sheer Force | Adamant | Mud Shot, Bite, Quick Attack
+
+--- Route 103 bridge ---
+
+>> Youngster Mike  [TRAINER_MIKE_ROUTE_103]
+   (idea: building a car: fuel, gears, engine)
+   Rolycoly | Lv 7 | Passho Berry | Heatproof | Impish | Smack Down, Rapid Spin, Smokescreen
+   Klink | Lv 7 | Magnet | Clear Body | Modest | Thunder Shock, Metal Sound, Vise Grip
+   Varoom | Lv 7 | Poison Barb | Overcoat | Adamant | Smog, Lick, Headbutt
+
+>> Ninja Boy Kenji  [TRAINER_KENJI_ROUTE_103]
+   (idea: ninja tricks)
+   Nincada | Lv 7 | Silver Powder | Compound Eyes | Adamant | Bug Bite, Mud-Slap, Scratch
+   Croagunk | Lv 7 | Black Belt | Poison Touch | Adamant | Fake Out, Rock Smash, Poison Sting
+   Shuppet | Lv 7 | Spell Tag | Frisk | Adamant | Shadow Sneak, Screech, Knock Off
 
 
 ########## Route 103 bridge ##########
 
 >> Rival May  [TRAINER_MAY_ROUTE_103_BRIDGE_TREECKO] (boss)
-   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
-   Torchic | Lv 9 | Oran Berry | Speed Boost | Adamant | Ember, Double Kick, Protect
-   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Aron | Lv 7 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Torchic | Lv 8 | Oran Berry | Speed Boost | Adamant | Ember, Double Kick, Protect
+   Bagon | Lv 7 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
    Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
 
 >> Rival May  [TRAINER_MAY_ROUTE_103_BRIDGE_TORCHIC] (boss)
-   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
-   Mudkip | Lv 9 | Oran Berry | - | Adamant | Aqua Jet, Bulldoze, Growl
-   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Aron | Lv 7 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Mudkip | Lv 8 | Oran Berry | - | Adamant | Aqua Jet, Bulldoze, Growl
+   Bagon | Lv 7 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
    Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
 
 >> Rival May  [TRAINER_MAY_ROUTE_103_BRIDGE_MUDKIP] (boss)
-   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
-   Treecko | Lv 9 | Oran Berry | - | Timid | Absorb, Leech Seed, Detect, Aerial Ace
-   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Aron | Lv 7 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Treecko | Lv 8 | Oran Berry | - | Timid | Absorb, Leech Seed, Detect, Aerial Ace
+   Bagon | Lv 7 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
    Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
 
 >> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_BRIDGE_TREECKO] (boss)
-   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
-   Torchic | Lv 9 | Oran Berry | Speed Boost | Adamant | Ember, Double Kick, Protect
-   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Aron | Lv 7 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Torchic | Lv 8 | Oran Berry | Speed Boost | Adamant | Ember, Double Kick, Protect
+   Bagon | Lv 7 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
    Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
 
 >> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_BRIDGE_TORCHIC] (boss)
-   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
-   Mudkip | Lv 9 | Oran Berry | - | Adamant | Aqua Jet, Bulldoze, Growl
-   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Aron | Lv 7 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Mudkip | Lv 8 | Oran Berry | - | Adamant | Aqua Jet, Bulldoze, Growl
+   Bagon | Lv 7 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
    Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
 
 >> Rival Brendan  [TRAINER_BRENDAN_ROUTE_103_BRIDGE_MUDKIP] (boss)
-   Aron | Lv 8 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
-   Treecko | Lv 9 | Oran Berry | - | Timid | Absorb, Leech Seed, Detect, Aerial Ace
-   Bagon | Lv 8 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
+   Aron | Lv 7 | Chople Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Metal Claw
+   Treecko | Lv 8 | Oran Berry | - | Timid | Absorb, Leech Seed, Detect, Aerial Ace
+   Bagon | Lv 7 | Muscle Band | - | Adamant | Headbutt, Dragon Dance, Ember, Bite
    Taillow | Lv 7 | Flame Orb | Guts | Jolly | Peck, Protect, Quick Attack
 
 
 ########## Route 102 ##########
-
->> Youngster Calvin  [TRAINER_CALVIN_1]
-   Poochyena | Lv 5 | - | - | - | default
-
->> Bug Catcher Rick  [TRAINER_RICK]
-   Wurmple | Lv 4 | - | - | - | default
-   Wurmple | Lv 4 | - | - | - | default
-
->> Lass Tiana  [TRAINER_TIANA]
-   Zigzagoon | Lv 4 | - | - | - | default
-   Shroomish | Lv 4 | - | - | - | default
-
->> Youngster Allen  [TRAINER_ALLEN]
-   Zigzagoon | Lv 4 | - | - | - | default
-   Taillow | Lv 3 | - | - | - | default
 
 
 ########## Petalburg Woods ##########
@@ -137,9 +208,6 @@ HOW TO EDIT
    Magikarp | Lv 6 | - | - | - | default
    Magikarp | Lv 7 | - | - | - | default
 
->> Youngster Billy  [TRAINER_BILLY]
-   Zigzagoon | Lv 5 | - | - | - | default
-   Seedot | Lv 7 | - | - | - | default
 
 >> Lass Haley  [TRAINER_HALEY_1]
    Lotad | Lv 6 | - | - | - | default
@@ -148,83 +216,66 @@ HOW TO EDIT
 >> Rich Boy Winston  [TRAINER_WINSTON_1]
    Zigzagoon | Lv 7 | Nugget | - | - | default
 
->> Lady Cindy  [TRAINER_CINDY_1]
-   Zigzagoon | Lv 7 | Nugget | - | - | default
 
 >> Twins Gina & Mia (double battle)  [TRAINER_GINA_AND_MIA_1]
    Seedot | Lv 6 | - | - | - | default
    Lotad | Lv 6 | - | - | - | default
 
->> Fisherman Darian  [TRAINER_DARIAN]
-   Magikarp | Lv 9 | - | - | - | default
 
-
-########## Rustboro City Gym ##########
-
->> Leader Roxanne  [TRAINER_ROXANNE_1]
-   Geodude | Lv 12 | - | - | - | Tackle, Defense Curl, Rock Throw, Rock Tomb
-   Geodude | Lv 12 | - | - | - | Tackle, Defense Curl, Rock Throw, Rock Tomb
-   Nosepass | Lv 15 | Oran Berry | - | - | Block, Harden, Tackle, Rock Tomb
+########## Rustboro City Gym (second gym, cap 20, all must be beaten) ##########
 
 >> Youngster Josh  [TRAINER_JOSH]
-   Geodude | Lv 10 | - | - | - | Tackle
+   (idea: a school trip to the fossil museum)
+   Shieldon | Lv 17 | Chople Berry | Sturdy | Calm | Ancient Power, Metal Sound, Take Down, Protect
+   Kabuto | Lv 18 | Rindo Berry | Battle Armor | Adamant | Aqua Jet, Rock Tomb, Mud Shot, Absorb
 
 >> Youngster Tommy  [TRAINER_TOMMY]
-   Geodude | Lv 8 | - | - | - | default
-   Geodude | Lv 8 | - | - | - | default
+   (idea: pet rocks)
+   Bonsly | Lv 17 | Passho Berry | Sturdy | Adamant | Rock Tomb, Low Kick, Feint Attack, Copycat
+   Roggenrola | Lv 17 | Oran Berry | Sturdy | Adamant | Rock Blast, Headbutt, Bulldoze, Iron Defense
+   Rockruff | Lv 18 | Silk Scarf | Vital Spirit | Jolly | Rock Tomb, Bite, Howl, Fire Fang
 
 >> Hiker Marc  [TRAINER_MARC]
-   Geodude | Lv 8 | - | - | - | default
-   Geodude | Lv 8 | - | - | - | default
+   (idea: stacking a cairn)
+   Nacli | Lv 17 | Rindo Berry | Purifying Salt | Impish | Rock Blast, Headbutt, Iron Defense, Smack Down
+   Dwebble | Lv 18 | Oran Berry | Sturdy | Adamant | Rock Blast, Bug Bite, Bulldoze, Withdraw
+   Onix | Lv 18 | Passho Berry | Rock Head | Impish | Rock Tomb, Bind, Gyro Ball, Stealth Rock
+
+>> Leader Roxanne  [TRAINER_ROXANNE_1] (boss)
+   (idea: a lesson about fossils, Lileep soaks up Water moves)
+   Lileep | Lv 18 | Hard Stone | Storm Drain | Modest | Mega Drain, Ancient Power, Acid, Confuse Ray
+   Omanyte | Lv 18 | Rindo Berry | Shell Armor | Modest | Water Pulse, Ancient Power, Bite, Icy Wind
+   Anorith | Lv 18 | Oran Berry | Swift Swim | Jolly | Fury Cutter, Rock Tomb, Aqua Jet, Metal Claw
+   Tyrunt | Lv 19 | Yache Berry | Strong Jaw | Adamant | Bite, Rock Tomb, Bulldoze, Dragon Tail
+   Cranidos | Lv 19 | Chople Berry | Mold Breaker | Jolly | Rock Tomb, Zen Headbutt, Take Down, Pursuit
+   Nosepass | Lv 20 | Sitrus Berry | Sturdy | Relaxed | Rock Tomb, Discharge, Bulldoze, Thunder Wave
 
 
-########## Rusturf Tunnel ##########
-
->> Team Aqua Grunt  [TRAINER_GRUNT_RUSTURF_TUNNEL]
-   Poochyena | Lv 11 | - | - | - | default
+########## Rusturf Tunnel (from Verdanturf, both cannot be avoided) ##########
 
 >> Hiker Mike  [TRAINER_MIKE_2]
-   Geodude | Lv 16 | - | - | - | default
-   Geodude | Lv 16 | - | - | - | default
-   Machop | Lv 16 | - | - | - | default
+   (idea: arm wrestling)
+   Makuhita | Lv 18 | Oran Berry | Sheer Force | Adamant | Force Palm, Fake Out, Knock Off, Whirlwind
+   Timburr | Lv 18 | Sitrus Berry | Iron Fist | Adamant | Wake-Up Slap, Rock Tomb, Mach Punch, Bulk Up
+   Machop | Lv 18 | Focus Band | Guts | Jolly | Low Sweep, Rock Tomb, Mach Punch, Revenge
+
+>> Team Magma Grunt  [TRAINER_GRUNT_RUSTURF_TUNNEL_MAGMA]
+   (idea: the last of the digging crew)
+   Diglett | Lv 18 | Focus Band | Sand Force | Jolly | Bulldoze, Rock Blast, Sucker Punch, Scratch
+   Woobat | Lv 18 | Charti Berry | Simple | Timid | Confusion, Air Cutter, Assurance, Imprison
+   Onix | Lv 18 | Rindo Berry | Sturdy | Impish | Rock Tomb, Bulldoze, Bind, Stealth Rock
+
+>> Team Aqua grunt with Peeko (after Roxanne, not reworked yet)  [TRAINER_GRUNT_RUSTURF_TUNNEL]
+   Poochyena | Lv 11 | - | - | - | default
 
 
-########## Route 116 ##########
-
->> Youngster Joey  [TRAINER_JOEY]
-   Machop | Lv 9 | - | - | - | default
-
->> Bug Catcher Jose  [TRAINER_JOSE]
-   Wurmple | Lv 8 | - | - | - | default
-   Nincada | Lv 8 | - | - | - | default
-
->> School Kid Jerry  [TRAINER_JERRY_1]
-   Ralts | Lv 9 | - | - | - | default
-
->> Hiker Clark  [TRAINER_CLARK]
-   Geodude | Lv 8 | - | - | - | default
-
->> Lass Janice  [TRAINER_JANICE]
-   Marill | Lv 9 | - | - | - | default
-
->> School Kid Karen  [TRAINER_KAREN_1]
-   Shroomish | Lv 9 | - | - | - | default
-
->> Lady Sarah  [TRAINER_SARAH]
-   Lotad | Lv 8 | - | - | - | default
-   Zigzagoon | Lv 8 | Nugget | - | - | default
-
->> Rich Boy Dawson  [TRAINER_DAWSON]
-   Zigzagoon | Lv 8 | Nugget | - | - | default
-   Poochyena | Lv 8 | - | - | - | default
+########## Route 116 (cannot be avoided) ##########
 
 >> Hiker Devan  [TRAINER_DEVAN]
-   Geodude | Lv 8 | - | - | - | default
-   Geodude | Lv 8 | - | - | - | default
-
->> Youngster Johnson  [TRAINER_JOHNSON]
-   Shroomish | Lv 8 | - | - | - | default
-   Lotad | Lv 8 | - | - | - | default
+   (idea: a hiking lunch: mushrooms, nuts and a pack animal)
+   Shroomish | Lv 18 | Occa Berry | Poison Heal | Bold | Mega Drain, Headbutt, Stun Spore, Leech Seed
+   Skwovet | Lv 18 | Sitrus Berry | Cheek Pouch | Adamant | Body Slam, Bite, Bullet Seed, Stuff Cheeks
+   Phanpy | Lv 19 | Rindo Berry | Pickup | Adamant | Magnitude, Ice Shard, Rollout, Endure
 
 
 ########## Route 106 ##########
@@ -398,23 +449,41 @@ HOW TO EDIT
    Carvanha | Lv 14 | - | - | - | default
 
 
-########## Route 110 ##########
+########## Route 110: the road to Mauville (all five cannot be avoided, in this order) ##########
+
+>> Youngster Timmy  [TRAINER_TIMMY]
+   (idea: the paper round: birds bring the papers, dogs chase him)
+   Fletchling | Lv 9 | Yache Berry | Gale Wings | Jolly | Peck, Quick Attack, Growl
+   Lillipup | Lv 9 | Silk Scarf | Vital Spirit | Adamant | Bite, Tackle, Baby-Doll Eyes
+   Yamper | Lv 10 | Oran Berry | Competitive | Jolly | Nuzzle, Bite, Tackle
 
 >> Psychic Edward  [TRAINER_EDWARD]
-   Abra | Lv 15 | - | - | - | Hidden Power
+   (idea: a magic show: the rabbit, the dove and hypnosis)
+   Bunnelby | Lv 10 | Chople Berry | Huge Power | Jolly | Quick Attack, Mud-Slap, Double Slap
+   Pidove | Lv 10 | Sharp Beak | Super Luck | Adamant | Wing Attack, Quick Attack, Leer
+   Inkay | Lv 11 | Lum Berry | Contrary | Careful | Foul Play, Psybeam, Hypnosis, Peck
 
->> Psychic Jaclyn  [TRAINER_JACLYN]
-   Abra | Lv 16 | - | - | - | Hidden Power
+>> Collector Joseph  [TRAINER_JOSEPH]
+   (idea: an antiques dealer: clay doll, tea cup, bronze mirror)
+   Baltoy | Lv 10 | Colbur Berry | Levitate | Bold | Mud Shot, Confusion, Rapid Spin, Rock Tomb
+   Sinistea | Lv 11 | Oran Berry | Weak Armor | Modest | Ominous Wind, Mega Drain, Withdraw
+   Bronzor | Lv 11 | Lum Berry | Levitate | Relaxed | Hypnosis, Confusion, Confuse Ray, Tackle
 
->> Collector Edwin  [TRAINER_EDWIN_1]
-   Lombre | Lv 14 | - | - | - | default
-   Nuzleaf | Lv 14 | - | - | - | default
+>> Triathlete Alyssa  [TRAINER_ALYSSA]
+   (idea: a triathlon: swim, bike, run)
+   Remoraid | Lv 10 | Wacan Berry | Sniper | Modest | Water Gun, Psybeam, Aurora Beam
+   Varoom | Lv 10 | Shuca Berry | Filter | Adamant | Smog, Headbutt, Assurance, Taunt
+   Blitzle | Lv 11 | Magnet | Sap Sipper | Hasty | Shock Wave, Quick Attack, Flame Charge, Tail Whip
 
->> Fisherman Dale  [TRAINER_DALE]
-   Tentacool | Lv 11 | - | - | - | default
-   Wailmer | Lv 14 | - | - | - | default
-   Tentacool | Lv 11 | - | - | - | default
-   Wailmer | Lv 14 | - | - | - | default
+>> Aqua Admin Shelly  [TRAINER_SHELLY_ROUTE_110] (boss)
+   (idea: laying siege to Mauville: scout, smoke, digger, cannon and the captain)
+   Wingull | Lv 10 | Wacan Berry | Hydration | Timid | Wing Attack, Water Pulse, Supersonic, Quick Attack
+   Koffing | Lv 11 | Oran Berry | Neutralizing Gas | Bold | Smog, Poison Gas, Assurance, Self-Destruct
+   Drilbur | Lv 11 | Passho Berry | Mold Breaker | Jolly | Mud-Slap, Rapid Spin, Metal Claw, Fury Swipes
+   Clauncher | Lv 11 | Mystic Water | Mega Launcher | Modest | Water Pulse, Vise Grip, Smack Down
+   Carvanha | Lv 12 | Sitrus Berry | Speed Boost | Adamant | Aqua Jet, Bite, Poison Fang, Protect
+
+########## Route 110: Cycling Road and the Slateport side (later) ##########
 
 >> Triathlete Jacob  [TRAINER_JACOB]
    Voltorb | Lv 6 | - | - | - | default
@@ -440,82 +509,36 @@ HOW TO EDIT
    Plusle | Lv 14 | Oran Berry | - | - | default
    Minun | Lv 14 | Oran Berry | - | - | default
 
->> Youngster Timmy  [TRAINER_TIMMY]
-   Aron | Lv 15 | - | - | - | default
-   Electrike | Lv 13 | - | - | - | default
-
 >> Pokefan Kaleb  [TRAINER_KALEB]
    Minun | Lv 14 | Oran Berry | - | - | default
    Plusle | Lv 14 | Oran Berry | - | - | default
 
->> Guitarist Joseph  [TRAINER_JOSEPH]
-   Electrike | Lv 14 | - | - | - | default
-   Voltorb | Lv 14 | - | - | - | default
-
->> Triathlete Alyssa  [TRAINER_ALYSSA]
-   Magnemite | Lv 15 | - | - | - | default
-
->> Rival May  [TRAINER_MAY_ROUTE_110_TREECKO]
-   Wingull | Lv 18 | - | - | - | default
-   Lombre | Lv 18 | - | - | - | default
-   Combusken | Lv 20 | - | - | - | default
-
->> Rival May  [TRAINER_MAY_ROUTE_110_TORCHIC]
-   Lombre | Lv 18 | - | - | - | default
-   Slugma | Lv 18 | - | - | - | default
-   Marshtomp | Lv 20 | - | - | - | default
-
->> Rival May  [TRAINER_MAY_ROUTE_110_MUDKIP]
-   Wingull | Lv 18 | - | - | - | default
-   Slugma | Lv 18 | - | - | - | default
-   Grovyle | Lv 20 | - | - | - | default
-
->> Rival Brendan  [TRAINER_BRENDAN_ROUTE_110_TREECKO]
-   Wingull | Lv 18 | - | - | - | default
-   Lombre | Lv 18 | - | - | - | default
-   Combusken | Lv 20 | - | - | - | default
-
->> Rival Brendan  [TRAINER_BRENDAN_ROUTE_110_TORCHIC]
-   Lombre | Lv 18 | - | - | - | default
-   Slugma | Lv 18 | - | - | - | default
-   Marshtomp | Lv 20 | - | - | - | default
-
->> Rival Brendan  [TRAINER_BRENDAN_ROUTE_110_MUDKIP]
-   Slugma | Lv 18 | - | - | - | default
-   Wingull | Lv 18 | - | - | - | default
-   Grovyle | Lv 20 | - | - | - | default
-
-
-########## Route 103 (east side, later) ##########
-
->> Aroma Lady Daisy  [TRAINER_DAISY]
-   Shroomish | Lv 14 | - | - | - | default
-   Roselia | Lv 14 | - | - | - | default
-
->> Twins Amy & Liv (double battle)  [TRAINER_AMY_AND_LIV_1]
-   Plusle | Lv 15 | - | - | - | default
-   Minun | Lv 15 | - | - | - | default
-
->> Fisherman Andrew  [TRAINER_ANDREW]
-   Magikarp | Lv 5 | - | - | - | default
-   Tentacool | Lv 10 | - | - | - | default
-   Magikarp | Lv 15 | - | - | - | default
-
->> Pokefan Miguel  [TRAINER_MIGUEL_1]
-   Skitty | Lv 15 | Oran Berry | - | - | default
+########## Route 103 tree maze (after the bridge) ##########
+Nico and Skye fight together at the end and give TM Icy Wind and a Rare Candy.
 
 >> Guitarist Marcos  [TRAINER_MARCOS]
-   Voltorb | Lv 15 | - | - | - | default
+   (idea: campfire concert)
+   Whismur | Lv 11 | Oran Berry | Scrappy | Modest | Echoed Voice, Astonish, Howl
+   Toxel | Lv 11 | Poison Barb | Static | Modest | Nuzzle, Acid, Growl
+   Voltorb | Lv 12 | Magnet | Static | Timid | Charge Beam, Swift, Rollout
 
 >> Black Belt Rhett  [TRAINER_RHETT]
-   Makuhita | Lv 15 | - | - | - | default
+   (idea: lumberjack: his partner gnaws, and one stump fought back)
+   Bidoof | Lv 11 | Oran Berry | Simple | Adamant | Headbutt, Rollout, Defense Curl
+   Phantump | Lv 11 | Occa Berry | Natural Cure | Adamant | Leafage, Astonish, Growth
+   Timburr | Lv 12 | Black Belt | Iron Fist | Adamant | Low Kick, Rock Throw, Bulk Up
 
->> Swimmer M Pete  [TRAINER_PETE]
-   Tentacool | Lv 15 | - | - | - | default
+>> Cooltrainer Nico  [TRAINER_NICO_ROUTE_103]
+   (idea: snow day, half 1: sledding. Skye's Vulpix brings the snow)
+   Cubchoo | Lv 11 | Never-Melt Ice | Slush Rush | Adamant | Icicle Spear, Fury Swipes, Charm
+   Spheal | Lv 11 | Rindo Berry | Thick Fat | Modest | Water Pulse, Powder Snow, Encore
+   Swinub | Lv 12 | Soft Sand | Thick Fat | Adamant | Bulldoze, Ice Shard, Rock Tomb
 
->> Swimmer F Isabelle  [TRAINER_ISABELLE]
-   Marill | Lv 15 | - | - | - | default
-
+>> Cooltrainer Skye  [TRAINER_SKYE_ROUTE_103]
+   (idea: snow day, half 2: snow angels)
+   Vulpix-Alola | Lv 11 | Oran Berry | Snow Warning | Timid | Icy Wind, Disarming Voice, Encore
+   Snorunt | Lv 11 | Occa Berry | Refrigerate | Jolly | Ice Shard, Bite, Protect
+   Smoochum | Lv 12 | Twisted Spoon | Oblivious | Timid | Fake Out, Psybeam, Icy Wind
 
 ########## Route 110 Trick House Puzzle 1 ##########
 
@@ -634,78 +657,95 @@ HOW TO EDIT
 ########## Mauville City ##########
 
 >> Rival Wally  [TRAINER_WALLY_MAUVILLE]
-   Ralts | Lv 16 | - | - | - | default
+   Budew | Lv 12 | Miracle Seed | Natural Cure | Modest | Mega Drain, Acid, Stun Spore, Growth
+   Skitty | Lv 12 | Silk Scarf | Cute Charm | Jolly | Fake Out, Tackle, Sing, Copycat
+   Ralts | Lv 13 | Oran Berry | Trace | Modest | Confusion, Disarming Voice, Magical Leaf, Growl
 
 
-########## Mauville City Gym ##########
-
->> Leader Wattson  [TRAINER_WATTSON_1]
-   Voltorb | Lv 20 | - | - | - | Rollout, Spark, Self Destruct, Shock Wave
-   Electrike | Lv 20 | - | - | - | Shock Wave, Leer, Quick Attack, Howl
-   Magneton | Lv 22 | - | - | - | Supersonic, Shock Wave, Thunder Wave, Sonic Boom
-   Manectric | Lv 24 | Sitrus Berry | - | - | Quick Attack, Thunder Wave, Shock Wave, Howl
+########## Mauville City Gym (first gym, cap 15, all must be beaten) ##########
 
 >> Guitarist Kirk  [TRAINER_KIRK]
-   Electrike | Lv 17 | - | - | - | Quick Attack, Thunder Wave, Spark, Leer
-   Voltorb | Lv 17 | - | - | - | Charge, Shock Wave, Screech
+   (idea: a rock band: keyboard, singer and drummer)
+   Toxel | Lv 13 | Shuca Berry | Static | Modest | Nuzzle, Acid, Thunder Shock, Growl
+   Whismur | Lv 13 | Oran Berry | Scrappy | Modest | Echoed Voice, Water Pulse, Supersonic, Astonish
+   Shinx | Lv 14 | Magnet | Guts | Adamant | Spark, Bite, Ice Fang, Leer
 
 >> Guitarist Shawn  [TRAINER_SHAWN]
-   Voltorb | Lv 17 | - | - | - | default
-   Magnemite | Lv 17 | - | - | - | default
+   (idea: the power plant: gear, magnet and battery)
+   Klink | Lv 13 | Shuca Berry | Clear Body | Adamant | Gear Grind, Thunder Shock, Vise Grip, Charge
+   Magnemite | Lv 13 | Air Balloon | Sturdy | Modest | Shock Wave, Magnet Bomb, Thunder Wave, Supersonic
+   Voltorb | Lv 14 | Oran Berry | Static | Timid | Shock Wave, Rollout, Screech, Swift
 
 >> Youngster Ben  [TRAINER_BEN]
-   Zigzagoon | Lv 17 | - | - | - | Headbutt, Sand Attack, Growl, Thunderbolt
-   Gulpin | Lv 17 | - | - | - | Amnesia, Sludge, Yawn, Pound
+   (idea: pets that chew on cables)
+   Joltik | Lv 13 | Oran Berry | Swarm | Timid | Electroweb, Struggle Bug, Mega Drain, String Shot
+   Tynamo | Lv 13 | Magnet | Levitate | Adamant | Spark, Tackle, Thunder Wave, Charge Beam
+   Yamper | Lv 14 | Sitrus Berry | Competitive | Adamant | Spark, Bite, Play Rough, Nuzzle
 
 >> Battle Girl Vivian  [TRAINER_VIVIAN]
-   Meditite | Lv 17 | - | - | - | Bide, Detect, Confusion, Thunder Punch
-   Meditite | Lv 17 | - | - | - | Thunder Punch, Detect, Confusion, Meditate
+   (idea: a boxing club with electric fists)
+   Pawmi | Lv 13 | Shuca Berry | Iron Fist | Jolly | Spark, Quick Attack, Dig, Nuzzle
+   Meditite | Lv 13 | Oran Berry | Telepathy | Adamant | Force Palm, Confusion, Rock Tomb, Fake Out
+   Elekid | Lv 14 | Magnet | Iron Fist | Jolly | Shock Wave, Power-Up Punch, Ice Punch, Quick Attack
 
 >> Bug Maniac Angelo  [TRAINER_ANGELO]
-   Illumise | Lv 17 | - | - | - | Shock Wave, Quick Attack, Charm
-   Volbeat | Lv 17 | - | - | - | Shock Wave, Quick Attack, Confuse Ray
+   (idea: he loves shiny things: a lighthouse, solar panel and lantern)
+   Mareep | Lv 13 | Oran Berry | Static | Modest | Shock Wave, Power Gem, Cotton Spore, Thunder Wave
+   Helioptile | Lv 13 | Shuca Berry | Dry Skin | Timid | Thunder Shock, Swift, Grass Knot, Mud-Slap
+   Chinchou | Lv 14 | Mystic Water | Water Absorb | Modest | Bubble Beam, Shock Wave, Confuse Ray, Icy Wind
+
+>> Leader Wattson  [TRAINER_WATTSON_1] (boss)
+   (idea: the power grid of Mauville. Every Pokemon has an answer to Ground types)
+   Voltorb | Lv 14 | Oran Berry | Galvanize | Timid | Swift, Rollout, Screech, Eerie Impulse
+   Wattrel | Lv 14 | Sharp Beak | Volt Absorb | Jolly | Pluck, Spark, Quick Attack, Air Cutter
+   Magnemite | Lv 14 | Air Balloon | Sturdy | Modest | Shock Wave, Magnet Bomb, Thunder Wave, Supersonic
+   Chinchou | Lv 14 | Rindo Berry | Water Absorb | Modest | Bubble Beam, Shock Wave, Icy Wind, Confuse Ray
+   Flaaffy | Lv 15 | Shuca Berry | Static | Modest | Shock Wave, Power Gem, Trailblaze, Cotton Spore
+   Luxio | Lv 15 | Sitrus Berry | Intimidate | Adamant | Spark, Bite, Ice Fang, Quick Attack
 
 
-########## Route 117 ##########
+########## Route 117 (after Wattson, cap 20, all cannot be avoided) ##########
 
 >> Pkmn Breeder Isaac  [TRAINER_ISAAC_1]
-   Whismur | Lv 11 | - | - | - | default
-   Zigzagoon | Lv 11 | - | - | - | default
-   Aron | Lv 11 | - | - | - | default
-   Poochyena | Lv 11 | - | - | - | default
-   Taillow | Lv 11 | - | - | - | default
-   Makuhita | Lv 11 | - | - | - | default
+   (idea: babies that grew up in the Day Care)
+   Tyrogue | Lv 16 | Focus Band | Guts | Adamant | Fake Out, Mach Punch, Rock Tomb, Bullet Punch
+   Smoochum | Lv 16 | Oran Berry | Hydration | Timid | Icy Wind, Confusion, Sing, Lick
+   Elekid | Lv 17 | Shuca Berry | Vital Spirit | Timid | Shock Wave, Ice Punch, Low Kick, Quick Attack
+   Magby | Lv 17 | Passho Berry | Flame Body | Modest | Flame Burst, Clear Smog, Feint Attack, Smog
 
 >> Pkmn Breeder Lydia  [TRAINER_LYDIA_1]
-   Wingull | Lv 11 | - | - | - | default
-   Shroomish | Lv 11 | - | - | - | default
-   Marill | Lv 11 | - | - | - | default
-   Roselia | Lv 11 | - | - | - | default
-   Skitty | Lv 11 | - | - | - | default
-   Goldeen | Lv 11 | - | - | - | default
-
->> Triathlete Dylan  [TRAINER_DYLAN_1]
-   Doduo | Lv 17 | - | - | - | default
-
->> Triathlete Maria  [TRAINER_MARIA_1]
-   Doduo | Lv 17 | - | - | - | default
-
->> Bug Maniac Derek  [TRAINER_DEREK]
-   Dustox | Lv 16 | - | - | - | default
-   Beautifly | Lv 16 | - | - | - | default
+   (idea: swimming lessons at the waterfall)
+   Ducklett | Lv 16 | Wacan Berry | Hydration | Modest | Bubble Beam, Air Cutter, Water Pulse, Roost
+   Buizel | Lv 16 | Oran Berry | Technician | Jolly | Aqua Jet, Quick Attack, Pursuit, Water Gun
+   Goldeen | Lv 17 | Rindo Berry | Lightning Rod | Adamant | Aqua Jet, Horn Attack, Peck, Supersonic
+   Lombre | Lv 17 | Sitrus Berry | Rain Dish | Modest | Mega Drain, Bubble Beam, Aurora Beam, Fake Out
 
 >> Sr And Jr Anna & Meg (double battle)  [TRAINER_ANNA_AND_MEG_1]
-   Zigzagoon | Lv 15 | - | - | - | Growl, Tail Whip, Headbutt, Odor Sleuth
-   Makuhita | Lv 17 | - | - | - | Tackle, Focus Energy, Arm Thrust
+   (idea: big sister and little sister)
+   Lillipup | Lv 16 | Oran Berry | Vital Spirit | Jolly | Helping Hand, Bite, Take Down, Yawn
+   Nidorina | Lv 17 | Sitrus Berry | Rivalry | Adamant | Double Kick, Poison Fang, Bite, Fury Swipes
+   Pidove | Lv 16 | Sharp Beak | Super Luck | Jolly | Wing Attack, Quick Attack, Leer, Roost
+   Herdier | Lv 17 | Silk Scarf | Intimidate | Adamant | Take Down, Bite, Rock Smash, Work Up
 
->> Triathlete Melina  [TRAINER_MELINA]
-   Doduo | Lv 17 | - | - | - | default
+>> Team Magma Grunt  [TRAINER_GRUNT_ROUTE_117_1]
+   (idea: Magma roadblock, fights together with the next one)
+   Numel | Lv 17 | Passho Berry | Own Tempo | Modest | Flame Burst, Magnitude, Tackle, Amnesia
+   Stunky | Lv 17 | Oran Berry | Aftermath | Adamant | Poison Tail, Bite, Screech, Feint
 
->> Psychic Brandi  [TRAINER_BRANDI]
-   Ralts | Lv 17 | - | - | - | default
+>> Team Magma Grunt  [TRAINER_GRUNT_ROUTE_117_2]
+   (idea: Magma roadblock)
+   Salandit | Lv 17 | Shuca Berry | Corrosion | Timid | Ember, Smog, Poison Gas, Dragon Rage
+   Houndour | Lv 17 | Oran Berry | Flash Fire | Modest | Incinerate, Snarl, Howl, Sucker Punch
 
->> Battle Girl Aisha  [TRAINER_AISHA]
-   Meditite | Lv 17 | - | - | - | default
+########## Verdanturf Town ##########
+
+>> Magma Admin Tabitha  [TRAINER_TABITHA_VERDANTURF] (boss)
+   (idea: a digging crew: drill, truck, fire, explosives and the foreman)
+   Drilbur | Lv 18 | Rindo Berry | Mold Breaker | Jolly | Bulldoze, Metal Claw, Rapid Spin, Rock Tomb
+   Rhyhorn | Lv 18 | Passho Berry | Rock Head | Adamant | Smack Down, Stomp, Bulldoze, Scary Face
+   Magby | Lv 19 | Charcoal | Flame Body | Timid | Flame Burst, Clear Smog, Feint Attack, Will-O-Wisp
+   Graveler | Lv 19 | Oran Berry | Sturdy | Adamant | Magnitude, Rock Tomb, Sucker Punch, Self-Destruct
+   Numel | Lv 20 | Sitrus Berry | Simple | Modest | Flame Burst, Mud Bomb, Rock Tomb, Amnesia
 
 
 ########## Route 111 ##########

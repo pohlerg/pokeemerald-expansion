@@ -387,7 +387,7 @@ static u8 GetNumLevelsGainedFromSteps(struct DaycareMon *daycareMon)
     levelBefore = GetLevelFromBoxMonExp(&daycareMon->mon);
     levelAfter = GetLevelAfterDaycareSteps(&daycareMon->mon, daycareMon->steps);
     if (levelAfter > GetCurrentLevelCap())
-        levelAfter = GetCurrentLevelCap();
+        levelAfter = max(levelBefore, GetCurrentLevelCap()); // A Rare Candy may have taken it past the cap
     return levelAfter - levelBefore;
 }
 

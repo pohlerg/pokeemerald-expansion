@@ -1985,8 +1985,8 @@ static u32 GetSwitchinHitsToKO(s32 damageTaken, enum BattlerId battler, const st
     // Find hits to KO
     while (currentHP > 0)
     {
-        // Remove weather damage when it would run out
-        if (weatherImpact != 0 && weatherDuration == 0)
+        // Remove weather damage when it would run out (a duration of 0 at the start means it's permanent)
+        if (weatherImpact != 0 && weatherDuration == 0 && gBattleStruct->weatherDuration != 0)
             weatherImpact = 0;
 
         // Take attack damage for the turn

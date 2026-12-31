@@ -55,11 +55,11 @@ Route111_EventScript_SetFallingPlayerGfx::
 	return
 
 Route111_EventScript_SetFallingPlayerGfxMale::
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BRENDAN_NORMAL
 	return
 
 Route111_EventScript_SetFallingPlayerGfxFemale::
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MAY_NORMAL
 	return
 
 Route111_EventScript_CheckSetSandstorm::
@@ -713,3 +713,12 @@ Route111_Text_TrainerHillSign:
 	.string "“Scale the heights, you hot-blooded\n"
 	.string "TRAINERS!”$"
 
+Route111_EventScript_LockdownGuard::
+	msgbox Route111_Text_Lockdown, MSGBOX_NPC
+	end
+
+Route111_Text_Lockdown:
+	.string "MAUVILLE is on lockdown! TEAM AQUA\n"
+	.string "was planning a siege.\p"
+	.string "The north road stays shut until a\n"
+	.string "TRAINER beats Wattson and Roxanne.$"

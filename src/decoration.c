@@ -512,9 +512,9 @@ static const u8 sDecorationSlideElevation[] =
     3, 0,
 };
 
-static const u16 sBrendanPalette[] = INCGFX_U16("graphics/decorations/brendan.pal", ".gbapal");
+static const u16 sGoldPalette[] = INCGFX_U16("graphics/decorations/gold.pal", ".gbapal");
 
-static const u16 sMayPalette[] = INCGFX_U16("graphics/decorations/may.pal", ".gbapal");
+static const u16 sLeafPalette[] = INCGFX_U16("graphics/object_events/palettes/player_frlg.pal", ".gbapal");
 
 static const struct YesNoFuncTable sReturnDecorationYesNoFunctions =
 {
@@ -530,15 +530,15 @@ static const struct YesNoFuncTable sStopPuttingAwayDecorationsYesNoFunctions =
 
 static const u8 sDecorationPuttingAwayCursor[] = INCGFX_U8("graphics/decorations/put_away_cursor.png", ".4bpp");
 
-static const struct SpritePalette sSpritePal_PuttingAwayCursorBrendan =
+static const struct SpritePalette sSpritePal_PuttingAwayCursorGold =
 {
-    .data = sBrendanPalette,
+    .data = sGoldPalette,
     .tag = PLACE_DECORATION_PLAYER_TAG,
 };
 
-static const struct SpritePalette sSpritePal_PuttingAwayCursorMay =
+static const struct SpritePalette sSpritePal_PuttingAwayCursorLeaf =
 {
-    .data = sMayPalette,
+    .data = sLeafPalette,
     .tag = PLACE_DECORATION_PLAYER_TAG,
 };
 
@@ -2688,9 +2688,9 @@ static void InitializeCameraSprite1(struct Sprite *sprite)
 static void LoadPlayerSpritePalette(void)
 {
     if (gSaveBlock2Ptr->playerGender == MALE)
-        LoadSpritePalette(&sSpritePal_PuttingAwayCursorBrendan);
+        LoadSpritePalette(&sSpritePal_PuttingAwayCursorGold);
     else
-        LoadSpritePalette(&sSpritePal_PuttingAwayCursorMay);
+        LoadSpritePalette(&sSpritePal_PuttingAwayCursorLeaf);
 }
 
 static void FreePlayerSpritePalette(void)

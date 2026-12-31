@@ -9,6 +9,7 @@ Route110_OnResume:
 	end
 
 Route110_OnTransition:
+	setflag FLAG_HIDE_ROUTE_110_RIVAL @ The rival battle here is not used anymore, Shelly took its place
 	call Common_EventScript_SetupRivalGfxId
 	call Common_EventScript_SetupRivalOnBikeGfxId
 	call_if_eq VAR_CYCLING_CHALLENGE_STATE, 1, Route110_EventScript_SaveCyclingMusic
@@ -353,6 +354,111 @@ Route110_EventScript_EndChallenge::
 	fadedefaultbgm
 	return
 
+@ Team Aqua's Admin Shelly blocks the way to Mauville: the second boss
+Route110_EventScript_ShellyTrigger1::
+	lockall
+	call Route110_EventScript_ShellyNotices
+	applymovement LOCALID_ROUTE110_SHELLY, Route110_Movement_ShellyApproachLeft
+	waitmovement 0
+	goto Route110_EventScript_ShellyScene
+
+Route110_EventScript_ShellyTrigger2::
+	lockall
+	call Route110_EventScript_ShellyNotices
+	applymovement LOCALID_ROUTE110_SHELLY, Route110_Movement_ShellyApproachMiddle
+	waitmovement 0
+	goto Route110_EventScript_ShellyScene
+
+Route110_EventScript_ShellyTrigger3::
+	lockall
+	call Route110_EventScript_ShellyNotices
+	applymovement LOCALID_ROUTE110_SHELLY, Route110_Movement_ShellyApproachRight
+	waitmovement 0
+	goto Route110_EventScript_ShellyScene
+
+Route110_EventScript_ShellyNotices::
+	playbgm MUS_ENCOUNTER_AQUA, FALSE
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	applymovement LOCALID_ROUTE110_SHELLY, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_ROUTE110_SHELLY, Common_Movement_Delay48
+	waitmovement 0
+	return
+
+Route110_EventScript_Shelly:: @ Only if the player gets past the triggers
+	lockall
+	applymovement VAR_LAST_TALKED, Common_Movement_FacePlayer
+	waitmovement 0
+	goto Route110_EventScript_ShellyScene
+
+Route110_EventScript_ShellyScene::
+	msgbox Route110_Text_ShellyIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_SHELLY_ROUTE_110, Route110_Text_ShellyDefeated
+	msgbox Route110_Text_ShellyAfter, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_ROUTE110_SHELLY
+	removeobject LOCALID_ROUTE110_AQUA_GRUNT_1
+	removeobject LOCALID_ROUTE110_AQUA_GRUNT_2
+	playse SE_EXIT
+	delay 30
+	fadescreen FADE_FROM_BLACK
+	setvar VAR_ROUTE110_STATE, 1
+	setflag FLAG_BEAT_ROUTE_110_AQUA_ADMIN
+	msgbox Route110_Text_ShellyDroppedScales, MSGBOX_DEFAULT
+	giveitem ITEM_HEART_SCALE, 3
+	playfanfare MUS_LEVEL_UP
+	msgbox Route110_Text_LevelCapRaised, MSGBOX_DEFAULT
+	waitfanfare
+	closemessage
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+Route110_Movement_ShellyApproachLeft:
+	walk_left
+	walk_down
+	step_end
+
+Route110_Movement_ShellyApproachMiddle:
+	walk_down
+	step_end
+
+Route110_Movement_ShellyApproachRight:
+	walk_right
+	walk_down
+	step_end
+
+Route110_Text_ShellyIntro:
+	.string "Shelly: Stop right there, kid.\p"
+	.string "I'm Shelly, an ADMIN of TEAM AQUA.\n"
+	.string "This road is closed.\p"
+	.string "We are about to lay siege to\n"
+	.string "MAUVILLE CITY!\p"
+	.string "Scouts, diggers, smoke, cannons…\n"
+	.string "I have brought everything.\p"
+	.string "Nobody gets to warn the city.\n"
+	.string "Least of all you!$"
+
+Route110_Text_ShellyDefeated:
+	.string "My siege, sunk by a child?!$"
+
+Route110_Text_ShellyAfter:
+	.string "Shelly: Hmph. You bought MAUVILLE\n"
+	.string "a little time. That's all.\p"
+	.string "TEAM AQUA will be back, and in\n"
+	.string "greater numbers!\p"
+	.string "Fall back, all of you!$"
+
+Route110_Text_ShellyDroppedScales:
+	.string "Shelly left something behind!$"
+
+Route110_Text_LevelCapRaised:
+	.string "Your POKéMON can now grow\n"
+	.string "up to Lv. 15!$"
+
+@ The original rival battle of this route. Nothing starts it anymore.
 Route110_EventScript_RivalTrigger1::
 	setvar VAR_0x8008, 1
 	goto Route110_EventScript_RivalScene
