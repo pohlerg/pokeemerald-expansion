@@ -15,11 +15,11 @@ MauvilleCity_House1_EventScript_WomanSafe::
 	end
 
 MauvilleCity_House1_Text_StayInside:
-	.string "TEAM MAGMA is on every corner, and\n"
-	.string "that storm won't let up.\p"
+	.string "AQUA and MAGMA fight on every corner,\n"
+	.string "and that storm won't let up.\p"
 	.string "I've never seen Wattson so angry.\n"
 	.string "I'm staying inside!$"
 
 MauvilleCity_House1_Text_StormIsOver:
-	.string "The sky is clear and TEAM MAGMA has\n"
+	.string "The sky is clear and both teams have\n"
 	.string "left town. What a relief!$"

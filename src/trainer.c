@@ -3,7 +3,7 @@
 
 static enum TrainerPicID GetEmeraldTrainerPic(enum Gender gender)
 {
-    return gender == MALE ? TRAINER_PIC_GOLD : TRAINER_PIC_LEAF;
+    return gender == MALE ? TRAINER_PIC_RS_BRENDAN : TRAINER_PIC_RS_MAY;
 }
 static enum TrainerPicID GetRSTrainerPic(enum Gender gender)
 {

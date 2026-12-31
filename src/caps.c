@@ -15,7 +15,7 @@ u32 GetLevelCapFromFlags(void)
         {FLAG_BEAT_ROUTE_103_BRIDGE_RIVAL, 8},
         {FLAG_BEAT_ROUTE_110_AQUA_ADMIN, 12},
         {FLAG_BADGE03_GET, 15}, // Wattson is the first gym
-        {FLAG_BADGE01_GET, 20}, // Roxanne is the second
+        {FLAG_BADGE01_GET, 19}, // Roxanne is the second
         {FLAG_BADGE02_GET, 26},
         {FLAG_BADGE04_GET, 33},
         {FLAG_BADGE05_GET, 37},

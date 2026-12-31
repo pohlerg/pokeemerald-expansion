@@ -334,6 +334,8 @@ static void (*const sMovementTypeCallbacks[])(struct Sprite *) =
     [MOVEMENT_TYPE_JOG_IN_PLACE_UP] = MovementType_JogInPlace,
     [MOVEMENT_TYPE_JOG_IN_PLACE_LEFT] = MovementType_JogInPlace,
     [MOVEMENT_TYPE_JOG_IN_PLACE_RIGHT] = MovementType_JogInPlace,
+    [MOVEMENT_TYPE_FIGHT_LEFT] = MovementType_Fight,
+    [MOVEMENT_TYPE_FIGHT_RIGHT] = MovementType_Fight,
     [MOVEMENT_TYPE_RUN_IN_PLACE_DOWN] = MovementType_RunInPlace,
     [MOVEMENT_TYPE_RUN_IN_PLACE_UP] = MovementType_RunInPlace,
     [MOVEMENT_TYPE_RUN_IN_PLACE_LEFT] = MovementType_RunInPlace,
@@ -469,6 +471,8 @@ const u8 gInitialMovementTypeFacingDirections[NUM_MOVEMENT_TYPES] = {
     [MOVEMENT_TYPE_JOG_IN_PLACE_UP] = DIR_NORTH,
     [MOVEMENT_TYPE_JOG_IN_PLACE_LEFT] = DIR_WEST,
     [MOVEMENT_TYPE_JOG_IN_PLACE_RIGHT] = DIR_EAST,
+    [MOVEMENT_TYPE_FIGHT_LEFT] = DIR_WEST,
+    [MOVEMENT_TYPE_FIGHT_RIGHT] = DIR_EAST,
     [MOVEMENT_TYPE_RUN_IN_PLACE_DOWN] = DIR_SOUTH,
     [MOVEMENT_TYPE_RUN_IN_PLACE_UP] = DIR_NORTH,
     [MOVEMENT_TYPE_RUN_IN_PLACE_LEFT] = DIR_WEST,
@@ -508,7 +512,6 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Brendan,               OBJ_EVENT_PAL_TAG_BRENDAN},
     {gObjectEventPal_BrendanReflection,     OBJ_EVENT_PAL_TAG_BRENDAN_REFLECTION},
     {gObjectEventPal_Gold,                  OBJ_EVENT_PAL_TAG_GOLD},
-    {gObjectEventPal_Leaf,                  OBJ_EVENT_PAL_TAG_LEAF},
     {gObjectEventPal_BridgeReflection,      OBJ_EVENT_PAL_TAG_BRIDGE_REFLECTION},
     {gObjectEventPal_PlayerUnderwater,      OBJ_EVENT_PAL_TAG_PLAYER_UNDERWATER},
     {gObjectEventPal_QuintyPlump,           OBJ_EVENT_PAL_TAG_QUINTY_PLUMP},
@@ -3329,7 +3332,7 @@ u8 LoadObjectEventPaletteCopy(u16 originalTag, u16 copyTag)
 }
 
 // Only for effects drawn with the player's colors (surf blob, bird, warp arrow).
-// They are painted for Brendan's and May's palettes, so Gold's and Leaf's must not be used here.
+// They are painted for the Emerald palettes, not for the Ruby/Sapphire ones the player uses.
 u8 LoadPlayerObjectEventPalette(enum Gender gender)
 {
     u16 paletteTag;
@@ -6067,6 +6070,31 @@ bool8 MovementType_WalkInPlace_Step0(struct ObjectEvent *objectEvent, struct Spr
 {
     ClearObjectEventMovement(objectEvent, sprite);
     ObjectEventSetSingleMovement(objectEvent, sprite, GetWalkInPlaceNormalMovementAction(objectEvent->facingDirection));
+    sprite->sTypeFuncId = 1;
+    return TRUE;
+}
+
+// Two Pokemon fighting on the map: a mix of lunges, hops and short breaks
+movement_type_def(MovementType_Fight, gMovementTypeFuncs_Fight)
+
+bool8 MovementType_Fight_Step0(struct ObjectEvent *objectEvent, struct Sprite *sprite)
+{
+    u32 action;
+
+    switch (Random() % 5)
+    {
+    case 0:
+        action = GetJumpInPlaceMovementAction(objectEvent->facingDirection);
+        break;
+    case 1:
+        action = MOVEMENT_ACTION_DELAY_16;
+        break;
+    default:
+        action = GetWalkInPlaceFasterMovementAction(objectEvent->facingDirection);
+        break;
+    }
+    ClearObjectEventMovement(objectEvent, sprite);
+    ObjectEventSetSingleMovement(objectEvent, sprite, action);
     sprite->sTypeFuncId = 1;
     return TRUE;
 }

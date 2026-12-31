@@ -634,27 +634,29 @@ const u16 gObjectEventPic_ClefairyOld[] = INCGFX_U16("graphics/object_events/pic
 
 #endif // IS_FRLG
 
-// Gold, the male player character. Brendan's pictures are still used for the rival.
-const u32 gObjectEventPic_GoldNormalRunning[] = INCBIN_U32("graphics/object_events/pics/people/gold/walking.4bpp", "graphics/object_events/pics/people/gold/running.4bpp");
-const u16 gObjectEventPal_Gold[] = INCGFX_U16("graphics/object_events/palettes/gold.pal", ".gbapal");
-const u32 gObjectEventPic_GoldFieldMove[] = INCGFX_U32("graphics/object_events/pics/people/gold/field_move.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_GoldSurfing[] = INCGFX_U32("graphics/object_events/pics/people/gold/surfing.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_GoldMachBike[] = INCGFX_U32("graphics/object_events/pics/people/gold/mach_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_GoldAcroBike[] = INCGFX_U32("graphics/object_events/pics/people/gold/acro_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_GoldFishing[] = INCGFX_U32("graphics/object_events/pics/people/gold/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_GoldWatering[] = INCGFX_U32("graphics/object_events/pics/people/gold/watering.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_GoldDecorating[] = INCGFX_U32("graphics/object_events/pics/people/gold/decorating.png", ".4bpp");
+// The male player in his Ruby/Sapphire outfit. Walking and running are the original pictures, the other poses were recolored from the Emerald ones.
+const u32 gObjectEventPic_PlayerBrendanNormalRunning[] = INCBIN_U32("graphics/object_events/pics/people/ruby_sapphire_brendan/walking.4bpp", "graphics/object_events/pics/people/ruby_sapphire_brendan/running.4bpp");
+const u32 gObjectEventPic_PlayerBrendanFieldMove[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_brendan/field_move.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerBrendanSurfing[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_brendan/surfing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerBrendanMachBike[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_brendan/mach_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerBrendanAcroBike[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_brendan/acro_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerBrendanFishing[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_brendan/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerBrendanWatering[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_brendan/watering.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerBrendanDecorating[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_brendan/decorating.png", ".4bpp");
 
-// Leaf from FireRed/LeafGreen, the female player character. May's pictures are still used for the rival.
-const u32 gObjectEventPic_LeafNormalRunning[] = INCBIN_U32("graphics/object_events/pics/people/leaf_player/walking.4bpp", "graphics/object_events/pics/people/leaf_player/running.4bpp");
-const u16 gObjectEventPal_Leaf[] = INCGFX_U16("graphics/object_events/palettes/player_frlg.pal", ".gbapal");
-const u32 gObjectEventPic_LeafFieldMove[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/field_move.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_LeafSurfing[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/surfing.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_LeafMachBike[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/mach_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_LeafAcroBike[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/acro_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_LeafFishing[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_LeafWatering[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/watering.png", ".4bpp", "-mwidth 4 -mheight 4");
-const u32 gObjectEventPic_LeafDecorating[] = INCGFX_U32("graphics/object_events/pics/people/leaf_player/decorating.png", ".4bpp");
+// The female player in her Ruby/Sapphire outfit
+const u32 gObjectEventPic_PlayerMayNormalRunning[] = INCBIN_U32("graphics/object_events/pics/people/ruby_sapphire_may/walking.4bpp", "graphics/object_events/pics/people/ruby_sapphire_may/running.4bpp");
+const u32 gObjectEventPic_PlayerMayFieldMove[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_may/field_move.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerMaySurfing[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_may/surfing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerMayMachBike[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_may/mach_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerMayAcroBike[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_may/acro_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerMayFishing[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_may/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerMayWatering[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_may/watering.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_PlayerMayDecorating[] = INCGFX_U32("graphics/object_events/pics/people/ruby_sapphire_may/decorating.png", ".4bpp");
+
+// Gold, not used on any map yet. His other poses and a full set for Leaf are in people/gold and people/leaf_player.
+const u32 gObjectEventPic_Gold[] = INCGFX_U32("graphics/object_events/pics/people/gold/walking.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_Gold[] = INCGFX_U16("graphics/object_events/palettes/gold.pal", ".gbapal");
 
 #if !IS_FRLG // the policemen around Mauville
 const u16 gObjectEventPal_NpcBlue[] = INCGFX_U16("graphics/object_events/palettes/npc_blue.pal", ".gbapal");

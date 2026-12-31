@@ -147,7 +147,7 @@ MauvilleCity_Gym_EventScript_GymStatue::
 
 MauvilleCity_Gym_Text_GymGuideAdvice:
 	.string "Hey, {PLAYER}! Careful, Wattson is\n"
-	.string "furious about TEAM MAGMA.\p"
+	.string "furious about AQUA and MAGMA.\p"
 	.string "His temper made that storm. In here\n"
 	.string "it always rains, and ELECTRIC moves\l"
 	.string "hit harder than usual.\p"
@@ -221,11 +221,11 @@ MauvilleCity_Gym_Text_AngeloPostBattle:
 	.string "forehead. It makes me happy!$"
 
 MauvilleCity_Gym_Text_WattsonIntro:
-	.string "TEAM MAGMA! In MY city! Bullying my\n"
-	.string "people in MY streets!\p"
+	.string "TEAM MAGMA! TEAM AQUA! Brawling in\n"
+	.string "MY streets, scaring MY people!\p"
 	.string "Do you hear that thunder? That's me!\n"
 	.string "It won't stop until I calm down!\p"
-	.string "They even took Rydel to VERDANTURF!\n"
+	.string "MAGMA even took Rydel to VERDANTURF!\n"
 	.string "I need to let off some steam!\p"
 	.string "I, Wattson, LEADER of MAUVILLE GYM,\n"
 	.string "shall electrify you!$"
@@ -233,7 +233,7 @@ MauvilleCity_Gym_Text_WattsonIntro:
 MauvilleCity_Gym_Text_WattsonStormStops:
 	.string "There. The storm's gone, and so is my\n"
 	.string "temper. Wahahahah!\p"
-	.string "Now I can chase TEAM MAGMA out of my\n"
+	.string "Now I can chase both teams out of my\n"
 	.string "city, and off the road to VERDANTURF.$"
 
 MauvilleCity_Gym_Text_WattsonDefeat:

@@ -4045,7 +4045,7 @@ Double Battle: No
 AI: Run And Bun Trainer
 
 Diglett @ Focus Band
-Level: 17
+Level: 16
 Ability: Sand Force
 Jolly Nature
 - Bulldoze
@@ -4054,7 +4054,7 @@ Jolly Nature
 - Stealth Rock
 
 Woobat @ Charti Berry
-Level: 17
+Level: 16
 Ability: Simple
 Timid Nature
 - Air Cutter
@@ -4063,7 +4063,7 @@ Timid Nature
 - Roost
 
 Onix @ Rindo Berry
-Level: 18
+Level: 17
 Ability: Sturdy
 Impish Nature
 - Rock Tomb
@@ -4889,7 +4889,7 @@ Double Battle: No
 AI: Run And Bun Trainer
 
 Lileep @ Hard Stone
-Level: 18
+Level: 17
 Ability: Storm Drain
 Modest Nature
 - Mega Drain
@@ -4898,7 +4898,7 @@ Modest Nature
 - Confuse Ray
 
 Omanyte @ Rindo Berry
-Level: 18
+Level: 17
 Ability: Shell Armor
 Modest Nature
 - Water Pulse
@@ -4907,7 +4907,7 @@ Modest Nature
 - Icy Wind
 
 Anorith @ Oran Berry
-Level: 18
+Level: 17
 Ability: Swift Swim
 Jolly Nature
 - Fury Cutter
@@ -4916,7 +4916,7 @@ Jolly Nature
 - Metal Claw
 
 Tyrunt @ Yache Berry
-Level: 19
+Level: 18
 Ability: Strong Jaw
 Adamant Nature
 - Bite
@@ -4925,7 +4925,7 @@ Adamant Nature
 - Dragon Tail
 
 Cranidos @ Chople Berry
-Level: 19
+Level: 18
 Ability: Mold Breaker
 Jolly Nature
 - Rock Tomb
@@ -4934,7 +4934,7 @@ Jolly Nature
 - Pursuit
 
 Nosepass @ Sitrus Berry
-Level: 20
+Level: 19
 Ability: Sturdy
 Relaxed Nature
 - Rock Tomb
@@ -4986,7 +4986,7 @@ Double Battle: No
 AI: Run And Bun Trainer
 
 Minun @ Muscle Band
-Level: 14
+Level: 13
 Ability: Galvanize
 Jolly Nature
 - Fake Out
@@ -4997,14 +4997,14 @@ Jolly Nature
 Wattrel @ Sharp Beak
 Level: 14
 Ability: Volt Absorb
-Jolly Nature
+Timid Nature
 - Tailwind
 - Shock Wave
 - Roost
 - Air Cutter
 
 Magnemite @ Air Balloon
-Level: 14
+Level: 13
 Ability: Sturdy
 Modest Nature
 - Shock Wave
@@ -5013,7 +5013,7 @@ Modest Nature
 - Explosion
 
 Chinchou @ Rindo Berry
-Level: 14
+Level: 13
 Ability: Water Absorb
 Modest Nature
 - Bubble Beam
@@ -5022,7 +5022,7 @@ Modest Nature
 - Confuse Ray
 
 Flaaffy @ Shuca Berry
-Level: 15
+Level: 14
 Ability: Static
 Modest Nature
 - Shock Wave
@@ -6184,7 +6184,7 @@ Double Battle: No
 AI: Run And Bun Trainer
 
 Shieldon @ Chople Berry
-Level: 17
+Level: 16
 Ability: Sturdy
 Calm Nature
 - Ancient Power
@@ -6193,7 +6193,7 @@ Calm Nature
 - Protect
 
 Kabuto @ Rindo Berry
-Level: 18
+Level: 17
 Ability: Battle Armor
 Adamant Nature
 - Aqua Jet
@@ -6211,7 +6211,7 @@ Double Battle: No
 AI: Run And Bun Trainer
 
 Bonsly @ Passho Berry
-Level: 17
+Level: 16
 Ability: Sturdy
 Adamant Nature
 - Rock Tomb
@@ -6220,7 +6220,7 @@ Adamant Nature
 - Stealth Rock
 
 Roggenrola @ Oran Berry
-Level: 17
+Level: 16
 Ability: Sturdy
 Adamant Nature
 - Rock Blast
@@ -6229,7 +6229,7 @@ Adamant Nature
 - Iron Defense
 
 Rockruff @ Hard Stone
-Level: 18
+Level: 17
 Ability: Vital Spirit
 Jolly Nature
 - Accelerock
@@ -10856,7 +10856,7 @@ Double Battle: No
 AI: Run And Bun Trainer
 
 Dwebble @ Oran Berry
-Level: 17
+Level: 16
 Ability: Sturdy
 Adamant Nature
 - Spikes
@@ -10865,7 +10865,7 @@ Adamant Nature
 - Bulldoze
 
 Nacli @ Rindo Berry
-Level: 17
+Level: 16
 Ability: Purifying Salt
 Impish Nature
 - Salt Cure
@@ -10874,7 +10874,7 @@ Impish Nature
 - Protect
 
 Onix @ Passho Berry
-Level: 18
+Level: 17
 Ability: Sturdy
 Impish Nature
 - Stealth Rock
@@ -12150,7 +12150,7 @@ Double Battle: No
 AI: Run And Bun Trainer
 
 Makuhita @ Oran Berry
-Level: 17
+Level: 16
 Ability: Sheer Force
 Adamant Nature
 - Force Palm
@@ -12159,7 +12159,7 @@ Adamant Nature
 - Bullet Punch
 
 Timburr @ Sitrus Berry
-Level: 17
+Level: 16
 Ability: Iron Fist
 Adamant Nature
 - Mach Punch
@@ -12168,7 +12168,7 @@ Adamant Nature
 - Bulk Up
 
 Machop @ Focus Band
-Level: 18
+Level: 17
 Ability: Guts
 Jolly Nature
 - Low Sweep
@@ -14555,7 +14555,7 @@ Double Battle: No
 AI: Run And Bun Trainer
 
 Shroomish @ Toxic Orb
-Level: 17
+Level: 16
 Ability: Poison Heal
 Bold Nature
 - Mega Drain
@@ -14564,7 +14564,7 @@ Bold Nature
 - Protect
 
 Skwovet @ Sitrus Berry
-Level: 17
+Level: 16
 Ability: Cheek Pouch
 Adamant Nature
 - Vise Grip
@@ -14573,7 +14573,7 @@ Adamant Nature
 - Stuff Cheeks
 
 Phanpy @ Rindo Berry
-Level: 18
+Level: 17
 Ability: Pickup
 Adamant Nature
 - Bulldoze
@@ -17857,7 +17857,7 @@ Double Battle: No
 AI: Run And Bun Trainer
 
 Roggenrola @ Oran Berry
-Level: 17
+Level: 16
 Ability: Sturdy
 Adamant Nature
 - Rock Blast
@@ -17866,7 +17866,7 @@ Adamant Nature
 - Iron Defense
 
 Houndour @ Passho Berry
-Level: 17
+Level: 16
 Ability: Flash Fire
 Modest Nature
 - Incinerate
@@ -17875,7 +17875,7 @@ Modest Nature
 - Will-O-Wisp
 
 Numel @ Sitrus Berry
-Level: 18
+Level: 17
 Ability: Simple
 Modest Nature
 - Incinerate
@@ -17893,7 +17893,7 @@ Double Battle: No
 AI: Run And Bun Trainer
 
 Electrike @ Shuca Berry
-Level: 17
+Level: 16
 Ability: Static
 Timid Nature
 - Shock Wave
@@ -17902,7 +17902,7 @@ Timid Nature
 - Thunder Wave
 
 Shroomish @ Toxic Orb
-Level: 17
+Level: 16
 Ability: Poison Heal
 Bold Nature
 - Mega Drain
@@ -17911,7 +17911,7 @@ Bold Nature
 - Stun Spore
 
 Croagunk @ Sitrus Berry
-Level: 18
+Level: 17
 Ability: Dry Skin
 Adamant Nature
 - Fake Out
@@ -17929,7 +17929,7 @@ Double Battle: No
 AI: Run And Bun Trainer
 
 Drilbur @ Rindo Berry
-Level: 18
+Level: 17
 Ability: Mold Breaker
 Jolly Nature
 - Bulldoze
@@ -17938,7 +17938,7 @@ Jolly Nature
 - Rock Tomb
 
 Rhyhorn @ Passho Berry
-Level: 18
+Level: 17
 Ability: Rock Head
 Adamant Nature
 - Smack Down
@@ -17947,7 +17947,7 @@ Adamant Nature
 - Scary Face
 
 Magby @ Charcoal
-Level: 19
+Level: 18
 Ability: Flame Body
 Timid Nature
 - Flame Burst
@@ -17956,7 +17956,7 @@ Timid Nature
 - Will-O-Wisp
 
 Graveler @ Oran Berry
-Level: 19
+Level: 18
 Ability: Sturdy
 Adamant Nature
 - Magnitude
@@ -17965,7 +17965,7 @@ Adamant Nature
 - Self-Destruct
 
 Numel @ Sitrus Berry
-Level: 20
+Level: 19
 Ability: Simple
 Modest Nature
 - Flame Burst

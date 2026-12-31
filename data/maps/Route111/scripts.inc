@@ -739,6 +739,6 @@ Route111_EventScript_LockdownGuard::
 
 Route111_Text_Lockdown:
 	.string "MAUVILLE is on lockdown! TEAM AQUA\n"
-	.string "was planning a siege.\p"
+	.string "ambushed TEAM MAGMA in the city.\p"
 	.string "The north road is closed for now.\n"
 	.string "Please turn back.$"

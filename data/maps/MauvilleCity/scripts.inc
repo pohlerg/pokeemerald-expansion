@@ -9,10 +9,16 @@ MauvilleCity_OnTransition:
 	setflag FLAG_SYS_TV_START
 	call_if_set FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON, MauvilleCity_EventScript_MoveWattsonBackToGym
 	call_if_set FLAG_BADGE03_GET, MauvilleCity_EventScript_StormIsOver
+	call_if_unset FLAG_BADGE03_GET, MauvilleCity_EventScript_HideTownsfolk
 	call_if_set FLAG_RYDEL_TAKEN_TO_VERDANTURF, MauvilleCity_EventScript_DisableRydelScene
 	end
 
-@ Wattson has calmed down: no thunderstorm, no Team Magma
+@ The townsfolk stay indoors while the two teams fight
+MauvilleCity_EventScript_HideTownsfolk::
+	setflag FLAG_TEMP_11
+	return
+
+@ Wattson has calmed down: no thunderstorm, no Team Aqua and Team Magma
 MauvilleCity_EventScript_StormIsOver::
 	setweather WEATHER_SUNNY
 	setflag FLAG_RYDEL_TAKEN_TO_VERDANTURF
@@ -22,11 +28,32 @@ MauvilleCity_EventScript_DisableRydelScene::
 	setvar VAR_TEMP_1, 1
 	return
 
-@ Seen when entering from the south: two Magma grunts run off to Verdanturf with Rydel, the owner of the bike shop.
+@ Seen when entering from the south: TEAM AQUA attacks TEAM MAGMA. In the chaos two Magma grunts run off to Verdanturf with Rydel, the owner of the bike shop.
 @ The wall of grunts on Route 117 keeps the player out until Wattson is beaten. The rescue is in VerdanturfTown.
 MauvilleCity_EventScript_RydelTakenAway::
 	lockall
 	setvar VAR_TEMP_1, 1
+	playbgm MUS_ENCOUNTER_AQUA, FALSE
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	playmoncry SPECIES_POOCHYENA, CRY_MODE_ENCOUNTER
+	applymovement LOCALID_MAUVILLE_POOCHYENA, MauvilleCity_Movement_LungeLeft
+	waitmovement 0
+	playse SE_EFFECTIVE
+	applymovement LOCALID_MAUVILLE_NUMEL, MauvilleCity_Movement_HitRight
+	waitmovement 0
+	waitmoncry
+	msgbox MauvilleCity_Text_AquaAmbush, MSGBOX_DEFAULT
+	closemessage
+	playmoncry SPECIES_NUMEL, CRY_MODE_ENCOUNTER
+	applymovement LOCALID_MAUVILLE_NUMEL, MauvilleCity_Movement_LungeRight
+	waitmovement 0
+	playse SE_SUPER_EFFECTIVE
+	applymovement LOCALID_MAUVILLE_POOCHYENA, MauvilleCity_Movement_HitLeft
+	waitmovement 0
+	waitmoncry
+	msgbox MauvilleCity_Text_MagmaFightsBack, MSGBOX_DEFAULT
+	closemessage
 	playbgm MUS_ENCOUNTER_MAGMA, FALSE
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
@@ -54,6 +81,40 @@ MauvilleCity_EventScript_RydelTakenAway::
 	releaseall
 	end
 
+MauvilleCity_Movement_LungeLeft:
+	walk_in_place_faster_left
+	walk_in_place_faster_left
+	jump_in_place_left
+	step_end
+
+MauvilleCity_Movement_LungeRight:
+	walk_in_place_faster_right
+	walk_in_place_faster_right
+	jump_in_place_right
+	step_end
+
+MauvilleCity_Movement_HitLeft:
+	set_invisible
+	delay_4
+	set_visible
+	delay_4
+	set_invisible
+	delay_4
+	set_visible
+	walk_in_place_faster_left
+	step_end
+
+MauvilleCity_Movement_HitRight:
+	set_invisible
+	delay_4
+	set_visible
+	delay_4
+	set_invisible
+	delay_4
+	set_visible
+	walk_in_place_faster_right
+	step_end
+
 MauvilleCity_Movement_RunOffWithRydel:
 	walk_fast_right
 	walk_fast_right
@@ -65,37 +126,119 @@ MauvilleCity_Movement_RunOffWithRydel:
 	walk_fast_right
 	step_end
 
-MauvilleCity_EventScript_MagmaNpc1::
-	msgbox MauvilleCity_Text_MagmaNpc1, MSGBOX_NPC
+@ TEAM AQUA's ambush: both teams fight all over the city until Wattson is beaten.
+@ The grunts do not turn to the player, they are busy.
+MauvilleCity_EventScript_MagmaGrunt1::
+	lock
+	msgbox MauvilleCity_Text_MagmaGrunt1, MSGBOX_DEFAULT
+	release
 	end
 
-MauvilleCity_EventScript_MagmaNpc2::
-	msgbox MauvilleCity_Text_MagmaNpc2, MSGBOX_NPC
+MauvilleCity_EventScript_AquaGrunt1::
+	lock
+	msgbox MauvilleCity_Text_AquaGrunt1, MSGBOX_DEFAULT
+	release
 	end
 
-MauvilleCity_EventScript_MagmaNpc3::
-	msgbox MauvilleCity_Text_MagmaNpc3, MSGBOX_NPC
+MauvilleCity_EventScript_AquaGrunt2::
+	lock
+	msgbox MauvilleCity_Text_AquaGrunt2, MSGBOX_DEFAULT
+	release
 	end
 
-MauvilleCity_EventScript_MagmaNpc4::
-	msgbox MauvilleCity_Text_MagmaNpc4, MSGBOX_NPC
+MauvilleCity_EventScript_MagmaGrunt2::
+	lock
+	msgbox MauvilleCity_Text_MagmaGrunt2, MSGBOX_DEFAULT
+	release
 	end
 
-MauvilleCity_EventScript_MagmaNpc5::
-	msgbox MauvilleCity_Text_MagmaNpc5, MSGBOX_NPC
+MauvilleCity_EventScript_MagmaGrunt3::
+	lock
+	msgbox MauvilleCity_Text_MagmaGrunt3, MSGBOX_DEFAULT
+	release
 	end
 
-MauvilleCity_EventScript_MagmaNpc6::
-	msgbox MauvilleCity_Text_MagmaNpc6, MSGBOX_NPC
+MauvilleCity_EventScript_AquaGrunt3::
+	lock
+	msgbox MauvilleCity_Text_AquaGrunt3, MSGBOX_DEFAULT
+	release
 	end
 
-MauvilleCity_EventScript_MagmaNpc7::
-	msgbox MauvilleCity_Text_MagmaNpc7, MSGBOX_NPC
+MauvilleCity_EventScript_AquaGrunt4::
+	lock
+	msgbox MauvilleCity_Text_AquaGrunt4, MSGBOX_DEFAULT
+	release
 	end
+
+MauvilleCity_EventScript_MagmaGrunt4::
+	lock
+	msgbox MauvilleCity_Text_MagmaGrunt4, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_EventScript_AquaGrunt5::
+	lock
+	msgbox MauvilleCity_Text_AquaGrunt5, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_EventScript_MagmaGrunt5::
+	lock
+	msgbox MauvilleCity_Text_MagmaGrunt5, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_EventScript_FightingNumel::
+	lock
+	playmoncry SPECIES_NUMEL, CRY_MODE_ENCOUNTER
+	msgbox MauvilleCity_Text_FightingNumel, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+MauvilleCity_EventScript_FightingPoochyena::
+	lock
+	playmoncry SPECIES_POOCHYENA, CRY_MODE_ENCOUNTER
+	msgbox MauvilleCity_Text_FightingPoochyena, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+MauvilleCity_EventScript_FightingWingull::
+	lock
+	playmoncry SPECIES_WINGULL, CRY_MODE_ENCOUNTER
+	msgbox MauvilleCity_Text_FightingWingull, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+MauvilleCity_EventScript_FightingHoundour::
+	lock
+	playmoncry SPECIES_HOUNDOUR, CRY_MODE_ENCOUNTER
+	msgbox MauvilleCity_Text_FightingHoundour, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+MauvilleCity_EventScript_FightingSlugma::
+	lock
+	playmoncry SPECIES_SLUGMA, CRY_MODE_ENCOUNTER
+	msgbox MauvilleCity_Text_FightingSlugma, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+MauvilleCity_Text_AquaAmbush:
+	.string "GRUNT: Surprise, MAGMA! This is an\n"
+	.string "ambush! MAUVILLE belongs to AQUA!$"
+
+MauvilleCity_Text_MagmaFightsBack:
+	.string "GRUNT: You wet rats! Hold them back!\n"
+	.string "Nobody leaves this city standing!$"
 
 MauvilleCity_Text_MagmaTakeRydel:
 	.string "GRUNT: You're coming with us, old man!\n"
-	.string "TEAM MAGMA needs your BIKES.$"
+	.string "Quick, while AQUA is busy!$"
 
 MauvilleCity_Text_RydelHelp:
 	.string "Rydel: Help! I'm only the owner of the\n"
@@ -107,34 +250,60 @@ MauvilleCity_Text_MagmaRunOff:
 	.string "GRUNT: Our wall on the road west will\n"
 	.string "stop anyone who follows. Run!$"
 
-MauvilleCity_Text_MagmaNpc1:
-	.string "The old man in that GYM is making this\n"
-	.string "storm. He really hates us!$"
+MauvilleCity_Text_MagmaGrunt1:
+	.string "We're TEAM MAGMA! No bunch of sailors\n"
+	.string "is chasing us out of here!$"
 
-MauvilleCity_Text_MagmaNpc2:
-	.string "I'm not lost. I'm patrolling.\n"
-	.string "Now move along!$"
+MauvilleCity_Text_AquaGrunt1:
+	.string "TEAM AQUA is taking MAUVILLE!\n"
+	.string "Stay back, kid!$"
 
-MauvilleCity_Text_MagmaNpc3:
-	.string "TEAM MAGMA makes the land bigger.\n"
-	.string "MAUVILLE should be honored!$"
+MauvilleCity_Text_AquaGrunt2:
+	.string "They thought we'd come by boat. We\n"
+	.string "just walked in from the south!$"
 
-MauvilleCity_Text_MagmaNpc4:
-	.string "Our boss wants every BIKE in that\n"
-	.string "shop. Don't ask me why.$"
+MauvilleCity_Text_MagmaGrunt2:
+	.string "Wattson's storm put out half our\n"
+	.string "fires. That old man hates us all!$"
 
-MauvilleCity_Text_MagmaNpc5:
-	.string "The MART raised its prices just for\n"
-	.string "us. That's the real crime here!$"
+MauvilleCity_Text_MagmaGrunt3:
+	.string "Our boss wants the BIKES in that\n"
+	.string "shop. AQUA won't get a single one!$"
 
-MauvilleCity_Text_MagmaNpc6:
-	.string "I'm watching the GAME CORNER.\n"
-	.string "From the outside. Sadly.$"
+MauvilleCity_Text_AquaGrunt3:
+	.string "Shelly was meant to lead this ambush.\n"
+	.string "Have you seen her anywhere?$"
 
-MauvilleCity_Text_MagmaNpc7:
-	.string "VERDANTURF is that way, and it's ours.\n"
-	.string "The bike man is there by now, too.$"
+MauvilleCity_Text_AquaGrunt4:
+	.string "We have to break through here! MAGMA\n"
+	.string "is hiding something in VERDANTURF.$"
 
+MauvilleCity_Text_MagmaGrunt4:
+	.string "Nobody gets past us to VERDANTURF!\n"
+	.string "The bike man stays ours!$"
+
+MauvilleCity_Text_AquaGrunt5:
+	.string "The more land they make, the less sea\n"
+	.string "we have. So we hit them here!$"
+
+MauvilleCity_Text_MagmaGrunt5:
+	.string "An ambush? AQUA only made us angry!\n"
+	.string "SLUGMA, turn up the heat!$"
+
+MauvilleCity_Text_FightingNumel:
+	.string "NUMEL: Numeeel!$"
+
+MauvilleCity_Text_FightingPoochyena:
+	.string "POOCHYENA: Grrr! Wuff!$"
+
+MauvilleCity_Text_FightingWingull:
+	.string "WINGULL: Kyaaa!$"
+
+MauvilleCity_Text_FightingHoundour:
+	.string "HOUNDOUR: Rrrauf!$"
+
+MauvilleCity_Text_FightingSlugma:
+	.string "SLUGMA: Slug slug!$"
 
 MauvilleCity_EventScript_MoveWattsonBackToGym::
 	clearflag FLAG_HIDE_MAUVILLE_GYM_WATTSON

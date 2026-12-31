@@ -446,6 +446,11 @@ u8 (*const gMovementTypeFuncs_WalkInPlace[])(struct ObjectEvent *, struct Sprite
     MovementType_MoveInPlace_Step1,
 };
 
+u8 (*const gMovementTypeFuncs_Fight[])(struct ObjectEvent *, struct Sprite *) = {
+    MovementType_Fight_Step0,
+    MovementType_MoveInPlace_Step1,
+};
+
 u8 (*const gMovementTypeFuncs_WalkSlowlyInPlace[])(struct ObjectEvent *, struct Sprite *) = {
     MovementType_WalkSlowlyInPlace_Step0,
     MovementType_MoveInPlace_Step1,

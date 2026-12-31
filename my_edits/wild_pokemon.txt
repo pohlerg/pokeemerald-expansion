@@ -5,20 +5,18 @@ HOW TO EDIT
 - Tell me when you are done and I will put your changes in the game.
 - About half are Pokemon whose final form is weak (like Beautifly or Ledian), so they can shine early.
 - Every area has a theme. Weak ones are common, good ones are rare.
-- No Pokemon appears in two places before the bridge. Stronger ones are the rarer ones.
-- Wild Pokemon are always at least 4 levels below the level cap (cap 8: Lv 4, cap 12: Lv 8, cap 15: Lv 11, cap 20: Lv 16).
+- No Pokemon appears in two places before the bridge, except starters: they can also be rare encounters on routes. Stronger ones are the rarer ones.
+- Wild Pokemon are always at least 4 levels below the level cap (cap 8: Lv 4, cap 12: Lv 8, cap 15: Lv 11, cap 19: Lv 15).
 - Before the bridge boss no Pokemon has a stat total above 350.
 - Not allowed: Ghost types (for now), and lines with an Ability that sets weather (never).
 - Fishing with the Super Rod always works.
 
 ########## Littleroot Town ##########
-Theme: Lost starters near the lab
+Theme: Lost starters near the lab: every starter except Chespin, Cyndaquil and Piplup
 Grass (Lv 3)
-  20% Pikachu
-  20% Eevee
-  20% Squirtle
-  20% Charmander
-  20% Bulbasaur
+  5% each: Pikachu, Eevee
+  4% each: Bulbasaur, Charmander, Squirtle, Chikorita, Totodile, Treecko, Torchic, Mudkip, Turtwig, Chimchar, Snivy, Tepig
+  3.5% each: Oshawott, Fennekin, Froakie, Rowlet, Litten, Popplio, Grookey, Scorbunny, Sobble, Sprigatito, Fuecoco, Quaxly
 
 ########## Route 101 ##########
 Theme: Rodents and early birds, the first friends every Trainer makes
@@ -130,7 +128,7 @@ Grass (Lv 3-4)
    1% Froakie
 Super Rod (Lv 4)
   40% Krabby
-  40% Wishiwashi
+  40% Seel
   15% Horsea
    4% Chinchou
    1% Staryu

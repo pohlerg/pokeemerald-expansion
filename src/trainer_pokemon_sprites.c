@@ -354,9 +354,9 @@ u16 PlayerGenderToFrontTrainerPicId_Debug(enum Gender gender, bool8 getClass)
     if (getClass == TRUE)
     {
         if (gender != MALE)
-            return gFacilityClassToPicIndex[FACILITY_CLASS_LEAF];
+            return gFacilityClassToPicIndex[FACILITY_CLASS_RS_MAY];
         else
-            return gFacilityClassToPicIndex[FACILITY_CLASS_GOLD];
+            return gFacilityClassToPicIndex[FACILITY_CLASS_RS_BRENDAN];
     }
     return gender;
 }

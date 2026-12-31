@@ -2144,7 +2144,7 @@ static bool32 AreSavedObjectsOutdated(void)
             continue;
         if (saved->localId != current->localId || saved->flagId != current->flagId)
             return TRUE;
-        if (!IsBossAceTemplate(current) && saved->trainerRange_berryTreeId != current->trainerRange_berryTreeId)
+        if (!IsBossAceTemplate(current) && (saved->trainerRange_berryTreeId != current->trainerRange_berryTreeId || saved->graphicsId != current->graphicsId))
             return TRUE;
     }
     return FALSE;

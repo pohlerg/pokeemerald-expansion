@@ -37,6 +37,7 @@
 
 extern const u8 EventScript_SprayWoreOff[];
 
+#define NUM_LITTLEROOT_TOWN_TABLES 6
 #define NUM_OLDALE_TOWN_TABLES 2
 #define ROUTE_102_WATERFALL_TOP_Y 1
 #define ROUTE_102_WATERFALL_LEFT_X 39
@@ -451,6 +452,12 @@ u16 GetCurrentMapWildMonHeaderId(void)
                     alteringCaveId = 0;
 
                 i += alteringCaveId;
+            }
+            // Littleroot Town's grass has every starter except the player's three, spread over six lists
+            else if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_LITTLEROOT_TOWN) &&
+                     gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_LITTLEROOT_TOWN))
+            {
+                i += Random() % NUM_LITTLEROOT_TOWN_TABLES;
             }
             // Oldale Town's grass has 18 baby Pokémon but a list only fits 12, so it has two lists and picks one each time
             else if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_OLDALE_TOWN) &&

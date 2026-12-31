@@ -196,7 +196,7 @@ TEST("Baseline rules: The level cap is 8, then 12 after the bridge boss and 15 a
     FlagSet(FLAG_BEAT_ROUTE_110_AQUA_ADMIN);
     EXPECT_EQ(GetLevelCapFromFlags(), 15);
     FlagSet(FLAG_BADGE03_GET); // Wattson
-    EXPECT_EQ(GetLevelCapFromFlags(), 20);
+    EXPECT_EQ(GetLevelCapFromFlags(), 19);
     FlagSet(FLAG_BADGE01_GET); // Roxanne
     EXPECT_EQ(GetLevelCapFromFlags(), 26);
 }

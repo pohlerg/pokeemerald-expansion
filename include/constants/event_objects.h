@@ -413,6 +413,7 @@ enum
     OBJ_EVENT_GFX_PUSHABLE_BOULDER_FRLG,
     OBJ_EVENT_GFX_CUTTABLE_TREE_FRLG,
     OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG,
+    OBJ_EVENT_GFX_GOLD,
     NUM_OBJ_EVENT_GFX,
 };
 
@@ -614,8 +615,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_EMOTES                  0x8003
 #define OBJ_EVENT_PAL_TAG_NEON_LIGHT              0x8004
 // Not a real OW palette tag; used for the white flash applied to followers
-#define OBJ_EVENT_PAL_TAG_GOLD                    0x1180 // The male player
-#define OBJ_EVENT_PAL_TAG_LEAF                    0x1181 // The female player
+#define OBJ_EVENT_PAL_TAG_GOLD                    0x1180
 #define OBJ_EVENT_PAL_TAG_WHITE                   (OBJ_EVENT_PAL_TAG_NONE - 1)
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
 

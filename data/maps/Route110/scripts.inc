@@ -434,22 +434,24 @@ Route110_Text_ShellyIntro:
 	.string "Shelly: Stop right there, kid.\p"
 	.string "I'm Shelly, an ADMIN of TEAM AQUA.\n"
 	.string "This road is closed.\p"
-	.string "We are about to lay siege to\n"
-	.string "MAUVILLE CITY!\p"
-	.string "Scouts, diggers, smoke, cannons…\n"
-	.string "I have brought everything.\p"
-	.string "Nobody gets to warn the city.\n"
+	.string "Those fools from TEAM MAGMA are\n"
+	.string "all over MAUVILLE CITY.\p"
+	.string "They think nobody dares to touch\n"
+	.string "them there. So we'll ambush them!\p"
+	.string "My grunts are already sneaking in.\n"
+	.string "I'm about to join them.\p"
+	.string "Nobody gets to warn MAGMA.\n"
 	.string "Least of all you!$"
 
 Route110_Text_ShellyDefeated:
-	.string "My siege, sunk by a child?!$"
+	.string "My ambush, sunk by a child?!$"
 
 Route110_Text_ShellyAfter:
-	.string "Shelly: Hmph. You bought MAUVILLE\n"
-	.string "a little time. That's all.\p"
-	.string "TEAM AQUA will be back, and in\n"
-	.string "greater numbers!\p"
-	.string "Fall back, all of you!$"
+	.string "Shelly: Hmph. You're too late anyway.\p"
+	.string "Listen! The fighting in MAUVILLE\n"
+	.string "has already begun!\p"
+	.string "My grunts will have to finish MAGMA\n"
+	.string "without me. We're leaving!$"
 
 Route110_Text_ShellyDroppedScales:
 	.string "Shelly left something behind!$"

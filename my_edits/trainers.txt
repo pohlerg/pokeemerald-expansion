@@ -222,48 +222,48 @@ HOW TO EDIT
    Lotad | Lv 6 | - | - | - | default
 
 
-########## Rustboro City Gym (second gym, cap 20, all must be beaten) ##########
+########## Rustboro City Gym (second gym, cap 19, all must be beaten) ##########
 
 >> Youngster Josh  [TRAINER_JOSH]
    (idea: a school trip to the fossil museum)
-   Shieldon | Lv 17 | Chople Berry | Sturdy | Calm | Ancient Power, Icy Wind, Toxic, Protect
-   Kabuto | Lv 18 | Rindo Berry | Battle Armor | Adamant | Aqua Jet, Rock Tomb, Bulldoze, Metal Claw
+   Shieldon | Lv 16 | Chople Berry | Sturdy | Calm | Ancient Power, Icy Wind, Toxic, Protect
+   Kabuto | Lv 17 | Rindo Berry | Battle Armor | Adamant | Aqua Jet, Rock Tomb, Bulldoze, Metal Claw
 
 >> Youngster Tommy  [TRAINER_TOMMY]
    (idea: pet rocks)
-   Bonsly | Lv 17 | Passho Berry | Sturdy | Adamant | Rock Tomb, Low Kick, Feint Attack, Stealth Rock
-   Roggenrola | Lv 17 | Oran Berry | Sturdy | Adamant | Rock Blast, Bulldoze, Toxic, Iron Defense
-   Rockruff | Lv 18 | Hard Stone | Vital Spirit | Jolly | Accelerock, Rock Tomb, Bite, Trailblaze
+   Bonsly | Lv 16 | Passho Berry | Sturdy | Adamant | Rock Tomb, Low Kick, Feint Attack, Stealth Rock
+   Roggenrola | Lv 16 | Oran Berry | Sturdy | Adamant | Rock Blast, Bulldoze, Toxic, Iron Defense
+   Rockruff | Lv 17 | Hard Stone | Vital Spirit | Jolly | Accelerock, Rock Tomb, Bite, Trailblaze
 
 >> Hiker Marc  [TRAINER_MARC]
    (idea: stacking a cairn)
-   Dwebble | Lv 17 | Oran Berry | Sturdy | Adamant | Spikes, Rock Blast, Bug Bite, Bulldoze
-   Nacli | Lv 17 | Rindo Berry | Purifying Salt | Impish | Salt Cure, Rock Blast, Bulldoze, Protect
-   Onix | Lv 18 | Passho Berry | Sturdy | Impish | Stealth Rock, Dragon Tail, Rock Tomb, Bulldoze
+   Dwebble | Lv 16 | Oran Berry | Sturdy | Adamant | Spikes, Rock Blast, Bug Bite, Bulldoze
+   Nacli | Lv 16 | Rindo Berry | Purifying Salt | Impish | Salt Cure, Rock Blast, Bulldoze, Protect
+   Onix | Lv 17 | Passho Berry | Sturdy | Impish | Stealth Rock, Dragon Tail, Rock Tomb, Bulldoze
 
 >> Leader Roxanne  [TRAINER_ROXANNE_1] (boss)
    (idea: a lesson about fossils, Lileep soaks up Water moves)
-   Lileep | Lv 18 | Hard Stone | Storm Drain | Modest | Mega Drain, Ancient Power, Acid, Confuse Ray
-   Omanyte | Lv 18 | Rindo Berry | Shell Armor | Modest | Water Pulse, Ancient Power, Bite, Icy Wind
-   Anorith | Lv 18 | Oran Berry | Swift Swim | Jolly | Fury Cutter, Rock Tomb, Aqua Jet, Metal Claw
-   Tyrunt | Lv 19 | Yache Berry | Strong Jaw | Adamant | Bite, Rock Tomb, Bulldoze, Dragon Tail
-   Cranidos | Lv 19 | Chople Berry | Mold Breaker | Jolly | Rock Tomb, Zen Headbutt, Take Down, Pursuit
-   Nosepass | Lv 20 | Sitrus Berry | Sturdy | Relaxed | Rock Tomb, Discharge, Bulldoze, Thunder Wave
+   Lileep | Lv 17 | Hard Stone | Storm Drain | Modest | Mega Drain, Ancient Power, Acid, Confuse Ray
+   Omanyte | Lv 17 | Rindo Berry | Shell Armor | Modest | Water Pulse, Ancient Power, Bite, Icy Wind
+   Anorith | Lv 17 | Oran Berry | Swift Swim | Jolly | Fury Cutter, Rock Tomb, Aqua Jet, Metal Claw
+   Tyrunt | Lv 18 | Yache Berry | Strong Jaw | Adamant | Bite, Rock Tomb, Bulldoze, Dragon Tail
+   Cranidos | Lv 18 | Chople Berry | Mold Breaker | Jolly | Rock Tomb, Zen Headbutt, Take Down, Pursuit
+   Nosepass | Lv 19 | Sitrus Berry | Sturdy | Relaxed | Rock Tomb, Discharge, Bulldoze, Thunder Wave
 
 
 ########## Rusturf Tunnel (from Verdanturf, both cannot be avoided) ##########
 
 >> Hiker Mike  [TRAINER_MIKE_2]
    (idea: arm wrestling)
-   Makuhita | Lv 17 | Oran Berry | Sheer Force | Adamant | Force Palm, Rock Tomb, Bulldoze, Bullet Punch
-   Timburr | Lv 17 | Sitrus Berry | Iron Fist | Adamant | Mach Punch, Force Palm, Rock Tomb, Bulk Up
-   Machop | Lv 18 | Focus Band | Guts | Jolly | Low Sweep, Rock Tomb, Bullet Punch, Feint Attack
+   Makuhita | Lv 16 | Oran Berry | Sheer Force | Adamant | Force Palm, Rock Tomb, Bulldoze, Bullet Punch
+   Timburr | Lv 16 | Sitrus Berry | Iron Fist | Adamant | Mach Punch, Force Palm, Rock Tomb, Bulk Up
+   Machop | Lv 17 | Focus Band | Guts | Jolly | Low Sweep, Rock Tomb, Bullet Punch, Feint Attack
 
 >> Team Magma Grunt  [TRAINER_GRUNT_RUSTURF_TUNNEL_MAGMA]
    (idea: the last of the digging crew)
-   Diglett | Lv 17 | Focus Band | Sand Force | Jolly | Bulldoze, Rock Tomb, Feint Attack, Stealth Rock
-   Woobat | Lv 17 | Charti Berry | Simple | Timid | Air Cutter, Confusion, Calm Mind, Roost
-   Onix | Lv 18 | Rindo Berry | Sturdy | Impish | Rock Tomb, Bulldoze, Dragon Rage, Glare
+   Diglett | Lv 16 | Focus Band | Sand Force | Jolly | Bulldoze, Rock Tomb, Feint Attack, Stealth Rock
+   Woobat | Lv 16 | Charti Berry | Simple | Timid | Air Cutter, Confusion, Calm Mind, Roost
+   Onix | Lv 17 | Rindo Berry | Sturdy | Impish | Rock Tomb, Bulldoze, Dragon Rage, Glare
 
 >> Team Aqua grunt with Peeko (after Roxanne, not reworked yet)  [TRAINER_GRUNT_RUSTURF_TUNNEL]
    Poochyena | Lv 11 | - | - | - | default
@@ -273,9 +273,9 @@ HOW TO EDIT
 
 >> Hiker Devan  [TRAINER_DEVAN]
    (idea: a hiking lunch: mushrooms, nuts and a pack animal)
-   Shroomish | Lv 17 | Toxic Orb | Poison Heal | Bold | Mega Drain, Force Palm, Leech Seed, Protect
-   Skwovet | Lv 17 | Sitrus Berry | Cheek Pouch | Adamant | Vise Grip, Bite, Bullet Seed, Stuff Cheeks
-   Phanpy | Lv 18 | Rindo Berry | Pickup | Adamant | Bulldoze, Ice Shard, Rock Tomb, Trailblaze
+   Shroomish | Lv 16 | Toxic Orb | Poison Heal | Bold | Mega Drain, Force Palm, Leech Seed, Protect
+   Skwovet | Lv 16 | Sitrus Berry | Cheek Pouch | Adamant | Vise Grip, Bite, Bullet Seed, Stuff Cheeks
+   Phanpy | Lv 17 | Rindo Berry | Pickup | Adamant | Bulldoze, Ice Shard, Rock Tomb, Trailblaze
 
 
 ########## Route 106 ##########
@@ -476,7 +476,7 @@ HOW TO EDIT
    Blitzle | Lv 10 | Magnet | Sap Sipper | Hasty | Shock Wave, Flame Charge, Double Kick, Quick Attack
 
 >> Aqua Admin Shelly  [TRAINER_SHELLY_ROUTE_110] (boss)
-   (idea: laying siege to Mauville: scout, smoke, digger, cannon and the captain)
+   (idea: ambushing Team Magma in Mauville: scout, smoke screen, digger, cannon and the captain)
    Wingull | Lv 10 | Wacan Berry | Drizzle | Timid | Air Cutter, Water Pulse, Supersonic, Quick Attack
    Koffing | Lv 11 | Eviolite | Neutralizing Gas | Bold | Sludge, Toxic, Assurance, Self-Destruct
    Drilbur | Lv 11 | Passho Berry | Mold Breaker | Jolly | Bulldoze, Rapid Spin, Metal Claw, Fury Swipes
@@ -696,11 +696,11 @@ Nico and Skye fight together at the end and give TM Icy Wind and a Rare Candy.
 
 >> Leader Wattson  [TRAINER_WATTSON_1] (boss)
    (idea: the power grid of Mauville. Every Pokemon has an answer to Ground types)
-   Minun | Lv 14 | Muscle Band | Galvanize | Jolly | Fake Out, Quick Attack, Grass Knot, Nuzzle
-   Wattrel | Lv 14 | Sharp Beak | Volt Absorb | Jolly | Tailwind, Shock Wave, Roost, Air Cutter
-   Magnemite | Lv 14 | Air Balloon | Sturdy | Modest | Shock Wave, Mirror Shot, Thunder Wave, Explosion
-   Chinchou | Lv 14 | Rindo Berry | Water Absorb | Modest | Bubble Beam, Shock Wave, Icy Wind, Confuse Ray
-   Flaaffy | Lv 15 | Shuca Berry | Static | Modest | Shock Wave, Power Gem, Trailblaze, Cotton Guard
+   Minun | Lv 13 | Muscle Band | Galvanize | Jolly | Fake Out, Quick Attack, Grass Knot, Icy wind
+   Wattrel | Lv 14 | Sharp Beak | Volt Absorb | Timid | Tailwind, Shock Wave, Roost, Air Cutter
+   Magnemite | Lv 13 | Air Balloon | Sturdy | Modest | Shock Wave, Mirror Shot, Thunder Wave, Explosion
+   Chinchou | Lv 13 | Rindo Berry | Water Absorb | Modest | Bubble Beam, Shock Wave, Icy Wind, Confuse Ray
+   Flaaffy | Lv 14 | Shuca Berry | Static | Modest | Shock Wave, Power Gem, Trailblaze, Cotton Guard
    Luxio | Lv 15 | Sitrus Berry | Intimidate | Adamant | Spark, Bite, Ice Fang, Quick Attack
 
 
@@ -731,23 +731,23 @@ Nico and Skye fight together at the end and give TM Icy Wind and a Rare Candy.
 
 >> Team Magma Grunt  [TRAINER_GRUNT_VERDANTURF_1]
    (idea: they hold the bike shop owner. Back to back with the next one, no healing in between. Fire and rock)
-   Roggenrola | Lv 17 | Oran Berry | Sturdy | Adamant | Rock Blast, Bulldoze, Stealth Rock, Iron Defense
-   Houndour | Lv 17 | Passho Berry | Flash Fire | Modest | Incinerate, Snarl, Clear Smog, Will-O-Wisp
-   Numel | Lv 18 | Sitrus Berry | Simple | Modest | Incinerate, Mud Shot, Ancient Power, Work Up
+   Roggenrola | Lv 16 | Oran Berry | Sturdy | Adamant | Rock Blast, Bulldoze, Stealth Rock, Iron Defense
+   Houndour | Lv 16 | Passho Berry | Flash Fire | Modest | Incinerate, Snarl, Clear Smog, Will-O-Wisp
+   Numel | Lv 17 | Sitrus Berry | Simple | Modest | Incinerate, Mud Shot, Ancient Power, Work Up
 
 >> Team Magma Grunt  [TRAINER_GRUNT_VERDANTURF_2]
    (idea: covers the first one: answers to the Water, Ground, Fighting and Grass types that beat it)
-   Electrike | Lv 17 | Shuca Berry | Static | Timid | Shock Wave, Snarl, Incinerate, Thunder Wave
-   Shroomish | Lv 17 | Toxic Orb | Poison Heal | Bold | Mega Drain, Force Palm, Leech Seed, Stun Spore
-   Croagunk | Lv 18 | Sitrus Berry | Dry Skin | Adamant | Fake Out, Force Palm, Poison Tail, Feint Attack
+   Electrike | Lv 16 | Shuca Berry | Static | Timid | Shock Wave, Snarl, Incinerate, Thunder Wave
+   Shroomish | Lv 16 | Toxic Orb | Poison Heal | Bold | Mega Drain, Force Palm, Leech Seed, Stun Spore
+   Croagunk | Lv 17 | Sitrus Berry | Dry Skin | Adamant | Fake Out, Force Palm, Poison Tail, Feint Attack
 
 >> Magma Admin Tabitha  [TRAINER_TABITHA_VERDANTURF] (boss)
    (idea: a digging crew: drill, truck, fire, explosives and the foreman)
-   Drilbur | Lv 18 | Rindo Berry | Mold Breaker | Jolly | Bulldoze, Metal Claw, Rapid Spin, Rock Tomb
-   Rhyhorn | Lv 18 | Passho Berry | Rock Head | Adamant | Smack Down, Stomp, Bulldoze, Scary Face
-   Magby | Lv 19 | Charcoal | Flame Body | Timid | Flame Burst, Clear Smog, Feint Attack, Will-O-Wisp
-   Graveler | Lv 19 | Oran Berry | Sturdy | Adamant | Magnitude, Rock Tomb, Sucker Punch, Self-Destruct
-   Numel | Lv 20 | Sitrus Berry | Simple | Modest | Flame Burst, Mud Bomb, Rock Tomb, Amnesia
+   Drilbur | Lv 17 | Rindo Berry | Mold Breaker | Jolly | Bulldoze, Metal Claw, Rapid Spin, Rock Tomb
+   Rhyhorn | Lv 17 | Passho Berry | Rock Head | Adamant | Smack Down, Stomp, Bulldoze, Scary Face
+   Magby | Lv 18 | Charcoal | Flame Body | Timid | Flame Burst, Clear Smog, Feint Attack, Will-O-Wisp
+   Graveler | Lv 18 | Oran Berry | Sturdy | Adamant | Magnitude, Rock Tomb, Sucker Punch, Self-Destruct
+   Numel | Lv 19 | Sitrus Berry | Simple | Modest | Flame Burst, Mud Bomb, Rock Tomb, Amnesia
 
 
 ########## Route 111 (no trainers before the desert. The Winstrates are on hold for a later event) ##########
