@@ -68,7 +68,7 @@
 #define FLAG_RECEIVED_ROUTE_115_WADE_REWARD    0x2E // TM Water Pulse and 3 Heart Scales
 #define FLAG_ITEM_ROUTE_115_RARE_CANDY    0x2F // Guarded by Wade
 #define FLAG_RECEIVED_ROUTE_104_SHELL_BELL    0x30
-#define FLAG_UNUSED_0x031    0x31 // Unused Flag
+#define FLAG_HIDE_RUSTURF_TUNNEL_MAGMA_DIGGER    0x31 // Set once he is beaten
 #define FLAG_UNUSED_0x032    0x32 // Unused Flag
 #define FLAG_UNUSED_0x033    0x33 // Unused Flag
 #define FLAG_UNUSED_0x034    0x34 // Unused Flag

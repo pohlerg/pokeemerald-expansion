@@ -91,7 +91,7 @@
 #define MOVEMENT_TYPE_WATCH_PLAYER_OWE                 0x56
 #define MOVEMENT_TYPE_APPROACH_PLAYER_OWE              0x57
 #define MOVEMENT_TYPE_DESPAWN_OWE                      0x58
-#define MOVEMENT_TYPE_FIGHT_LEFT                       0x59 // Pokemon that lunge and hop at the one next to them
+#define MOVEMENT_TYPE_FIGHT_LEFT                       0x59 // Pokemon that face the one next to them and move a little
 #define MOVEMENT_TYPE_FIGHT_RIGHT                      0x5A
 #define NUM_MOVEMENT_TYPES                             0x5B
 

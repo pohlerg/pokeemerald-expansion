@@ -6082,18 +6082,11 @@ bool8 MovementType_Fight_Step0(struct ObjectEvent *objectEvent, struct Sprite *s
 {
     u32 action;
 
-    switch (Random() % 5)
-    {
-    case 0:
-        action = GetJumpInPlaceMovementAction(objectEvent->facingDirection);
-        break;
-    case 1:
+    // Mostly stands still, with a slow step in place now and then
+    if (Random() % 6 == 0)
+        action = GetWalkInPlaceSlowMovementAction(objectEvent->facingDirection);
+    else
         action = MOVEMENT_ACTION_DELAY_16;
-        break;
-    default:
-        action = GetWalkInPlaceFasterMovementAction(objectEvent->facingDirection);
-        break;
-    }
     ClearObjectEventMovement(objectEvent, sprite);
     ObjectEventSetSingleMovement(objectEvent, sprite, action);
     sprite->sTypeFuncId = 1;

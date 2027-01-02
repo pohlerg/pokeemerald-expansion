@@ -10,6 +10,7 @@ RusturfTunnel_OnFrame:
 
 RusturfTunnel_OnTransition:
 	call_if_eq VAR_RUSTURF_TUNNEL_STATE, 2, RusturfTunnel_EventScript_SetAquaGruntAndPeekoPos
+	call_if_defeated TRAINER_GRUNT_RUSTURF_TUNNEL_MAGMA, RusturfTunnel_EventScript_HideMagmaDigger
 	end
 
 RusturfTunnel_EventScript_SetAquaGruntAndPeekoPos::
@@ -546,9 +547,22 @@ RusturfTunnel_EventScript_GruntBeatenFromEast::
 	end
 
 RusturfTunnel_EventScript_MagmaDigger::
-	trainerbattle_single TRAINER_GRUNT_RUSTURF_TUNNEL_MAGMA, RusturfTunnel_Text_DiggerIntro, RusturfTunnel_Text_DiggerDefeat
-	msgbox RusturfTunnel_Text_DiggerAfter, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_GRUNT_RUSTURF_TUNNEL_MAGMA, RusturfTunnel_Text_DiggerIntro, RusturfTunnel_Text_DiggerDefeat, RusturfTunnel_EventScript_MagmaDiggerLeaves
+	lock
+	faceplayer
+RusturfTunnel_EventScript_MagmaDiggerLeaves::
+	msgbox RusturfTunnel_Text_DiggerAfter, MSGBOX_DEFAULT
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject LOCALID_RUSTURF_TUNNEL_MAGMA_DIGGER
+	fadescreenswapbuffers FADE_FROM_BLACK
+	release
 	end
+
+@ For saves from before he left after his battle
+RusturfTunnel_EventScript_HideMagmaDigger::
+	setflag FLAG_HIDE_RUSTURF_TUNNEL_MAGMA_DIGGER
+	return
 
 RusturfTunnel_Text_PeekoFlewHome:
 	.string "Peeko flew back to Mr. Briney!$"
