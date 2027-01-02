@@ -246,3 +246,35 @@ Lv 13-15
    4% Makuhita
    1% Zorua
    1% Scraggy
+
+########## Rustboro City ##########
+Theme: City life: pigeons, alley cats, smog, trash, the bakery and the machines of Devon
+Grass at the north exit (Lv 13-15)
+  20% Pidove
+  20% Purrloin
+  10% Yamper
+  10% Trubbish
+  10% Grimer
+  10% Glameow
+   5% Fidough
+   5% Koffing
+   4% Klink
+   4% Voltorb
+   1% Tandemaus
+   1% Magnemite
+
+########## Route 115 (north of Rustboro) ##########
+Theme: Stargazers: they watch the sky, or fell from it, next to Meteor Falls
+Grass (Lv 13-15)
+  20% Flittle
+  20% Rellor
+  10% Venonat
+  10% Gothita
+  10% Natu
+  10% Swablu
+   5% Spearow
+   5% Spoink
+   4% Teddiursa
+   4% Elgyem
+   1% Glimmet
+   1% Rufflet

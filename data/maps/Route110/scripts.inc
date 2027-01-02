@@ -396,13 +396,13 @@ Route110_EventScript_ShellyScene::
 	trainerbattle_no_intro TRAINER_SHELLY_ROUTE_110, Route110_Text_ShellyDefeated
 	msgbox Route110_Text_ShellyAfter, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_ROUTE110_SHELLY
 	removeobject LOCALID_ROUTE110_AQUA_GRUNT_1
 	removeobject LOCALID_ROUTE110_AQUA_GRUNT_2
 	playse SE_EXIT
 	delay 30
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	setvar VAR_ROUTE110_STATE, 1
 	setflag FLAG_BEAT_ROUTE_110_AQUA_ADMIN
 	msgbox Route110_Text_ShellyDroppedScales, MSGBOX_DEFAULT

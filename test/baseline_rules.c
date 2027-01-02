@@ -201,9 +201,9 @@ TEST("Baseline rules: The level cap is 8, then 12 after the bridge boss and 15 a
     EXPECT_EQ(GetLevelCapFromFlags(), 26);
 }
 
-TEST("Baseline rules: Only Rare Candy goes one level past the cap")
+TEST("Baseline rules: Only Rare Candy ignores the level cap")
 {
-    EXPECT_EQ(GetCandyLevelCap(ITEM_RARE_CANDY, 9), 10);
+    EXPECT_EQ(GetCandyLevelCap(ITEM_RARE_CANDY, 9), MAX_LEVEL);
     EXPECT_EQ(GetCandyLevelCap(ITEM_INFINITE_CANDY, 9), 9);
     EXPECT_EQ(GetCandyLevelCap(ITEM_EXP_CANDY_XL, 9), 9);
     EXPECT_EQ(GetCandyLevelCap(ITEM_RARE_CANDY, MAX_LEVEL), MAX_LEVEL);

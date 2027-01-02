@@ -1,0 +1,520 @@
+POKEMON WITH THREE ABILITIES IN RADICAL RED
+===========================================
+Your rule: 50/50 between the stronger normal Ability and the hidden one.
+The third one is the "spare". Wild Pokemon never have it, but trainers' Pokemon can.
+To use a spare in the wild, tell me the Pokemon and which Ability it should replace,
+or swap them yourself in pokemon.csv (the spare is in the Hidden Ability column).
+
+Rattata: Hustle or Guts | spare: Run Away
+Raticate: Hustle or Guts | spare: Run Away
+Rattata Alola: Thick Fat or Hustle | spare: Gluttony
+Raticate Alola: Thick Fat or Hustle | spare: Gluttony
+Spearow: Sniper or Technician | spare: Frisk
+Fearow: Sniper or Technician | spare: Frisk
+Ekans: Intimidate or Shed Skin | spare: Corrosion
+Arbok: Intimidate or Shed Skin | spare: Strong Jaw
+Nidoran F: Hustle or Rivalry | spare: Poison Touch
+Nidorina: Hustle or Rivalry | spare: Poison Touch
+Nidoqueen: Sheer Force or Rivalry | spare: Poison Touch
+Nidoran M: Hustle or Rivalry | spare: Poison Touch
+Nidorino: Hustle or Rivalry | spare: Poison Touch
+Nidoking: Sheer Force or Rivalry | spare: Poison Touch
+Cleffa: Cute Charm or Magic Guard | spare: Friend Guard
+Clefairy: Cute Charm or Magic Guard | spare: Friend Guard
+Clefable: Unaware or Magic Guard | spare: Cute Charm
+Igglybuff: Cute Charm or Competitive | spare: Friend Guard
+Jigglypuff: Cute Charm or Competitive | spare: Friend Guard
+Wigglytuff: Sheer Force or Competitive | spare: Frisk
+Zubat: Infiltrator or Sniper | spare: Corrosion
+Golbat: Infiltrator or Sniper | spare: Corrosion
+Crobat: Infiltrator or Sniper | spare: Corrosion
+Paras: Effect Spore or Dry Skin | spare: Damp
+Parasect: Effect Spore or Dry Skin | spare: Damp
+Venonat: Run Away or Tinted Lens | spare: Compound Eyes
+Venomoth: Shield Dust or Tinted Lens | spare: Wonder Skin
+Diglett: Sand Force or Arena Trap | spare: Sand Veil
+Dugtrio: Sand Force or Arena Trap | spare: Sand Veil
+Diglett Alola: Sand Force or Tangling Hair | spare: Sand Veil
+Dugtrio Alola: Sand Force or Tangling Hair | spare: Sand Veil
+Meowth Galar: Unnerve or Tough Claws | spare: Pickup
+Perrserker: Steely Spirit or Tough Claws | spare: Battle Armor
+Psyduck: Swift Swim or Cloud Nine | spare: Damp
+Golduck: Neuroforce or Cloud Nine | spare: Swift Swim
+Mankey: Defiant or Anger Point | spare: Vital Spirit
+Primeape: Defiant or Anger Point | spare: Vital Spirit
+Annihilape: Defiant or Inner Focus | spare: Vital Spirit
+Growlithe: Intimidate or Flash Fire | spare: Justified
+Arcanine: Intimidate or Flash Fire | spare: Justified
+Growlithe Hisui: Intimidate or Flash Fire | spare: Rock Head
+Arcanine Hisui: Intimidate or Flash Fire | spare: Rock Head
+Poliwag: Water Absorb or Damp | spare: Swift Swim
+Poliwhirl: Water Absorb or Damp | spare: Swift Swim
+Poliwrath: Water Absorb or Damp | spare: Swift Swim
+Politoed: Drizzle or Damp | spare: Water Absorb
+Abra: Magic Guard or Inner Focus | spare: Synchronize
+Kadabra: Magic Guard or Inner Focus | spare: Synchronize
+Alakazam: Magic Guard or Inner Focus | spare: Synchronize
+Machop: Guts or No Guard | spare: Steadfast
+Machoke: Guts or No Guard | spare: Steadfast
+Machamp: Guts or No Guard | spare: Steadfast
+Tentacool: Clear Body or Liquid Ooze | spare: Rain Dish
+Tentacruel: Clear Body or Liquid Ooze | spare: Rain Dish
+Geodude: Rock Head or Sturdy | spare: Sand Veil
+Graveler: Rock Head or Sturdy | spare: Sand Veil
+Golem: Rock Head or Sturdy | spare: Sand Veil
+Geodude Alola: Galvanize or Sturdy | spare: Rock Head
+Graveler Alola: Galvanize or Sturdy | spare: Rock Head
+Golem Alola: Galvanize or Magnet Pull | spare: Rock Head
+Ponyta: Flame Body or Flash Fire | spare: Run Away
+Ponyta Galar: Flash Fire or Immunity | spare: Run Away
+Rapidash Galar: Flash Fire or Immunity | spare: Run Away
+Slowpoke: Regenerator or Own Tempo | spare: Oblivious
+Slowbro: Regenerator or Own Tempo | spare: Oblivious
+Slowking: Regenerator or Own Tempo | spare: Oblivious
+Slowpoke Galar: Regenerator or Own Tempo | spare: Gluttony
+Slowbro Galar: Regenerator or Own Tempo | spare: Quick Draw
+Slowking Galar: Regenerator or Own Tempo | spare: Oblivious
+Magnemite: Magnet Pull or Sturdy | spare: Analytic
+Magneton: Magnet Pull or Sturdy | spare: Analytic
+Magnezone: Magnet Pull or Sturdy | spare: Analytic
+Farfetchd: Sharpness or Inner Focus | spare: Frisk
+Seel: Thick Fat or Hydration | spare: Ice Body
+Dewgong: Thick Fat or Ice Scales | spare: Ice Body
+Grimer: Poison Touch or Sticky Hold | spare: Stench
+Muk: Regenerator or Sticky Hold | spare: Poison Touch
+Shellder: Overcoat or Skill Link | spare: Shell Armor
+Cloyster: Overcoat or Skill Link | spare: Shell Armor
+Onix: Rock Head or Sturdy | spare: Weak Armor
+Steelix: Sheer Force or Sturdy | spare: Rock Head
+Drowzee: Psychic Surge or Bad Dreams | spare: Insomnia
+Hypno: Psychic Surge or Bad Dreams | spare: Insomnia
+Krabby: Sheer Force or Shell Armor | spare: Hyper Cutter
+Kingler: Sheer Force or Shell Armor | spare: Hyper Cutter
+Voltorb: Galvanize or Static | spare: Soundproof
+Electrode: Galvanize or Static | spare: Soundproof
+Voltorb Hisui: Reckless or Static | spare: Soundproof
+Electrode Hisui: Reckless or Static | spare: Soundproof
+Tyrogue: Guts or Steadfast | spare: Vital Spirit
+Hitmonchan: Frisk or Iron Fist | spare: Inner Focus
+Hitmontop: Intimidate or Technician | spare: Steadfast
+Lickitung: Cloud Nine or Oblivious | spare: Own Tempo
+Lickilicky: Cloud Nine or Unaware | spare: Own Tempo
+Koffing: Levitate or Neutralizing Gas | spare: Toxic Debris
+Weezing: Levitate or Neutralizing Gas | spare: Toxic Debris
+Weezing Galar: Misty Surge or Neutralizing Gas | spare: Levitate
+Rhyhorn: Lightning Rod or Rock Head | spare: Reckless
+Rhydon: Lightning Rod or Rock Head | spare: Reckless
+Rhyperior: Lightning Rod or Solid Rock | spare: Reckless
+Happiny: Natural Cure or Serene Grace | spare: Friend Guard
+Tangela: Regenerator or Leaf Guard | spare: Chlorophyll
+Tangrowth: Regenerator or Leaf Guard | spare: Chlorophyll
+Kangaskhan: Early Bird or Scrappy | spare: Inner Focus
+Horsea: Swift Swim or Sniper | spare: Damp
+Seadra: Poison Touch or Sniper | spare: Damp
+Kingdra: Swift Swim or Sniper | spare: Damp
+Goldeen: Lightning Rod or Water Veil | spare: Rain Dish
+Seaking: Lightning Rod or Water Veil | spare: Rain Dish
+Staryu: Natural Cure or Illuminate | spare: Analytic
+Starmie: Natural Cure or Illuminate | spare: Analytic
+Mime Jr: Technician or Filter | spare: Soundproof
+Mr Mime: Misty Surge or Filter | spare: Soundproof
+Mr Mime Galar: Ice Body or Vital Spirit | spare: Screen Cleaner
+Scyther: Swarm or Technician | spare: Steadfast
+Kleavor: Sheer Force or Technician | spare: Sharpness
+Elekid: Iron Fist or Vital Spirit | spare: Static
+Electabuzz: Iron Fist or Vital Spirit | spare: Static
+Electivire: Iron Fist or Vital Spirit | spare: Motor Drive
+Magby: Flame Body or Magma Armor | spare: Vital Spirit
+Magmar: Flame Body or Magma Armor | spare: Vital Spirit
+Magmortar: Mega Launcher or Quick Draw | spare: Flame Body
+Pinsir: Moxie or Mold Breaker | spare: Hyper Cutter
+Tauros: Sheer Force or Anger Point | spare: Intimidate
+Tauros Paldea Combat: Sheer Force or Anger Point | spare: Intimidate
+Tauros Paldea Blaze: Intimidate or Anger Point | spare: Gluttony
+Tauros Paldea Aqua: Intimidate or Anger Point | spare: Gluttony
+Leafeon: Chlorophyll or Sap Sipper | spare: Leaf Guard
+Porygon: Trace or Download | spare: Analytic
+Porygon2: Trace or Download | spare: Analytic
+Porygon Z: Adaptability or Download | spare: Analytic
+Omanyte: Swift Swim or Shell Armor | spare: Weak Armor
+Omastar: Swift Swim or Shell Armor | spare: Weak Armor
+Kabuto: Swift Swim or Battle Armor | spare: Weak Armor
+Aerodactyl: Rock Head or Pressure | spare: Unnerve
+Munchlax: Gluttony or Thick Fat | spare: Pickup
+Snorlax: Immunity or Thick Fat | spare: Gluttony
+Hoothoot: Tinted Lens or Frisk | spare: Insomnia
+Noctowl: Tinted Lens or Frisk | spare: Insomnia
+Spinarak: Swarm or Insomnia | spare: Sniper
+Ariados: Swarm or No Guard | spare: Sniper
+Chinchou: Water Absorb or Illuminate | spare: Volt Absorb
+Lanturn: Water Absorb or Illuminate | spare: Volt Absorb
+Togepi: Hustle or Serene Grace | spare: Super Luck
+Togetic: Hustle or Serene Grace | spare: Super Luck
+Togekiss: Hustle or Serene Grace | spare: Super Luck
+Natu: Magic Bounce or Early Bird | spare: Synchronize
+Xatu: Magic Bounce or Early Bird | spare: Synchronize
+Mareep: Static or Illuminate | spare: Plus
+Flaaffy: Static or Illuminate | spare: Plus
+Ampharos: Static or Illuminate | spare: Plus
+Azurill: Thick Fat or Huge Power | spare: Sap Sipper
+Marill: Thick Fat or Huge Power | spare: Sap Sipper
+Azumarill: Thick Fat or Huge Power | spare: Sap Sipper
+Hoppip: Infiltrator or Leaf Guard | spare: Chlorophyll
+Skiploom: Infiltrator or Leaf Guard | spare: Chlorophyll
+Jumpluff: Aerilate or Leaf Guard | spare: Chlorophyll
+Aipom: Skill Link or Pickup | spare: Run Away
+Ambipom: Technician or Pickup | spare: Skill Link
+Sunkern: Chlorophyll or Solar Power | spare: Early Bird
+Sunflora: Chlorophyll or Solar Power | spare: Early Bird
+Yanma: Speed Boost or Compound Eyes | spare: Frisk
+Yanmega: Speed Boost or Tinted Lens | spare: Frisk
+Wooper: Unaware or Water Absorb | spare: Damp
+Quagsire: Unaware or Water Absorb | spare: Damp
+Wooper Paldea: Unaware or Water Absorb | spare: Poison Touch
+Clodsire: Unaware or Water Absorb | spare: Poison Touch
+Murkrow: Prankster or Super Luck | spare: Insomnia
+Honchkrow: Moxie or Super Luck | spare: Insomnia
+Girafarig: Sap Sipper or Early Bird | spare: Inner Focus
+Farigiraf: Parental Bond or Armor Tail | spare: Sap Sipper
+Gligar: Immunity or Sand Veil | spare: Hyper Cutter
+Gliscor: Poison Heal or Sand Veil | spare: Hyper Cutter
+Snubbull: Intimidate or Strong Jaw | spare: Defiant
+Qwilfish: Toxic Debris or Swift Swim | spare: Intimidate
+Qwilfish Hisui: Intimidate or Swift Swim | spare: Poison Touch
+Overqwil: Intimidate or Swift Swim | spare: Poison Touch
+Shuckle: Contrary or Solid Rock | spare: Sturdy
+Heracross: Moxie or Guts | spare: Swarm
+Sneasel: Infiltrator or Frisk | spare: Inner Focus
+Sneasel Hisui: Poison Touch or Frisk | spare: Inner Focus
+Sneasler: Pressure or Unburden | spare: Poison Touch
+Teddiursa: Unnerve or Quick Feet | spare: Pickup
+Ursaring: Guts or Quick Feet | spare: Unnerve
+Ursaluna: Guts or Bulletproof | spare: Unnerve
+Slugma: Weak Armor or Flame Body | spare: Magma Armor
+Magcargo: Simple or Flame Body | spare: Weak Armor
+Corsola Galar: Weak Armor or Unburden | spare: Perish Body
+Cursola: Weak Armor or Unburden | spare: Perish Body
+Remoraid: Hustle or Sniper | spare: Skill Link
+Octillery: Skill Link or Sniper | spare: Mega Launcher
+Delibird: Refrigerate or Hustle | spare: Vital Spirit
+Mantyke: Swift Swim or Water Absorb | spare: Water Veil
+Mantine: Swift Swim or Water Absorb | spare: Water Veil
+Skarmory: Frisk or Sturdy | spare: Weak Armor
+Houndour: Early Bird or Flash Fire | spare: Unnerve
+Houndoom: Early Bird or Flash Fire | spare: Unnerve
+Stantler: Intimidate or Reckless | spare: Sap Sipper
+Wyrdeer: Fur Coat or Sap Sipper | spare: Intimidate
+Miltank: Thick Fat or Scrappy | spare: Sap Sipper
+Poochyena: Moxie or Quick Feet | spare: Run Away
+Mightyena: Moxie or Strong Jaw | spare: Intimidate
+Zigzagoon: Quick Feet or Gluttony | spare: Pickup
+Linoone: Quick Feet or Gluttony | spare: Pickup
+Zigzagoon Galar: Quick Feet or Gluttony | spare: Pickup
+Linoone Galar: Quick Feet or Gluttony | spare: Pickup
+Obstagoon: Reckless or Guts | spare: Defiant
+Lotad: Swift Swim or Rain Dish | spare: Own Tempo
+Lombre: Swift Swim or Rain Dish | spare: Own Tempo
+Ludicolo: Swift Swim or Rain Dish | spare: Own Tempo
+Seedot: Infiltrator or Early Bird | spare: Chlorophyll
+Nuzleaf: Infiltrator or Early Bird | spare: Chlorophyll
+Shiftry: Infiltrator or Wind Rider | spare: Chlorophyll
+Pelipper: Drizzle or Rain Dish | spare: Frisk
+Ralts: Synchronize or Trace | spare: Telepathy
+Kirlia: Synchronize or Trace | spare: Telepathy
+Gardevoir: Synchronize or Trace | spare: Telepathy
+Gallade: Justified or Sharpness | spare: Steadfast
+Shroomish: Quick Feet or Poison Heal | spare: Effect Spore
+Breloom: Technician or Poison Heal | spare: Effect Spore
+Whismur: Scrappy or Oblivious | spare: Soundproof
+Loudred: Soundproof or Scrappy | spare: Punk Rock
+Exploud: Soundproof or Scrappy | spare: Punk Rock
+Makuhita: Sheer Force or Guts | spare: Thick Fat
+Hariyama: Sheer Force or Guts | spare: Thick Fat
+Nosepass: Sturdy or Magnet Pull | spare: Sand Force
+Probopass: Levitate or Magnet Pull | spare: Sturdy
+Mawile: Sheer Force or Intimidate | spare: Hyper Cutter
+Aron: Sturdy or Rock Head | spare: Heavy Metal
+Lairon: Sturdy or Rock Head | spare: Heavy Metal
+Aggron: Sturdy or Rock Head | spare: Heavy Metal
+Electrike: Static or Lightning Rod | spare: Minus
+Manectric: Intimidate or Lightning Rod | spare: Static
+Plusle: Transistor or Lightning Rod | spare: Plus
+Minun: Galvanize or Volt Absorb | spare: Minus
+Illumise: Prankster or Tinted Lens | spare: Oblivious
+Budew: Natural Cure or Poison Touch | spare: Leaf Guard
+Roselia: Natural Cure or Poison Touch | spare: Leaf Guard
+Roserade: Technician or Poison Touch | spare: Natural Cure
+Gulpin: Gluttony or Sticky Hold | spare: Liquid Ooze
+Swalot: Magic Guard or Sticky Hold | spare: Liquid Ooze
+Wailmer: Pressure or Oblivious | spare: Water Veil
+Wailord: Pressure or Multiscale | spare: Water Veil
+Numel: Own Tempo or Simple | spare: Oblivious
+Camerupt: Anger Point or Solid Rock | spare: Magma Armor
+Torkoal: Drought or Shell Armor | spare: White Smoke
+Spoink: Thick Fat or Own Tempo | spare: Gluttony
+Grumpig: Thick Fat or Own Tempo | spare: Gluttony
+Trapinch: Sheer Force or Arena Trap | spare: Hyper Cutter
+Vibrava: Tinted Lens or Compound Eyes | spare: Levitate
+Flygon: Tinted Lens or Compound Eyes | spare: Levitate
+Cacnea: Sand Rush or Water Absorb | spare: Sand Veil
+Cacturne: Sand Rush or Water Absorb | spare: Sand Veil
+Seviper: Neuroforce or Shed Skin | spare: Merciless
+Corphish: Adaptability or Shell Armor | spare: Hyper Cutter
+Crawdaunt: Adaptability or Shell Armor | spare: Hyper Cutter
+Anorith: Swift Swim or Skill Link | spare: Battle Armor
+Armaldo: Swift Swim or Skill Link | spare: Battle Armor
+Feebas: Adaptability or Oblivious | spare: Swift Swim
+Milotic: Marvel Scale or Competitive | spare: Cute Charm
+Tropius: Chlorophyll or Wind Rider | spare: Harvest
+Absol: Pressure or Super Luck | spare: Justified
+Snorunt: Refrigerate or Ice Body | spare: Inner Focus
+Glalie: Refrigerate or Ice Body | spare: Inner Focus
+Spheal: Thick Fat or Ice Body | spare: Oblivious
+Sealeo: Thick Fat or Ice Body | spare: Oblivious
+Walrein: Fur Coat or Ice Body | spare: Thick Fat
+Relicanth: Sturdy or Rock Head | spare: Swift Swim
+Turtwig: Rock Head or Shell Armor | spare: Overgrow
+Grotle: Rock Head or Shell Armor | spare: Overgrow
+Torterra: Rock Head or Shell Armor | spare: Overgrow
+Shinx: Guts or Intimidate | spare: Rivalry
+Luxio: Guts or Intimidate | spare: Rivalry
+Luxray: Guts or Intimidate | spare: Rivalry
+Pachirisu: Prankster or Pickup | spare: Volt Absorb
+Shellos West: Sand Force or Storm Drain | spare: Sticky Hold
+Gastrodon West: Sand Force or Storm Drain | spare: Sticky Hold
+Drifloon: Flare Boost or Unburden | spare: Aftermath
+Drifblim: Flare Boost or Unburden | spare: Aftermath
+Glameow: Frisk or Own Tempo | spare: Limber
+Purugly: Thick Fat or Own Tempo | spare: Defiant
+Stunky: Frisk or Aftermath | spare: Stench
+Skuntank: Frisk or Aftermath | spare: Stench
+Bronzor: Levitate or Heatproof | spare: Heavy Metal
+Bronzong: Levitate or Heatproof | spare: Heavy Metal
+Riolu: Prankster or Inner Focus | spare: Steadfast
+Lucario: Justified or Inner Focus | spare: Steadfast
+Skorupi: Frisk or Sniper | spare: Battle Armor
+Drapion: Frisk or Sniper | spare: Battle Armor
+Finneon: Swift Swim or Storm Drain | spare: Water Veil
+Lumineon: Dazzling or Storm Drain | spare: Water Veil
+Samurott: Sharpness or Shell Armor | spare: Torrent
+Samurott Hisui: Sharpness or Shell Armor | spare: Torrent
+Patrat: Analytic or No Guard | spare: Frisk
+Watchog: Analytic or No Guard | spare: Frisk
+Lillipup: Vital Spirit or Pickup | spare: Run Away
+Herdier: Intimidate or Sand Rush | spare: Scrappy
+Stoutland: Intimidate or Sand Rush | spare: Scrappy
+Purrloin: Prankster or Unburden | spare: Limber
+Liepard: Prankster or Unburden | spare: Moxie
+Pidove: Frisk or Super Luck | spare: Rivalry
+Tranquill: Frisk or Super Luck | spare: Rivalry
+Unfezant: Frisk or Super Luck | spare: Rivalry
+Blitzle: Lightning Rod or Sap Sipper | spare: Flare Boost
+Zebstrika: Lightning Rod or Sap Sipper | spare: Flare Boost
+Roggenrola: Sturdy or Weak Armor | spare: Sand Force
+Boldore: Sturdy or Weak Armor | spare: Sand Force
+Gigalith: Sturdy or Sand Stream | spare: Sand Force
+Drilbur: Mold Breaker or Sand Force | spare: Sand Rush
+Excadrill: Mold Breaker or Sand Force | spare: Sand Rush
+Timburr: Iron Fist or Sheer Force | spare: Guts
+Gurdurr: Iron Fist or Sheer Force | spare: Guts
+Conkeldurr: Iron Fist or Sheer Force | spare: Guts
+Tympole: Water Absorb or Hydration | spare: Swift Swim
+Palpitoad: Water Absorb or Hydration | spare: Swift Swim
+Seismitoad: Water Absorb or Poison Touch | spare: Swift Swim
+Throh: Mold Breaker or Technician | spare: Guts
+Sawk: Contrary or Inner Focus | spare: Sturdy
+Sewaddle: Overcoat or Chlorophyll | spare: Swarm
+Swadloon: Overcoat or Chlorophyll | spare: Leaf Guard
+Leavanny: Sharpness or Chlorophyll | spare: Swarm
+Venipede: Speed Boost or Swarm | spare: Poison Touch
+Whirlipede: Speed Boost or Swarm | spare: Poison Touch
+Scolipede: Speed Boost or Swarm | spare: Poison Touch
+Cottonee: Prankster or Infiltrator | spare: Chlorophyll
+Whimsicott: Prankster or Infiltrator | spare: Chlorophyll
+Petilil: Chlorophyll or Own Tempo | spare: Leaf Guard
+Lilligant: Chlorophyll or Own Tempo | spare: Leaf Guard
+Lilligant Hisui: Chlorophyll or Hustle | spare: Leaf Guard
+Basculin Red Striped: Mold Breaker or Adaptability | spare: Reckless
+Basculin Blue Striped: Mold Breaker or Adaptability | spare: Rock Head
+Basculegion M: Mold Breaker or Adaptability | spare: Swift Swim
+Basculegion F: Mold Breaker or Adaptability | spare: Swift Swim
+Sandile: Intimidate or Moxie | spare: Anger Point
+Krokorok: Intimidate or Moxie | spare: Anger Point
+Krookodile: Intimidate or Moxie | spare: Anger Point
+Maractus: Grassy Surge or Chlorophyll | spare: Water Absorb
+Dwebble: Sturdy or Shell Armor | spare: Weak Armor
+Crustle: Sturdy or Shell Armor | spare: Weak Armor
+Scraggy: Moxie or Intimidate | spare: Shed Skin
+Scrafty: Moxie or Intimidate | spare: Shed Skin
+Sigilyph: Tinted Lens or Magic Guard | spare: Wonder Skin
+Tirtouga: Solid Rock or Sturdy | spare: Swift Swim
+Carracosta: Solid Rock or Sturdy | spare: Swift Swim
+Trubbish: Aftermath or Sticky Hold | spare: Stench
+Garbodor: Gooey or Weak Armor | spare: Aftermath
+Minccino: Skill Link or Technician | spare: Cute Charm
+Cinccino: Skill Link or Technician | spare: Cute Charm
+Gothita: Shadow Tag or Competitive | spare: Frisk
+Gothorita: Shadow Tag or Competitive | spare: Frisk
+Gothitelle: Shadow Tag or Competitive | spare: Frisk
+Solosis: Regenerator or Magic Guard | spare: Overcoat
+Duosion: Regenerator or Magic Guard | spare: Overcoat
+Reuniclus: Regenerator or Magic Guard | spare: Overcoat
+Vanillite: Ice Body or Slush Rush | spare: Weak Armor
+Vanillish: Ice Body or Slush Rush | spare: Weak Armor
+Vanilluxe: Ice Body or Snow Warning | spare: Weak Armor
+Deerling Spring: Serene Grace or Sap Sipper | spare: Chlorophyll
+Sawsbuck Spring: Serene Grace or Sap Sipper | spare: Chlorophyll
+Karrablast: Swarm or Shed Skin | spare: No Guard
+Escavalier: Overcoat or Shell Armor | spare: Swarm
+Frillish: Water Bubble or Damp | spare: Water Absorb
+Jellicent: Water Bubble or Damp | spare: Water Absorb
+Joltik: Swarm or Unnerve | spare: Compound Eyes
+Galvantula: Swarm or Unnerve | spare: Compound Eyes
+Klink: Clear Body or Minus | spare: Plus
+Klang: Clear Body or Minus | spare: Plus
+Elgyem: Analytic or Synchronize | spare: Telepathy
+Litwick: Shadow Tag or Flame Body | spare: Flash Fire
+Lampent: Shadow Tag or Flame Body | spare: Flash Fire
+Chandelure: Shadow Tag or Flame Body | spare: Flash Fire
+Axew: Unnerve or Mold Breaker | spare: Rivalry
+Fraxure: Unnerve or Mold Breaker | spare: Rivalry
+Haxorus: Unnerve or Mold Breaker | spare: Rivalry
+Shelmet: Overcoat or Shell Armor | spare: Hydration
+Accelgor: Sheer Force or Unburden | spare: Hydration
+Stunfisk: Static or Water Absorb | spare: Sand Veil
+Mienfoo: Reckless or Regenerator | spare: Inner Focus
+Mienshao: Reckless or Regenerator | spare: Inner Focus
+Druddigon: Mold Breaker or Sheer Force | spare: Rough Skin
+Pawniard: Defiant or Inner Focus | spare: Pressure
+Bisharp: Defiant or Inner Focus | spare: Pressure
+Kingambit: Defiant or Supreme Overlord | spare: Pressure
+Rufflet: Hustle or Sheer Force | spare: Frisk
+Braviary: Defiant or Sheer Force | spare: Frisk
+Braviary Hisui: Tinted Lens or Sheer Force | spare: Frisk
+Vullaby: Frisk or Overcoat | spare: Weak Armor
+Mandibuzz: Frisk or Overcoat | spare: Weak Armor
+Heatmor: Neuroforce or Flash Fire | spare: Gluttony
+Durant: Swarm or Hustle | spare: Truant
+Greninja: Protean or Battle Bond | spare: Torrent
+Bunnelby: Huge Power or Cheek Pouch | spare: Pickup
+Diggersby: Huge Power or Cheek Pouch | spare: Pickup
+Scatterbug Icy Snow: Shield Dust or Compound Eyes | spare: Friend Guard
+Vivillon Icy Snow: Shield Dust or Compound Eyes | spare: Friend Guard
+Litleo: Adaptability or Unnerve | spare: Rivalry
+Pyroar: Adaptability or Unnerve | spare: Rivalry
+Pancham: Iron Fist or Mold Breaker | spare: Scrappy
+Pangoro: Iron Fist or Mold Breaker | spare: Scrappy
+Espurr: Infiltrator or Own Tempo | spare: Frisk
+Inkay: Contrary or Suction Cups | spare: Infiltrator
+Malamar: Contrary or Suction Cups | spare: Infiltrator
+Binacle: Tough Claws or Sniper | spare: Infiltrator
+Barbaracle: Tough Claws or Sniper | spare: Infiltrator
+Helioptile: Dry Skin or Sand Veil | spare: Solar Power
+Heliolisk: Dry Skin or Sand Veil | spare: Solar Power
+Hawlucha: Mold Breaker or Unburden | spare: Limber
+Dedenne: Electric Surge or Pickup | spare: Cheek Pouch
+Goomy: Sap Sipper or Hydration | spare: Gooey
+Sliggoo: Sap Sipper or Hydration | spare: Gooey
+Goodra: Sap Sipper or Hydration | spare: Gooey
+Sliggoo Hisui: Sap Sipper or Overcoat | spare: Gooey
+Goodra Hisui: Sap Sipper or Overcoat | spare: Gooey
+Phantump: Natural Cure or Frisk | spare: Harvest
+Trevenant: Natural Cure or Frisk | spare: Harvest
+Pumpkaboo Average: Insomnia or Frisk | spare: Pickup
+Gourgeist Average: Flare Boost or Frisk | spare: Pickup
+Bergmite: Sturdy or Ice Body | spare: Own Tempo
+Avalugg: Sturdy or Ice Body | spare: Filter
+Avalugg Hisui: Technician or Sturdy | spare: Strong Jaw
+Noibat: Frisk or Infiltrator | spare: Telepathy
+Noivern: Frisk or Infiltrator | spare: Telepathy
+Pikipek: Frisk or Skill Link | spare: Pickup
+Trumbeak: Frisk or Skill Link | spare: Pickup
+Toucannon: Sheer Force or Skill Link | spare: Frisk
+Yungoos: Adaptability or Strong Jaw | spare: Stakeout
+Gumshoos: Adaptability or Strong Jaw | spare: Stakeout
+Crabrawler: Anger Point or Iron Fist | spare: Hyper Cutter
+Crabominable: Anger Point or Iron Fist | spare: Hyper Cutter
+Cutiefly: Swarm or Shield Dust | spare: Sweet Veil
+Ribombee: Swarm or Shield Dust | spare: Sweet Veil
+Rockruff: Frisk or Vital Spirit | spare: Steadfast
+Lycanroc Midday: Steadfast or Sand Rush | spare: Inner Focus
+Lycanroc Midnight: Frisk or Vital Spirit | spare: No Guard
+Mareanie: Regenerator or Limber | spare: Merciless
+Toxapex: Regenerator or Limber | spare: Merciless
+Mudbray: Own Tempo or Stamina | spare: Inner Focus
+Morelull: Effect Spore or Illuminate | spare: Rain Dish
+Shiinotic: Effect Spore or Illuminate | spare: Rain Dish
+Bounsweet: Sweet Veil or Oblivious | spare: Leaf Guard
+Steenee: Sweet Veil or Oblivious | spare: Leaf Guard
+Turtonator: Dauntless Shield or Magma Armor | spare: Shell Armor
+Togedemaru: Sturdy or Motor Drive | spare: Iron Barbs
+Bruxish: Dazzling or Strong Jaw | spare: Wonder Skin
+Drampa: Neuroforce or Sap Sipper | spare: Berserk
+Jangmo O: Bulletproof or Soundproof | spare: Overcoat
+Hakamo O: Bulletproof or Soundproof | spare: Overcoat
+Kommo O: Bulletproof or Soundproof | spare: Overcoat
+Blipbug: Swarm or Compound Eyes | spare: Telepathy
+Dottler: Swarm or Compound Eyes | spare: Telepathy
+Orbeetle: Swarm or Frisk | spare: Telepathy
+Nickit: Stakeout or Unburden | spare: Run Away
+Thievul: Stakeout or Unburden | spare: Run Away
+Gossifleur: Effect Spore or Regenerator | spare: Cotton Down
+Eldegoss: Effect Spore or Regenerator | spare: Cotton Down
+Wooloo: Bulletproof or Run Away | spare: Fluffy
+Dubwool: Bulletproof or Steadfast | spare: Fluffy
+Chewtle: Strong Jaw or Shell Armor | spare: Swift Swim
+Drednaw: Strong Jaw or Shell Armor | spare: Swift Swim
+Rolycoly: Flash Fire or Heatproof | spare: Steam Engine
+Carkol: Flash Fire or Flame Body | spare: Steam Engine
+Coalossal: Flash Fire or Flame Body | spare: Steam Engine
+Applin: Bulletproof or Gluttony | spare: Ripen
+Flapple: Hustle or Gluttony | spare: Ripen
+Appletun: Thick Fat or Gluttony | spare: Ripen
+Silicobra: Sand Spit or Shed Skin | spare: Sand Veil
+Sandaconda: Sand Spit or Shed Skin | spare: Sand Veil
+Toxtricity Amped: Technician or Plus | spare: Punk Rock
+Toxtricity Low Key: Technician or Minus | spare: Punk Rock
+Sizzlipede: Flash Fire or White Smoke | spare: Flame Body
+Centiskorch: Flash Fire or White Smoke | spare: Flame Body
+Impidimp: Prankster or Frisk | spare: Infiltrator
+Morgrem: Prankster or Frisk | spare: Infiltrator
+Grimmsnarl: Prankster or Frisk | spare: Infiltrator
+Indeedee M: Psychic Surge or Synchronize | spare: Inner Focus
+Indeedee F: Psychic Surge or Synchronize | spare: Own Tempo
+Dracozolt: Volt Absorb or Hustle | spare: Sand Rush
+Arctozolt: Volt Absorb or Static | spare: Slush Rush
+Dracovish: Water Absorb or Strong Jaw | spare: Sand Rush
+Arctovish: Water Absorb or Ice Body | spare: Slush Rush
+Archaludon: Sturdy or Stamina | spare: Rock Head
+Dreepy: Clear Body or Infiltrator | spare: Run Away
+Drakloak: Clear Body or Infiltrator | spare: Stalwart
+Dragapult: Clear Body or Infiltrator | spare: Stalwart
+Lechonk: Thick Fat or Gluttony | spare: Aroma Veil
+Oinkologne M: Thick Fat or Gluttony | spare: Lingering Aroma
+Oinkologne F: Thick Fat or Gluttony | spare: Aroma Veil
+Pawmi: Iron Fist or Natural Cure | spare: Static
+Pawmo: Volt Absorb or Natural Cure | spare: Iron Fist
+Pawmot: Volt Absorb or Natural Cure | spare: Iron Fist
+Tandemaus: Own Tempo or Pickup | spare: Run Away
+Maushold Four: Technician or Cheek Pouch | spare: Friend Guard
+Squawkabilly White: Sheer Force or Hustle | spare: Intimidate
+Nacli: Sturdy or Purifying Salt | spare: Clear Body
+Naclstack: Sturdy or Purifying Salt | spare: Clear Body
+Garganacl: Sturdy or Purifying Salt | spare: Clear Body
+Charcadet: Flash Fire or Weak Armor | spare: Flame Body
+Armarouge: Mega Launcher or Weak Armor | spare: Flash Fire
+Ceruledge: Sharpness or Weak Armor | spare: Flash Fire
+Tadbulb: Own Tempo or Static | spare: Damp
+Bellibolt: Electromorphosis or Static | spare: Damp
+Wattrel: Competitive or Volt Absorb | spare: Static
+Kilowattrel: Competitive or Volt Absorb | spare: Static
+Maschiff: Intimidate or Run Away | spare: Stakeout
+Mabosstiff: Intimidate or Defiant | spare: Stakeout
+Shroodle: Prankster or Poison Touch | spare: Unburden
+Grafaiai: Prankster or Poison Touch | spare: Unburden
+Klawf: Regenerator or Shell Armor | spare: Anger Shell
+Wiglett: Gooey or Arena Trap | spare: Sand Veil
+Wugtrio: Gooey or Arena Trap | spare: Sand Veil
+Cetoddle: Sheer Force or Slush Rush | spare: Thick Fat
+Cetitan: Sheer Force or Slush Rush | spare: Thick Fat
+Dondozo: Unaware or Oblivious | spare: Water Veil

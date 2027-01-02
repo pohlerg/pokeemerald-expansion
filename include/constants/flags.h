@@ -60,14 +60,14 @@
 #define FLAG_RECEIVED_ROUTE_103_MAZE_RARE_CANDY    0x26
 #define FLAG_BEAT_ROUTE_110_AQUA_ADMIN    0x27 // Raises the level cap, removes Shelly and her Grunts
 #define FLAG_UNUSED_0x028    0x28 // Unused Flag
-#define FLAG_CLEARED_VERDANTURF    0x29 // Tabitha is beaten. Removes Team Magma from Verdanturf and from Petalburg Woods
+#define FLAG_CLEARED_VERDANTURF    0x29 // Rydel is rescued. Removes Team Magma from Verdanturf and from Petalburg Woods
 #define FLAG_ITEM_ROUTE_103_EVIOLITE    0x2A
 #define FLAG_ITEM_ROUTE_102_TM_EARTHQUAKE 0x2B
 #define FLAG_RYDEL_TAKEN_TO_VERDANTURF 0x2C
 #define FLAG_RESCUED_RYDEL       0x2D
-#define FLAG_UNUSED_0x02E    0x2E // Unused Flag
-#define FLAG_UNUSED_0x02F    0x2F // Unused Flag
-#define FLAG_UNUSED_0x030    0x30 // Unused Flag
+#define FLAG_RECEIVED_ROUTE_115_WADE_REWARD    0x2E // TM Water Pulse and 3 Heart Scales
+#define FLAG_ITEM_ROUTE_115_RARE_CANDY    0x2F // Guarded by Wade
+#define FLAG_RECEIVED_ROUTE_104_SHELL_BELL    0x30
 #define FLAG_UNUSED_0x031    0x31 // Unused Flag
 #define FLAG_UNUSED_0x032    0x32 // Unused Flag
 #define FLAG_UNUSED_0x033    0x33 // Unused Flag

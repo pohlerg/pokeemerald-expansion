@@ -58,7 +58,7 @@ Route123_BerryMastersHouse_EventScript_GavePhrase::
 
 Route123_BerryMastersHouse_EventScript_GiveNormalBerry::
 	msgbox Route123_BerryMastersHouse_Text_GoodSayingTakeThis, MSGBOX_DEFAULT
-	giverandomberry BERRY_ID_CHERI, BERRY_ID_SITRUS
+	giverandomberry BERRY_ID_CHERI, BERRY_ID_PERSIM
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	goto Route123_BerryMastersHouse_EventScript_GaveBerry
 	release

@@ -22,9 +22,8 @@ WHERE THE NUMBERS COME FROM
 
 TYPES, ABILITIES, STATS
 - Every Pokemon has a 50/50 chance of Ability 1 or Ability 2. Ability 1 is its stronger normal one,
-  Ability 2 its hidden one. The Hidden Ability column is not used in the wild, so you can leave it empty.
-- Every Pokemon has a 50/50 chance of Ability 1 or Ability 2. Ability 1 is its stronger normal one,
-  Ability 2 its hidden one. The Hidden Ability column is not used in the wild, so you can leave it empty.
+  Ability 2 its hidden one. The Hidden Ability column holds the third Radical Red Ability, if it has one:
+  wild Pokemon never have it, but trainers can use it. spare_abilities.txt lists them all.
 - Leave Type 2, Ability 2 or Hidden Ability empty if there is none.
 - Stats go from 1 to 255.
 

@@ -2607,4 +2607,8 @@ static const struct SpriteFrameImage sPicTable_Gold[] = {
 static const struct SpriteFrameImage sPicTable_Policeman[] = {
     overworld_ascending_frames(gObjectEventPic_Policeman, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_WorkerM[] = {
+    overworld_ascending_frames(gObjectEventPic_WorkerM, 2, 4),
+};
 #endif // !IS_FRLG

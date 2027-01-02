@@ -10,6 +10,7 @@ Route115_OnLoad:
 	end
 
 Route115_OnTransition:
+	call_if_set FLAG_RECEIVED_ROUTE_115_WADE_REWARD, Route115_EventScript_MoveWadeAside
 	call_if_eq VAR_SHOULD_END_ABNORMAL_WEATHER, 1, AbnormalWeather_EventScript_HideMapNamePopup
 	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_115_WEST, AbnormalWeather_StartGroudonWeather
 	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_115_EAST, AbnormalWeather_StartGroudonWeather
@@ -143,3 +144,86 @@ Route115_Text_MeteorFallsSign:
 	.string "METEOR FALLS\n"
 	.string "FALLARBOR TOWN THROUGH HERE$"
 
+
+@ Wade blocks the narrow strip of sand that leads to the Rare Candy until he is beaten. He is optional
+Route115_EventScript_MoveWadeAside::
+	setobjectxyperm LOCALID_ROUTE115_WADE, 6, 63
+	setobjectmovementtype LOCALID_ROUTE115_WADE, MOVEMENT_TYPE_FACE_LEFT
+	return
+
+Route115_EventScript_Wade::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_ROUTE_115_WADE_REWARD, Route115_EventScript_WadeAfter
+	goto_if_defeated TRAINER_WADE, Route115_EventScript_WadeReward
+	msgbox Route115_Text_WadeAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route115_EventScript_WadeDeclined
+	special HasEnoughMonsForDoubleBattle
+	goto_if_ne VAR_RESULT, PLAYER_HAS_TWO_USABLE_MONS, Route115_EventScript_WadeNeedTwoMons
+	closemessage
+	playbgm MUS_ENCOUNTER_HIKER, FALSE
+	trainerbattle_no_intro TRAINER_WADE, Route115_Text_WadeDefeat
+Route115_EventScript_WadeReward::
+	msgbox Route115_Text_WadeReward, MSGBOX_DEFAULT
+	giveitem ITEM_TM_WATER_PULSE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_HEART_SCALE, 3
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_ROUTE_115_WADE_REWARD
+	msgbox Route115_Text_WadeLeaves, MSGBOX_DEFAULT
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	setobjectxy LOCALID_ROUTE115_WADE, 6, 63
+	call Route115_EventScript_MoveWadeAside
+	turnobject LOCALID_ROUTE115_WADE, DIR_WEST
+	playse SE_EXIT
+	delay 30
+	fadescreenswapbuffers FADE_FROM_BLACK
+	release
+	end
+
+Route115_EventScript_WadeAfter::
+	msgbox Route115_Text_WadeAfter, MSGBOX_DEFAULT
+	release
+	end
+
+Route115_EventScript_WadeNeedTwoMons::
+	msgbox Route115_Text_WadeNeedTwoMons, MSGBOX_DEFAULT
+	release
+	end
+
+Route115_EventScript_WadeDeclined::
+	msgbox Route115_Text_WadeDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+Route115_Text_WadeAsk:
+	.string "Shh! You'll scare them away!\p"
+	.string "This is the best fishing spot on the\n"
+	.string "whole beach. I'm not moving.\p"
+	.string "Unless you can beat what I caught,\n"
+	.string "two at a time?$"
+
+Route115_Text_WadeNeedTwoMons:
+	.string "I fish with two rods at once.\n"
+	.string "Come back with two POKéMON.$"
+
+Route115_Text_WadeDeclined:
+	.string "Good. Tiptoe away, please.$"
+
+Route115_Text_WadeDefeat:
+	.string "The big one got away!$"
+
+Route115_Text_WadeReward:
+	.string "All that noise! There isn't a single\n"
+	.string "fish left here.\p"
+	.string "You earned it. Take some of the\n"
+	.string "things I pulled out of the water.$"
+
+Route115_Text_WadeLeaves:
+	.string "I'm off to find a quieter spot.\n"
+	.string "You can have this one.$"
+
+Route115_Text_WadeAfter:
+	.string "Little fish get eaten by big fish.\n"
+	.string "And then you came along!$"

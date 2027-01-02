@@ -203,7 +203,7 @@ HOW TO EDIT
    Wingull | Lv 13 | - | - | - | default
    Treecko | Lv 15 | - | - | - | default
 
->> Fisherman Ivan  [TRAINER_IVAN]
+>> Fisherman Ivan  [TRAINER_IVAN]  (removed from the game)
    Magikarp | Lv 5 | - | - | - | default
    Magikarp | Lv 6 | - | - | - | default
    Magikarp | Lv 7 | - | - | - | default
@@ -242,13 +242,13 @@ HOW TO EDIT
    Onix | Lv 17 | Passho Berry | Sturdy | Impish | Stealth Rock, Dragon Tail, Rock Tomb, Bulldoze
 
 >> Leader Roxanne  [TRAINER_ROXANNE_1] (boss)
-   (idea: a lesson about fossils, Lileep soaks up Water moves)
-   Lileep | Lv 17 | Hard Stone | Storm Drain | Modest | Mega Drain, Ancient Power, Acid, Confuse Ray
-   Omanyte | Lv 17 | Rindo Berry | Shell Armor | Modest | Water Pulse, Ancient Power, Bite, Icy Wind
-   Anorith | Lv 17 | Oran Berry | Swift Swim | Jolly | Fury Cutter, Rock Tomb, Aqua Jet, Metal Claw
-   Tyrunt | Lv 18 | Yache Berry | Strong Jaw | Adamant | Bite, Rock Tomb, Bulldoze, Dragon Tail
-   Cranidos | Lv 18 | Chople Berry | Mold Breaker | Jolly | Rock Tomb, Zen Headbutt, Take Down, Pursuit
-   Nosepass | Lv 19 | Sitrus Berry | Sturdy | Relaxed | Rock Tomb, Discharge, Bulldoze, Thunder Wave
+   (idea: survivors of the sandstorm, led by the ancient Cradily)
+   Lairon | Lv 17 | Sitrus Berry | Sturdy | Impish | Stealth Rock, Rock Tomb, Bulldoze, Iron Head
+   Quagsire | Lv 17 | Rindo Berry | Water Absorb | Adamant | Ice Punch, Earthquake, Waterfall, Yawn
+   Growlithe Hisui | Lv 18 | Focus Sash | Intimidate | Adamant | Extreme Speed, Rock Slide, Fire Fang, Thunder Fang
+   Archen | Lv 18 | Muscle Band | Tough Claws | Jolly | Wing Attack, Rock Slide, Knock Off, Hone Claws
+   Gabite | Lv 18 | Eviolite | Rough Skin | Adamant | Bulldoze, Fire Fang, Iron Head, Dual Chop
+   Cradily | Lv 19 | Leftovers | Storm Drain | Calm | Giga Drain, Ancient Power, Leech Seed, Protect
 
 
 ########## Rusturf Tunnel (from Verdanturf, both cannot be avoided) ##########
@@ -276,6 +276,18 @@ HOW TO EDIT
    Shroomish | Lv 16 | Toxic Orb | Poison Heal | Bold | Mega Drain, Force Palm, Leech Seed, Protect
    Skwovet | Lv 16 | Sitrus Berry | Cheek Pouch | Adamant | Vise Grip, Bite, Bullet Seed, Stuff Cheeks
    Phanpy | Lv 17 | Rindo Berry | Pickup | Adamant | Bulldoze, Ice Shard, Rock Tomb, Trailblaze
+
+
+########## Route 115 beach (optional, gives 3 Heart Scales and TM Water Pulse, blocks a Rare Candy) ##########
+
+>> Fisherman Wade  [TRAINER_WADE] (double battle, the first two lead)
+   (idea: the poisoned pond: what was left alive in it)
+   Qwilfish | Lv 17 | Rocky Helmet | Toxic Debris | Impish | Toxic Spikes, Toxic, Liquidation, Poison Tail
+   Marshtomp | Lv 17 | Rindo Berry | Torrent | Adamant | Stomping Tantrum, Ice Punch, Liquidation, Rock Slide
+   Mareanie | Lv 16 | Black Sludge | Regenerator | Bold | Baneful Bunker, Toxic, Venoshock, Recover
+   Lombre | Lv 16 | Eviolite | Swift Swim | Modest | Giga Drain, Scald, Leech Seed, Fake Out
+   Masquerain | Lv 17 | Wise Glasses | Intimidate | Timid | Scald, Silver Wind, Quiver Dance, Air Cutter
+   Bibarel | Lv 17 | Sitrus Berry | Simple | Adamant | Curse, Aqua Jet, Body Slam, Yawn
 
 
 ########## Route 106 ##########
@@ -741,7 +753,8 @@ Nico and Skye fight together at the end and give TM Icy Wind and a Rare Candy.
    Shroomish | Lv 16 | Toxic Orb | Poison Heal | Bold | Mega Drain, Force Palm, Leech Seed, Stun Spore
    Croagunk | Lv 17 | Sitrus Berry | Dry Skin | Adamant | Fake Out, Force Palm, Poison Tail, Feint Attack
 
->> Magma Admin Tabitha  [TRAINER_TABITHA_VERDANTURF] (boss)
+>> Magma Admin Tabitha  [TRAINER_TABITHA_VERDANTURF]
+   (NOT IN THE GAME at the moment, the team is kept for later)
    (idea: a digging crew: drill, truck, fire, explosives and the foreman)
    Drilbur | Lv 17 | Rindo Berry | Mold Breaker | Jolly | Bulldoze, Metal Claw, Rapid Spin, Rock Tomb
    Rhyhorn | Lv 17 | Passho Berry | Rock Head | Adamant | Smack Down, Stomp, Bulldoze, Scary Face

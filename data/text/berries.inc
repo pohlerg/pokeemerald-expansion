@@ -11,12 +11,11 @@ Route104_Text_PlantBerriesInSoilTakeThis:
 	.string "Here, I'll share this with you.$"
 
 Route104_Text_TrainersOftenMakeMonHoldBerries:
-	.string "The way you look, you must be a\n"
-	.string "TRAINER, no?\p"
-	.string "TRAINERS often make POKéMON hold\n"
-	.string "BERRIES.\p"
-	.string "It's up to you whether to grow BERRIES\n"
-	.string "or use them.$"
+	.string "A POKéMON holding that SHELL BELL\n"
+	.string "recovers a little HP every time it\l"
+	.string "lands a hit.\p"
+	.string "Its chime always reminds me of\n"
+	.string "the sea.$"
 
 Route111_Text_WateredPlantsEveryDayTakeBerry:
 	.string "I watered the plants every day.\n"
@@ -56,13 +55,11 @@ Route120_Text_BerriesExpressionOfLoveIsntIt:
 
 Route120_Text_YesYouUnderstand:
 	.string "Yes, yes.\n"
-	.string "You understand what I mean.\p"
-	.string "You should take this.$"
+	.string "You understand what I mean.$"
 
 Route120_Text_MakeYourOwnImpressions:
 	.string "Oh… But it is important to make your\n"
-	.string "own impressions, I guess…\p"
-	.string "You can have this.$"
+	.string "own impressions, I guess…$"
 
 Route120_Text_BerryIsRareRaiseItWithCare:
 	.string "I think that BERRY is rare.\n"

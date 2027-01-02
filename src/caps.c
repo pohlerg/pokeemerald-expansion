@@ -54,11 +54,11 @@ u32 GetWildLevelCap(void)
     return levelCap - WILD_LEVELS_BELOW_CAP;
 }
 
-// Rare Candies are limited, so they can take a Pokémon one level past the cap. The Infinite Candy can't.
+// Rare Candies ignore the cap. The Infinite Candy and EXP Candies stop at it.
 u32 GetCandyLevelCap(u32 item, u32 levelCap)
 {
-    if (item == ITEM_RARE_CANDY && levelCap < MAX_LEVEL)
-        return levelCap + 1;
+    if (item == ITEM_RARE_CANDY)
+        return MAX_LEVEL;
     return levelCap;
 }
 

@@ -344,6 +344,7 @@ static void DebugAction_FlagsVars_BagUseOnOff(u8 taskId);
 static void DebugAction_FlagsVars_CatchingOnOff(u8 taskId);
 static void DebugAction_FlagsVars_RunningShoes(u8 taskId);
 
+static void DebugAction_Give_RareCandies(u8 taskId);
 static void DebugAction_Give_MaxMoney(u8 taskId);
 static void DebugAction_Give_MaxCoins(u8 taskId);
 static void DebugAction_Give_MaxBattlePoints(u8 taskId);
@@ -663,6 +664,7 @@ static const struct DebugMenuOption sDebugMenu_Actions_Party[] =
 
 static const struct DebugMenuOption sDebugMenu_Actions_Give[] =
 {
+    { COMPOUND_STRING("999 Rare Candies"),  DebugAction_Give_RareCandies },
     { COMPOUND_STRING("Give item XYZ…"),    DebugAction_Selection_Init, &sGiveItemSelection },
     { COMPOUND_STRING("Pokémon (Basic)"),   DebugAction_Selection_Init, &sSimplePokemonSelection },
     { COMPOUND_STRING("Pokémon (Complex)"), DebugAction_Selection_Init, &sComplexPokemonSelection },
@@ -3577,6 +3579,17 @@ static const struct DebugSelection sGiveDecorationSelection = {
     .steps = {&sDecorationSelectionStep},
     .maxSteps = 1,
 };
+
+// Fills the Bag up to 999 Rare Candies, for playtesting
+static void DebugAction_Give_RareCandies(u8 taskId)
+{
+    u32 owned = CountTotalItemQuantityInBag(ITEM_RARE_CANDY);
+
+    if (owned >= MAX_BAG_ITEM_CAPACITY || AddBagItem(ITEM_RARE_CANDY, MAX_BAG_ITEM_CAPACITY - owned))
+        PlaySE(SE_USE_ITEM);
+    else
+        PlaySE(SE_FAILURE);
+}
 
 static void DebugAction_Give_MaxMoney(u8 taskId)
 {

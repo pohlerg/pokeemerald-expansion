@@ -68,7 +68,7 @@ MOVE_SUBMISSION,Submission,Fighting,Physical,80,20
 MOVE_LOW_KICK,Low Kick,Fighting,Physical,1,20
 MOVE_COUNTER,Counter,Fighting,Physical,1,20
 MOVE_SEISMIC_TOSS,Seismic Toss,Fighting,Physical,1,20
-MOVE_STRENGTH,Strength,Normal,Physical,80,15
+MOVE_STRENGTH,Strength,Rock,Physical,70,15
 MOVE_ABSORB,Absorb,Grass,Special,25,25
 MOVE_MEGA_DRAIN,Mega Drain,Grass,Special,60,15
 MOVE_LEECH_SEED,Leech Seed,Grass,Status,0,10

@@ -33,38 +33,29 @@ VerdanturfTown_EventScript_RescueRydel::
 	trainerbattle_no_intro TRAINER_GRUNT_VERDANTURF_2, VerdanturfTown_Text_HostageGrunt2Defeat
 	msgbox VerdanturfTown_Text_BackToBackAfter, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_VERDANTURF_HOSTAGE_GRUNT_1
 	removeobject LOCALID_VERDANTURF_HOSTAGE_GRUNT_2
+	call VerdanturfTown_EventScript_MagmaLeaves
 	playse SE_EXIT
 	delay 30
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	savebgm MUS_DUMMY
 	fadedefaultbgm
 	applymovement LOCALID_VERDANTURF_RYDEL, Common_Movement_FacePlayer
 	waitmovement 0
+	call_if_unset FLAG_RECEIVED_HM_ROCK_SMASH, VerdanturfTown_EventScript_FindRockSmash
 	msgbox VerdanturfTown_Text_RydelThanks, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_VERDANTURF_RYDEL
 	setflag FLAG_RESCUED_RYDEL
 	setvar VAR_TEMP_1, 1
 	playse SE_EXIT
 	delay 30
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	releaseall
 	end
-
-VerdanturfTown_EventScript_TabithaRydelFirst::
-	msgbox VerdanturfTown_Text_TabithaRydelFirst, MSGBOX_DEFAULT
-	closemessage
-	releaseall
-	end
-
-VerdanturfTown_Text_TabithaRydelFirst:
-	.string "Tabitha: You want to fight me? Beat\n"
-	.string "the two in the town square first.\p"
-	.string "They're guarding our bike expert.$"
 
 VerdanturfTown_Text_RydelSeesPlayer:
 	.string "Rydel: You came all the way from\n"
@@ -87,8 +78,9 @@ VerdanturfTown_Text_HostageGrunt2Defeat:
 	.string "How are you still standing?!$"
 
 VerdanturfTown_Text_BackToBackAfter:
-	.string "GRUNT: Fine, keep your bikes! You'll\n"
-	.string "never get past Tabitha anyway!$"
+	.string "GRUNT: Fine, keep your bikes! And\n"
+	.string "keep your little town, too!\p"
+	.string "Everyone, we're pulling out!$"
 
 VerdanturfTown_Text_RydelThanks:
 	.string "Rydel: You saved me! I can't thank you\n"
@@ -236,48 +228,45 @@ VerdanturfTown_EventScript_MagmaGrunt3::
 	msgbox VerdanturfTown_Text_MagmaGrunt3, MSGBOX_NPC
 	end
 
-@ Admin Tabitha and a grunt stand in the only gap in front of Rusturf Tunnel
-VerdanturfTown_EventScript_Tabitha::
+@ Two grunts close the only gap in front of Rusturf Tunnel until Rydel is rescued
+VerdanturfTown_EventScript_TunnelGuard::
 	lockall
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	applymovement VAR_LAST_TALKED, Common_Movement_FacePlayer
 	waitmovement 0
-	goto_if_unset FLAG_RESCUED_RYDEL, VerdanturfTown_EventScript_TabithaRydelFirst
-	playbgm MUS_ENCOUNTER_MAGMA, FALSE
-	msgbox VerdanturfTown_Text_TabithaIntro, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, VerdanturfTown_EventScript_TabithaDeclined
-	msgbox VerdanturfTown_Text_TabithaBattle, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_TABITHA_VERDANTURF, VerdanturfTown_Text_TabithaDefeat
-	msgbox VerdanturfTown_Text_TabithaAfter, MSGBOX_DEFAULT
+	goto_if_set FLAG_RESCUED_RYDEL, VerdanturfTown_EventScript_TunnelGuardsLeave
+	msgbox VerdanturfTown_Text_TunnelGuard, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_BLACK
-	setflag FLAG_CLEARED_VERDANTURF
-	removeobject LOCALID_VERDANTURF_TABITHA
-	removeobject LOCALID_VERDANTURF_GRUNT_1
-	removeobject LOCALID_VERDANTURF_GRUNT_2
-	removeobject LOCALID_VERDANTURF_GRUNT_3
-	setflag FLAG_HIDE_ROUTE_116_WANDAS_BOYFRIEND
-	clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDAS_BOYFRIEND
-	clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDA
+	releaseall
+	end
+
+@ For saves in which Rydel was rescued while Tabitha still had to be beaten
+VerdanturfTown_EventScript_TunnelGuardsLeave::
+	msgbox VerdanturfTown_Text_TunnelGuardsLeave, MSGBOX_DEFAULT
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	call VerdanturfTown_EventScript_MagmaLeaves
 	playse SE_EXIT
 	delay 30
-	fadescreen FADE_FROM_BLACK
-	savebgm MUS_DUMMY
-	fadedefaultbgm
+	fadescreenswapbuffers FADE_FROM_BLACK
 	call_if_unset FLAG_RECEIVED_HM_ROCK_SMASH, VerdanturfTown_EventScript_FindRockSmash
 	closemessage
 	releaseall
 	end
 
-VerdanturfTown_EventScript_TabithaDeclined::
-	msgbox VerdanturfTown_Text_TabithaDeclined, MSGBOX_DEFAULT
-	closemessage
-	savebgm MUS_DUMMY
-	fadedefaultbgm
-	releaseall
-	end
+@ The screen must be black
+VerdanturfTown_EventScript_MagmaLeaves::
+	setflag FLAG_CLEARED_VERDANTURF
+	removeobject LOCALID_VERDANTURF_TUNNEL_GUARD_1
+	removeobject LOCALID_VERDANTURF_TUNNEL_GUARD_2
+	removeobject LOCALID_VERDANTURF_GRUNT_2
+	removeobject LOCALID_VERDANTURF_GRUNT_3
+	setflag FLAG_HIDE_ROUTE_116_WANDAS_BOYFRIEND
+	clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDAS_BOYFRIEND
+	clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDA
+	return
 
 VerdanturfTown_EventScript_FindRockSmash::
-	msgbox VerdanturfTown_Text_TabithaDroppedHM, MSGBOX_DEFAULT
+	msgbox VerdanturfTown_Text_MagmaDroppedHM, MSGBOX_DEFAULT
 	giveitem ITEM_HM_ROCK_SMASH
 	setflag FLAG_RECEIVED_HM_ROCK_SMASH
 	setflag FLAG_HIDE_ROUTE_111_ROCK_SMASH_TIP_GUY
@@ -296,40 +285,24 @@ VerdanturfTown_Text_BoyScared:
 	.string "the way through to RUSTBORO!$"
 
 VerdanturfTown_Text_MagmaGrunt2:
-	.string "Tabitha only fights TRAINERS worth\n"
-	.string "his time. That's not you, kid.$"
+	.string "That tunnel leads to DEVON's\n"
+	.string "machines. With those, no city can\l"
+	.string "stop us!$"
 
 VerdanturfTown_Text_MagmaGrunt3:
 	.string "TEAM AQUA is after MAUVILLE. So we\n"
 	.string "grabbed the town next door first!$"
 
-VerdanturfTown_Text_TabithaIntro:
-	.string "Tabitha: So you're the one who beat\n"
-	.string "Wattson. Hehehe!\p"
-	.string "AQUA wants MAUVILLE from the sea.\n"
-	.string "We will take it from the land.\p"
-	.string "This tunnel leads straight to\n"
-	.string "RUSTBORO and DEVON's machines.\p"
-	.string "With those, no city can stop us.\n"
-	.string "Do you still want to pass?$"
+VerdanturfTown_Text_TunnelGuard:
+	.string "GRUNT: The tunnel is closed! You'd\n"
+	.string "have to beat the two in the town\l"
+	.string "square to get through here.\p"
+	.string "They're guarding our bike expert.$"
 
-VerdanturfTown_Text_TabithaDeclined:
-	.string "Tabitha: Smart. Go and heal your\n"
-	.string "POKéMON. We'll keep digging.$"
+VerdanturfTown_Text_TunnelGuardsLeave:
+	.string "GRUNT: You beat those two? I'm not\n"
+	.string "fighting you! We're pulling out!$"
 
-VerdanturfTown_Text_TabithaBattle:
-	.string "Tabitha: Then my digging crew will\n"
-	.string "bury you right here!$"
-
-VerdanturfTown_Text_TabithaDefeat:
-	.string "Hehe… My crew hit solid rock.$"
-
-VerdanturfTown_Text_TabithaAfter:
-	.string "Tabitha: Keep your little town.\n"
-	.string "We're pulling out!\p"
-	.string "The rest of our crew is still in the\n"
-	.string "tunnel. Good luck with them!$"
-
-VerdanturfTown_Text_TabithaDroppedHM:
+VerdanturfTown_Text_MagmaDroppedHM:
 	.string "TEAM MAGMA left something behind.\n"
 	.string "It can break the rocks in the tunnel!$"

@@ -4888,59 +4888,59 @@ Music: Female
 Double Battle: No
 AI: Run And Bun Trainer
 
-Lileep @ Hard Stone
+Lairon @ Sitrus Berry
 Level: 17
-Ability: Storm Drain
-Modest Nature
-- Mega Drain
-- Ancient Power
-- Acid
-- Confuse Ray
-
-Omanyte @ Rindo Berry
-Level: 17
-Ability: Shell Armor
-Modest Nature
-- Water Pulse
-- Ancient Power
-- Bite
-- Icy Wind
-
-Anorith @ Oran Berry
-Level: 17
-Ability: Swift Swim
-Jolly Nature
-- Fury Cutter
-- Rock Tomb
-- Aqua Jet
-- Metal Claw
-
-Tyrunt @ Yache Berry
-Level: 18
-Ability: Strong Jaw
-Adamant Nature
-- Bite
-- Rock Tomb
-- Bulldoze
-- Dragon Tail
-
-Cranidos @ Chople Berry
-Level: 18
-Ability: Mold Breaker
-Jolly Nature
-- Rock Tomb
-- Zen Headbutt
-- Take Down
-- Pursuit
-
-Nosepass @ Sitrus Berry
-Level: 19
 Ability: Sturdy
-Relaxed Nature
+Impish Nature
+- Stealth Rock
 - Rock Tomb
-- Discharge
 - Bulldoze
-- Thunder Wave
+- Iron Head
+
+Quagsire @ Rindo Berry
+Level: 17
+Ability: Water Absorb
+Adamant Nature
+- Ice Punch
+- Earthquake
+- Waterfall
+- Yawn
+
+Growlithe Hisui @ Focus Sash
+Level: 18
+Ability: Intimidate
+Adamant Nature
+- Extreme Speed
+- Rock Slide
+- Fire Fang
+- Thunder Fang
+
+Archen @ Muscle Band
+Level: 18
+Ability: Tough Claws
+Jolly Nature
+- Wing Attack
+- Rock Slide
+- Knock Off
+- Hone Claws
+
+Gabite @ Eviolite
+Level: 18
+Ability: Rough Skin
+Adamant Nature
+- Bulldoze
+- Fire Fang
+- Iron Head
+- Dual Chop
+
+Cradily @ Leftovers
+Level: 19
+Ability: Storm Drain
+Calm Nature
+- Giga Drain
+- Ancient Power
+- Leech Seed
+- Protect
 
 === TRAINER_BRAWLY_1 ===
 Name: Brawly
@@ -6733,12 +6733,62 @@ Class: Fisherman
 Pic: Fisherman
 Gender: Male
 Music: Hiker
-Double Battle: No
-AI: Check Bad Move
+Double Battle: Yes
+AI: Run And Bun Trainer
 
-Tentacool
+Qwilfish @ Rocky Helmet
+Level: 17
+Ability: Toxic Debris
+Impish Nature
+- Toxic Spikes
+- Toxic
+- Liquidation
+- Poison Tail
+
+Marshtomp @ Rindo Berry
+Level: 17
+Ability: Torrent
+Adamant Nature
+- Stomping Tantrum
+- Ice Punch
+- Liquidation
+- Rock Slide
+
+Mareanie @ Black Sludge
 Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: Regenerator
+Bold Nature
+- Baneful Bunker
+- Toxic
+- Venoshock
+- Recover
+
+Lombre @ Eviolite
+Level: 16
+Ability: Swift Swim
+Modest Nature
+- Giga Drain
+- Scald
+- Leech Seed
+- Fake Out
+
+Masquerain @ Wise Glasses
+Level: 17
+Ability: Intimidate
+Timid Nature
+- Scald
+- Silver Wind
+- Quiver Dance
+- Air Cutter
+
+Bibarel @ Sitrus Berry
+Level: 17
+Ability: Simple
+Adamant Nature
+- Curse
+- Aqua Jet
+- Body Slam
+- Yawn
 
 === TRAINER_CARTER ===
 Name: Carter

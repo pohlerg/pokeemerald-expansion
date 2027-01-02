@@ -527,12 +527,12 @@ RusturfTunnel_Text_MikePostBattle:
 
 @ Now that the tunnel is open before the Devon Goods are stolen, the player can reach the grunt from behind
 RusturfTunnel_EventScript_GruntBeatenFromEast::
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_RUSTURF_TUNNEL_GRUNT
 	removeobject LOCALID_RUSTURF_TUNNEL_PEEKO
 	playse SE_EXIT
 	delay 30
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	msgbox RusturfTunnel_Text_PeekoFlewHome, MSGBOX_DEFAULT
 	closemessage
 	savebgm MUS_DUMMY
@@ -554,7 +554,7 @@ RusturfTunnel_Text_PeekoFlewHome:
 	.string "Peeko flew back to Mr. Briney!$"
 
 RusturfTunnel_Text_DiggerIntro:
-	.string "Tabitha lost? I don't care! This\n"
+	.string "We lost the town? I don't care! This\n"
 	.string "digging crew never stops!$"
 
 RusturfTunnel_Text_DiggerDefeat:

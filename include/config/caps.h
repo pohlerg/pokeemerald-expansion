@@ -20,7 +20,7 @@
 #endif
 #define B_LEVEL_CAP_VARIABLE            0 // event variable used to derive level cap if B_LEVEL_CAP_TYPE is set to LEVEL_CAP_VARIABLE
 
-#define B_RARE_CANDY_CAP                TRUE  // If set to true, candies can't be used to go over the level cap, except Rare Candy, which can go 1 level over (see GetCandyLevelCap)
+#define B_RARE_CANDY_CAP                TRUE  // If set to true, candies can't be used to go over the level cap, except Rare Candy, which ignores it (see GetCandyLevelCap)
 #define WILD_LEVELS_BELOW_CAP           4     // Wild Pokémon are always at least this many levels below the level cap
 #define B_LEVEL_CAP_EXP_UP              FALSE // If set to true, mons under level cap will receive more experience
 

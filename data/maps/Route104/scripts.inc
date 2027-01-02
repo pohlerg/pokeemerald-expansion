@@ -262,11 +262,11 @@ Route104_Movement_RivalExitBrineysCottage:
 Route104_EventScript_ExpertF::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_CHESTO_BERRY_ROUTE_104, Route104_EventScript_ReceivedBerry
+	goto_if_set FLAG_RECEIVED_ROUTE_104_SHELL_BELL, Route104_EventScript_ReceivedBerry
 	msgbox Route104_Text_PlantBerriesInSoilTakeThis, MSGBOX_DEFAULT
-	giveitem ITEM_CHESTO_BERRY
+	giveitem ITEM_SHELL_BELL
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_CHESTO_BERRY_ROUTE_104
+	setflag FLAG_RECEIVED_ROUTE_104_SHELL_BELL
 	msgbox Route104_Text_TrainersOftenMakeMonHoldBerries, MSGBOX_DEFAULT
 	release
 	end
@@ -279,15 +279,6 @@ Route104_EventScript_ReceivedBerry::
 Route104_EventScript_WhiteHerbFlorist::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_WHITE_HERB, Route104_EventScript_ReceivedWhiteHerb
-	msgbox Route104_Text_DontNeedThisTakeIt, MSGBOX_DEFAULT
-	giveitem ITEM_WHITE_HERB
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_WHITE_HERB
-	release
-	end
-
-Route104_EventScript_ReceivedWhiteHerb::
 	msgbox Route104_Text_FlowerShopSellingSaplings, MSGBOX_DEFAULT
 	release
 	end
@@ -1362,3 +1353,42 @@ Route104_Text_MagmaBeaten:
 	.string "TEAM MAGMA's orders!\p"
 	.string "GRUNT: That bridge on ROUTE 103 is\n"
 	.string "clear now. Go play over there.$"
+
+@ The workers close the bridge until Roxanne is beaten (FLAG_BADGE01_GET hides them)
+Route104_EventScript_BridgeWorker1::
+	msgbox Route104_Text_BridgeWorker1, MSGBOX_NPC
+	end
+
+Route104_EventScript_BridgeWorker2::
+	msgbox Route104_Text_BridgeWorker2, MSGBOX_NPC
+	end
+
+Route104_EventScript_BridgeWorker3::
+	msgbox Route104_Text_BridgeWorker3, MSGBOX_NPC
+	end
+
+Route104_EventScript_BridgeMachop::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
+	msgbox Route104_Text_BridgeMachop, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Route104_Text_BridgeWorker1:
+	.string "Sorry, the bridge is closed!\n"
+	.string "We're doing construction here.$"
+
+Route104_Text_BridgeWorker2:
+	.string "Half of these planks are rotten.\n"
+	.string "Nobody crosses until we're done!$"
+
+Route104_Text_BridgeWorker3:
+	.string "I'm in charge here. That means I get\n"
+	.string "to watch the others work.$"
+
+Route104_Text_BridgeMachop:
+	.string "MACHOP is carrying four planks\n"
+	.string "at once.$"
